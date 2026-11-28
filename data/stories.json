@@ -13,7 +13,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.9,
-    "imported_at": "2026-11-28T08:03:48.891Z"
+    "imported_at": "2026-11-28T16:58:36.020Z"
   },
   {
     "id": "st-podcast-where-the-artificial",
@@ -29,7 +29,55 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.9,
-    "imported_at": "2026-11-28T08:03:49.252Z"
+    "imported_at": "2026-11-28T16:58:36.380Z"
+  },
+  {
+    "id": "st-bybit-s-1-4-billion-hack-pos",
+    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-11-28T14:00:00.000Z",
+    "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "type": "News",
+    "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-11-28T16:58:35.299Z"
+  },
+  {
+    "id": "st-bitcoin-not-delivering-the-b",
+    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-11-28T13:02:18.000Z",
+    "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+    "type": "News",
+    "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-11-28T16:58:35.299Z"
+  },
+  {
+    "id": "st-trump-linked-crypto-token-wl",
+    "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-11-28T09:32:51.000Z",
+    "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+    "type": "News",
+    "summary": "As prices tanked, blockchain trackers flagged a large outflow of ether from a wallet linked to World Liberty Financial.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-11-28T16:58:35.299Z"
   },
   {
     "id": "st-kalshi-turns-to-small-busine",
@@ -45,7 +93,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.234Z"
+    "imported_at": "2026-11-28T16:58:35.299Z"
   },
   {
     "id": "st-bitcoin-death-cross-is-comin",
@@ -61,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.234Z"
+    "imported_at": "2026-11-28T16:58:35.299Z"
   },
   {
     "id": "st-bitcoin-on-course-to-end-sev",
@@ -77,7 +125,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.234Z"
+    "imported_at": "2026-11-28T16:58:35.299Z"
   },
   {
     "id": "st-live-updates-bitcoin-s-thank",
@@ -93,71 +141,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.234Z"
+    "imported_at": "2026-11-28T16:58:35.299Z"
   },
   {
-    "id": "st-next-ecb-chief-favors-tokeni",
-    "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-11-27T11:22:42.000Z",
-    "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
+    "id": "st-this-new-sports-app-is-desig",
+    "title": "This new sports app is designed specifically for women’s sports",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-11-28T16:43:39.000Z",
+    "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
     "type": "News",
-    "summary": "Pablo Hernández de Cos, chosen to succeed Christine Lagarde, favors blockchain-based banking and has warned against private digital currencies and banks holding bitcoin.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.234Z"
-  },
-  {
-    "id": "st-injective-asks-sec-to-allow",
-    "title": "Injective asks SEC to allow order books for tokenized stock trading",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-11-27T11:07:17.000Z",
-    "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-    "type": "News",
-    "summary": "The regulator's rules favor one type of blockchain trading system, leaving platforms built on Injective out, the developer said. It wants the SEC to open stock trading to order-book systems.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.234Z"
-  },
-  {
-    "id": "st-brazil-s-stock-exchange-team",
-    "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-11-27T10:51:27.000Z",
-    "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-    "type": "News",
-    "summary": "Banco B3 will issue the token, backed one-to-one by reais, and other financial institutions can join from launch.",
+    "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
     "category": "Products and applications",
     "bucket": "crypto",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.235Z"
+    "quality": 0.8,
+    "imported_at": "2026-11-28T16:58:35.616Z"
   },
   {
-    "id": "st-tether-can-freeze-stolen-cry",
-    "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-11-27T10:00:00.000Z",
-    "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
+    "id": "st-sakana-ai-s-ceo-says-its-hom",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-11-28T14:00:00.000Z",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
     "type": "News",
-    "summary": "Tether says it has returned $1.28 billion in frozen USDT, but victims can wait years to recover their money and face fees of up to 20%.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
+    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "category": "Products and applications",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-11-28T08:03:48.235Z"
+    "quality": 0.8,
+    "imported_at": "2026-11-28T16:58:35.616Z"
   },
   {
     "id": "st-nvidia-hits-pause-on-chip-sh",
@@ -173,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.474Z"
+    "imported_at": "2026-11-28T16:58:35.616Z"
   },
   {
     "id": "st-grand-theft-auto-vi-proves-w",
@@ -189,39 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.474Z"
-  },
-  {
-    "id": "st-fcc-approves-spacex-plan-to",
-    "title": "FCC approves SpaceX plan to put AI data centers in space",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-11-25T20:56:44.000Z",
-    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-    "type": "News",
-    "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.474Z"
-  },
-  {
-    "id": "st-openai-says-heavy-chatgpt-us",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-11-25T20:03:27.000Z",
-    "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "type": "News",
-    "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.474Z"
+    "imported_at": "2026-11-28T16:58:35.616Z"
   },
   {
     "id": "st-gpt-6-models-demonstrate-int",
@@ -237,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.408Z"
+    "imported_at": "2026-11-28T16:58:35.540Z"
   },
   {
     "id": "st-how-intentful-uses-dots-to-m",
@@ -253,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.408Z"
+    "imported_at": "2026-11-28T16:58:35.540Z"
   },
   {
     "id": "st-clay-helps-sales-teams-win-w",
@@ -269,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.408Z"
+    "imported_at": "2026-11-28T16:58:35.540Z"
   },
   {
     "id": "st-openai-and-cisco-introduce-s",
@@ -285,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.408Z"
+    "imported_at": "2026-11-28T16:58:35.540Z"
   },
   {
     "id": "st-connected-intelligence-for-i",
@@ -301,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.408Z"
+    "imported_at": "2026-11-28T16:58:35.540Z"
   },
   {
     "id": "st-richpanel-helps-companies-au",
@@ -317,11 +301,59 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-28T08:03:48.408Z"
+    "imported_at": "2026-11-28T16:58:35.540Z"
   },
   {
-    "id": "st-binance-receives-in-principl",
-    "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
+    "id": "st-here-s-what-happened-in-cryp",
+    "title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-11-28T13:55:00.000Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-11-28T16:58:35.398Z"
+  },
+  {
+    "id": "st-justin-sun-calls-for-trump-f",
+    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-11-28T13:28:00.000Z",
+    "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-11-28T16:58:35.398Z"
+  },
+  {
+    "id": "st-asean-3-agrees-on-initiative",
+    "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-11-28T10:31:00.000Z",
+    "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-11-28T16:58:35.398Z"
+  },
+  {
+    "id": "st-binance-plans-asia-hub-in-bh",
+    "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
     "source": "Cointelegraph",
     "sourceId": "rss-cointelegraph",
     "author": "Cointelegraph",
@@ -333,23 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-28T08:03:48.294Z"
-  },
-  {
-    "id": "st-here-s-what-happened-in-cryp",
-    "title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-11-27T22:12:51.000Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-11-28T08:03:48.294Z"
+    "imported_at": "2026-11-28T16:58:35.398Z"
   },
   {
     "id": "st-franklin-templeton-makes-roo",
@@ -365,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-28T08:03:48.294Z"
+    "imported_at": "2026-11-28T16:58:35.398Z"
   },
   {
     "id": "st-bitcoin-whales-pile-into-btc",
@@ -381,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-28T08:03:48.294Z"
+    "imported_at": "2026-11-28T16:58:35.399Z"
   },
   {
     "id": "st-china-sets-march-2027-rollou",
@@ -397,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-28T08:03:48.294Z"
+    "imported_at": "2026-11-28T16:58:35.399Z"
   },
   {
     "id": "st-bitcoin-price-drops-below-59",
@@ -413,39 +429,39 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.75,
-    "imported_at": "2026-11-28T08:03:48.294Z"
+    "imported_at": "2026-11-28T16:58:35.399Z"
   },
   {
-    "id": "st-binance-to-launch-tokenized",
-    "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-11-27T13:44:00.000Z",
-    "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Binance is hiring for equity capital markets roles, including an analyst to develop tokenized equity products and assess prospective issuers.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-11-28T08:03:48.295Z"
-  },
-  {
-    "id": "st-the-absolute-best-black-frid",
-    "title": "The absolute best Black Friday deals you can still get",
+    "id": "st-here-s-what-other-verge-read",
+    "title": "Here’s what other Verge readers bought during Black Friday",
     "source": "The Verge",
     "sourceId": "rss-the-verge",
     "author": "The Verge",
-    "published_at": "2026-11-28T05:01:05.000Z",
-    "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
+    "published_at": "2026-11-28T16:17:05.000Z",
+    "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
     "type": "News",
-    "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye ",
+    "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price plays a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift somet",
     "category": "Markets and business",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.345Z"
+    "imported_at": "2026-11-28T16:58:36.440Z"
+  },
+  {
+    "id": "st-kodak-s-adorable-charmera-ke",
+    "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-11-28T16:16:25.000Z",
+    "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
+    "type": "News",
+    "summary": "We wouldn’t normally recommend a bad camera, but we’ll make an exception for the Kodak Charmera. As my colleague Andrew Liszewski pointed out in his review, the tiny retro keychain camera takes pretty lackluster photos, yet it’s charming enough that he kept using it anyway. That ",
+    "category": "Products and applications",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-11-28T16:58:36.440Z"
   },
   {
     "id": "st-the-m5-macbook-air-just-got",
@@ -453,7 +469,7 @@
     "source": "The Verge",
     "sourceId": "rss-the-verge",
     "author": "The Verge",
-    "published_at": "2026-11-28T02:16:43.000Z",
+    "published_at": "2026-11-28T15:38:27.000Z",
     "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
     "type": "News",
     "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest [",
@@ -461,71 +477,55 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.345Z"
+    "imported_at": "2026-11-28T16:58:36.440Z"
   },
   {
-    "id": "st-sony-s-1000xm4c-headphones-a",
-    "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-11-28T01:54:12.000Z",
-    "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
+    "id": "st-ai-labs-sitting-on-bombshell",
+    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+    "source": "The Guardian",
+    "sourceId": "rss-the-guardian",
+    "author": "Google News (AI)",
+    "published_at": "2026-11-28T14:37:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
     "type": "News",
-    "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5\" tar",
     "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.345Z"
+    "imported_at": "2026-11-28T16:58:36.380Z"
   },
   {
-    "id": "st-the-best-black-friday-deals",
-    "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-11-28T01:50:28.000Z",
-    "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
+    "id": "st-artificial-intelligence-and",
+    "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
+    "source": "UNESCO",
+    "sourceId": "rss-unesco",
+    "author": "Google News (AI)",
+    "published_at": "2026-11-28T10:34:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWGM?oc=5",
     "type": "News",
-    "summary": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when A",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQkNaQVc5dl80NUF0OE9TU0lIZ3ZGU19ZdGN6UHNTMW9mXy1PVVVKMzV5anZ3bTg3TDcyNE9qajRTOWxUaVl1TDZGazI2VGhFM2dZSkNJWHdhN3JKaE5DS1BVME02MDJlbmIwT0VqT1ZDVk5RaTg4M3U2TEFkTWlmeTVXTjQtVFpycWtXeUpxVUtXcG9nSHVFVTM4S1JsZUJUQmFTbDJaSFBQWG",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-11-28T16:58:36.379Z"
+  },
+  {
+    "id": "st-cryptocurrency-is-now-legal",
+    "title": "Cryptocurrency is now legal: what comes next?",
+    "source": "Ukrinform",
+    "sourceId": "rss-ukrinform",
+    "author": "Google News (crypto)",
+    "published_at": "2026-11-27T15:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtCeGMxVnk0OW9veTNYcHBzRU9rM2VxX0tYSlNJVUZWem1LbXVucjAyT1hDeXJONk5oMy15eE9HSGF3VGx4Ti1BWWJtdTZOOF9oa0xUakJ2c3ZCWUR0ZG5MY01OMDN4VEV6U3NFMUtxYlFOTUtrYnlSTkNCU0ZqLU05OGdrbHNPU2RWSDVuZTR0eWdaaXN6eXVrb2lUcURSbDg00gGjAUFVX3lxTE9QS0J4YzFWeTQ5b295M1hwcHNFT2szZXFfS1hKU0lVRlZ6bUttdW5yMDJPWEN5ck42TmgzLXl4T0dIYXdUbHhOLUFZYm11Nk44X2hrTFRqQnZzdkJZRHRkbkxjTU4wM3hURXpTc0UxS3FiUU5NS2tieVJOQ0JTRmotTTk4Z2tsc09TZFZINW5lNHR5Z1ppc3p5dWtvaVRxRFJsODQ?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtCeGMxVnk0OW9veTNYcHBzRU9rM2VxX0tYSlNJVUZWem1LbXVucjAyT1hDeXJONk5oMy15eE9HSGF3VGx4Ti1BWWJtdTZOOF9oa0xUakJ2c3ZCWUR0ZG5MY01OMDN4VEV6U3NFMUtxYlFOTUtrYnlSTkNCU0ZqLU05OGdrbHNPU2RWSDVuZTR0eWdaaXN6eXVrb2lUcURSbDg00gGjAUFVX3",
     "category": "Markets and business",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.345Z"
-  },
-  {
-    "id": "st-the-best-robot-vacuums-we-ve",
-    "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-11-28T00:51:09.000Z",
-    "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-    "type": "News",
-    "summary": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a […]",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.345Z"
-  },
-  {
-    "id": "st-yooka-laylee-s-free-upgrade",
-    "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-11-27T23:30:32.000Z",
-    "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-    "type": "News",
-    "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the forese",
-    "category": "Products and applications",
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.345Z"
+    "imported_at": "2026-11-28T16:58:36.021Z"
   },
   {
     "id": "st-artificial-intelligence-is-d",
@@ -541,23 +541,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.252Z"
+    "imported_at": "2026-11-28T16:58:36.379Z"
   },
   {
-    "id": "st-us-china-ai-competition-supe",
-    "title": "US-China AI Competition: Superintelligence & Geopolitics",
-    "source": "World Economic Forum",
-    "sourceId": "rss-world-economic-forum",
-    "author": "Google News (AI)",
-    "published_at": "2026-11-26T11:27:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDN2ZmFXTWNVRFh4cjRfSElnT0YxcFpMTHoyUmZad0ptdkc4Q1E5ekdmV0N6MmpCZWhpRXhWMGgyZkluMXZxVzUxd2loQmQxX1NDS1B4Y1ROdl9INmR5emZmeG5CXzBTYzZsQndLUV9jbU9Eb29JckdORjA5SnJ6SllzTVZvMUNvU2NBN2ZUcE1hRk5VdzlZM0kyMGNfYjZPWl9rWU9kcFF0b2czenc?oc=5",
+    "id": "st-onondaga-county-victim-lost",
+    "title": "Onondaga County victim lost money to $674,000 cryptocurrency scam",
+    "source": "WSYR",
+    "sourceId": "rss-wsyr",
+    "author": "Google News (crypto)",
+    "published_at": "2026-11-26T11:15:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpPYU1aVFZSTS1QVnlxMUR0VURHQWw4bWhUN2tGMTFVVzFONkJfd0ViSHpPOHNYWHdkUFB5OEI3NTR2cGZYdkFwNmx5NDlVZDkzejJCVkpPM053VVFRbGRRQ2xBU0ZjWlJiWlp3eHJfSkxGZlY3UnREOU9fZHY5RzhyN0NXY0tQLUY4bVBvczY5TEsxU2o2T002V3BvTFZB0gGmAUFVX3lxTFA2MVBmWUdseDZCRjQ4WEdESE12SExzSzVjTFZWMDBQLVRXOGljMUx1LWxaMFpSUVFsZUV1MkZEQ2FnWV9STlBqd0tJMm9UQzV0LWlMdzhfbDYxVDJMT0ZRRWpwUHg2MFZpZGh2X3dKWUpyNUtBX0lKSml4OGd5Qmozb21NZTgzSURWYkVDdU96Ul9ZMkNkT2xXQnB1RkpXZTVpdnVhV0E?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDN2ZmFXTWNVRFh4cjRfSElnT0YxcFpMTHoyUmZad0ptdkc4Q1E5ekdmV0N6MmpCZWhpRXhWMGgyZkluMXZxVzUxd2loQmQxX1NDS1B4Y1ROdl9INmR5emZmeG5CXzBTYzZsQndLUV9jbU9Eb29JckdORjA5SnJ6SllzTVZvMUNvU2NBN2ZUcE1hRk5VdzlZM0kyMGNfYjZPWl9rWU9kcFF0b2",
-    "category": "Products and applications",
-    "bucket": "ai",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXpPYU1aVFZSTS1QVnlxMUR0VURHQWw4bWhUN2tGMTFVVzFONkJfd0ViSHpPOHNYWHdkUFB5OEI3NTR2cGZYdkFwNmx5NDlVZDkzejJCVkpPM053VVFRbGRRQ2xBU0ZjWlJiWlp3eHJfSkxGZlY3UnREOU9fZHY5RzhyN0NXY0tQLUY4bVBvczY5TEsxU2o2T002V3BvTFZB0gGmAUFVX3lxTF",
+    "category": "Markets and business",
+    "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.252Z"
+    "imported_at": "2026-11-28T16:58:36.021Z"
   },
   {
     "id": "st-the-rise-of-bitcoin-and-why",
@@ -573,7 +573,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:48.891Z"
+    "imported_at": "2026-11-28T16:58:36.020Z"
   },
   {
     "id": "st-douglas-county-investigator",
@@ -589,23 +589,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:48.891Z"
-  },
-  {
-    "id": "st-a-guide-to-blockchain-and-cr",
-    "title": "A guide to blockchain and cryptocurrency laws and regulations 2027: Cayman Islands (GLI chapter)",
-    "source": "JD Supra",
-    "sourceId": "rss-jd-supra",
-    "author": "Google News (crypto)",
-    "published_at": "2026-11-25T20:58:57.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRTldESlZSWDI1Y2ZVbVpnUFdWU0Myb1Vfc0hiSHRZN1RsVmQ1NXFLX2FfV25tYXFOSlV4OEQ3STdGQVB0dkgtbUZrZERqY0ZJdnBKbnUxeGU3MWlVTVRua3hGdUlhQmJaNUdBZjZfR2JDNVBNVW9r?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBRTldESlZSWDI1Y2ZVbVpnUFdWU0Myb1Vfc0hiSHRZN1RsVmQ1NXFLX2FfV25tYXFOSlV4OEQ3STdGQVB0dkgtbUZrZERqY0ZJdnBKbnUxeGU3MWlVTVRua3hGdUlhQmJaNUdBZjZfR2JDNVBNVW9r?oc=5\" target=\"_blank\">A guide to blockchain and cryptocurrency laws a",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:48.891Z"
+    "imported_at": "2026-11-28T16:58:36.020Z"
   },
   {
     "id": "st-artificial-intelligence-stoc",
@@ -621,7 +605,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.252Z"
+    "imported_at": "2026-11-28T16:58:36.380Z"
   },
   {
     "id": "st-artificial-intelligence-barg",
@@ -637,23 +621,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.252Z"
-  },
-  {
-    "id": "st-marex-group-mrx-is-reportedl",
-    "title": "Marex Group (MRX) Is Reportedly Discussing A Cryptocurrency Unit Acquisition",
-    "source": "Yahoo Finance",
-    "sourceId": "rss-yahoo-finance",
-    "author": "Google News (crypto)",
-    "published_at": "2026-11-25T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd01mMEMzcmJWM3NCNjdyeXh0NXdLOHQwaTN0Z0ZwckhqLTZpcTk1SGwxR1ZfWFBpOTBraTgtX0tYREhqQllOZFdqWDluMTBoOGttU1hFbFU1ME1IaUhLUlVwWFBIVndsVlhLX1FvZWNnQTBVakM2Z0YxbXVVTWprVU1abUlfVkdyQ2lJcGZheDlXLUZUMWJaM2kzN1VCNDJlclNINA?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQd01mMEMzcmJWM3NCNjdyeXh0NXdLOHQwaTN0Z0ZwckhqLTZpcTk1SGwxR1ZfWFBpOTBraTgtX0tYREhqQllOZFdqWDluMTBoOGttU1hFbFU1ME1IaUhLUlVwWFBIVndsVlhLX1FvZWNnQTBVakM2Z0YxbXVVTWprVU1abUlfVkdyQ2lJcGZheDlXLUZUMWJaM2kzN1VCNDJlclNINA?oc=5\" t",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:48.891Z"
+    "imported_at": "2026-11-28T16:58:36.380Z"
   },
   {
     "id": "st-usi-receives-8-5-million-art",
@@ -669,7 +637,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.252Z"
+    "imported_at": "2026-11-28T16:58:36.379Z"
   },
   {
     "id": "st-law-enforcement-follow-crypt",
@@ -685,23 +653,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:48.891Z"
-  },
-  {
-    "id": "st-justice-department-warning-o",
-    "title": "Justice department warning online users of scammers using real women in cryptocurrency scheme",
-    "source": "ABC7 Bay Area",
-    "sourceId": "rss-abc7-bay-area",
-    "author": "Google News (crypto)",
-    "published_at": "2026-11-24T01:59:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LR0VrNEZlYzJLNjlOMExuUndyNmRTLXF6TTJWeFRPTzI1T2gyQVd5VVNFWTNlMGZUbmF2NWNSQzNGaGpjQkdGb21TYlFMZDFkTVE?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LR0VrNEZlYzJLNjlOMExuUndyNmRTLXF6TTJWeFRPTzI1T2gyQVd5VVNFWTNlMGZUbmF2NWNSQzNGaGpjQkdGb21TYlFMZDFkTVE?oc=5\" target=\"_blank\">Justice department warning online users of scammers using real women in cryptocurrency scheme</a",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:48.891Z"
+    "imported_at": "2026-11-28T16:58:36.020Z"
   },
   {
     "id": "st-inside-trump-s-cryptocurrenc",
@@ -717,7 +669,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:48.891Z"
+    "imported_at": "2026-11-28T16:58:36.020Z"
   },
   {
     "id": "st-from-wall-street-to-main-str",
@@ -733,22 +685,22 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.252Z"
+    "imported_at": "2026-11-28T16:58:36.379Z"
   },
   {
-    "id": "st-artificial-intelligence-unit",
-    "title": "Artificial intelligence | United States | Global law firm",
-    "source": "Norton Rose Fulbright",
-    "sourceId": "rss-norton-rose-fulbright",
-    "author": "Google News (AI)",
-    "published_at": "2026-11-21T13:18:22.000Z",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1VnpoMkxzQVdYcGIxa0NkOGp2aFF6UFRNRVR0VWVacDJQSWU5dnF2U3FnZXRQOFNGRXkyOUlOQ043RTZYNVdpRGtON3JnSGFYYjZBbjBVSVNzMEVhN1lvb1oxS1FJaXNqclY3Sg?oc=5",
+    "id": "st-trump-hosts-third-crypto-gal",
+    "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry",
+    "source": "The Guardian",
+    "sourceId": "rss-the-guardian",
+    "author": "Google News (crypto)",
+    "published_at": "2026-11-23T00:31:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1RnSFBRaGNTTWk4WUdpekprQ2pUSEViLXEyaUtneWxOSjZFZmxIWVJQZVUyd3hSMV9zdmtERk81UHZkUXZ5VDhFWFdQUi1obEhCbmdMQzg2WWR3Nld2Ni1WNGhHSjRtRWRhV2ZjOXRfMnpfVmVIYno4a3pFOUxHaXZVc2xrUEpZNTVj?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFA1VnpoMkxzQVdYcGIxa0NkOGp2aFF6UFRNRVR0VWVacDJQSWU5dnF2U3FnZXRQOFNGRXkyOUlOQ043RTZYNVdpRGtON3JnSGFYYjZBbjBVSVNzMEVhN1lvb1oxS1FJaXNqclY3Sg?oc=5\" target=\"_blank\">Artificial intelligence | United States | Global law firm</a>",
-    "category": "Products and applications",
-    "bucket": "ai",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1RnSFBRaGNTTWk4WUdpekprQ2pUSEViLXEyaUtneWxOSjZFZmxIWVJQZVUyd3hSMV9zdmtERk81UHZkUXZ5VDhFWFdQUi1obEhCbmdMQzg2WWR3Nld2Ni1WNGhHSjRtRWRhV2ZjOXRfMnpfVmVIYno4a3pFOUxHaXZVc2xrUEpZNTVj?oc=5\" target=\"_blank\">Trump hosts third c",
+    "category": "Markets and business",
+    "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-28T08:03:49.252Z"
+    "imported_at": "2026-11-28T16:58:36.020Z"
   }
 ]

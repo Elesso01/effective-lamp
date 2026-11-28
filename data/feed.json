@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T08:03:49.433Z",
+  "generated_at": "2026-11-28T16:58:36.527Z",
   "mix": {
-    "familiar": 10,
+    "familiar": 7,
     "discovery": 37
   },
   "items": [
@@ -15,6 +15,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-bybit-s-1-4-billion-hack-pos",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
       "id": "st-kalshi-turns-to-small-busine",
       "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
       "category": "Regulation and policy",
@@ -24,35 +33,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-injective-asks-sec-to-allow",
-      "title": "Injective asks SEC to allow order books for tokenized stock trading",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-tether-can-freeze-stolen-cry",
-      "title": "Tether can freeze stolen crypto in minutes. Getting it back can take years.",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-fcc-approves-spacex-plan-to",
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-asean-3-agrees-on-initiative",
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -69,15 +60,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-binance-to-launch-tokenized",
-      "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-podcast-where-the-artificial",
       "title": "PODCAST: Where the artificial intelligence boom goes next",
       "category": "Products and applications",
@@ -87,15 +69,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-a-guide-to-blockchain-and-cr",
-      "title": "A guide to blockchain and cryptocurrency laws and regulations 2027: Cayman Islands (GLI chapter)",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-law-enforcement-follow-crypt",
       "title": "Law enforcement follow crypto money trail behind billion-euro illegal streaming industry",
       "category": "Regulation and policy",
@@ -103,6 +76,24 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-not-delivering-the-b",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-trump-linked-crypto-token-wl",
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-death-cross-is-comin",
@@ -132,20 +123,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-next-ecb-chief-favors-tokeni",
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "category": "Markets and business",
+      "id": "st-this-new-sports-app-is-desig",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8.5,
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-brazil-s-stock-exchange-team",
-      "title": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
+      "id": "st-sakana-ai-s-ceo-says-its-hom",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 8.5,
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -161,15 +152,6 @@
     {
       "id": "st-grand-theft-auto-vi-proves-w",
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-openai-says-heavy-chatgpt-us",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -231,8 +213,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-binance-receives-in-principl",
-      "title": "Binance receives in-principle approval, plans Asia hub in Bhutan",
+      "id": "st-justin-sun-calls-for-trump-f",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-binance-plans-asia-hub-in-bh",
+      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7.5,
@@ -267,10 +258,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-absolute-best-black-frid",
-      "title": "The absolute best Black Friday deals you can still get",
+      "id": "st-here-s-what-other-verge-read",
+      "title": "Here’s what other Verge readers bought during Black Friday",
       "category": "Markets and business",
       "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-kodak-s-adorable-charmera-ke",
+      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+      "category": "Products and applications",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -285,8 +285,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-sony-s-1000xm4c-headphones-a",
-      "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
+      "id": "st-ai-labs-sitting-on-bombshell",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -294,27 +294,18 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-best-black-friday-deals",
-      "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial Intelligence and Human Rights: Protecting Human Dignity in the Age of AI",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-cryptocurrency-is-now-legal",
+      "title": "Cryptocurrency is now legal: what comes next?",
       "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-best-robot-vacuums-we-ve",
-      "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-yooka-laylee-s-free-upgrade",
-      "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-      "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
@@ -330,10 +321,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-us-china-ai-competition-supe",
-      "title": "US-China AI Competition: Superintelligence & Geopolitics",
-      "category": "Products and applications",
-      "bucket": "ai",
+      "id": "st-onondaga-county-victim-lost",
+      "title": "Onondaga County victim lost money to $674,000 cryptocurrency scam",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -375,28 +366,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-marex-group-mrx-is-reportedl",
-      "title": "Marex Group (MRX) Is Reportedly Discussing A Cryptocurrency Unit Acquisition",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-usi-receives-8-5-million-art",
       "title": "USI receives $8.5 million artificial intelligence grant through Lilly Endowment",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-justice-department-warning-o",
-      "title": "Justice department warning online users of scammers using real women in cryptocurrency scheme",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -420,10 +393,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-unit",
-      "title": "Artificial intelligence | United States | Global law firm",
-      "category": "Products and applications",
-      "bucket": "ai",
+      "id": "st-trump-hosts-third-crypto-gal",
+      "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
