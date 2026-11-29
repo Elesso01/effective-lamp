@@ -1,17 +1,17 @@
 # Weekly digest — week of 2026-11-29
 
-6 stories briefed · feed mix 8 familiar / 38 discovery.
+6 stories briefed · feed mix 6 familiar / 38 discovery.
 
 ## Top stories
-1. **Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization** (Markets and business · CoinDesk) — A top crypto development today
-2. **This new sports app is designed specifically for women’s sports** (Products and applications · TechCrunch) — A top crypto development today
-3. **Anthropic denies that Claude is ‘trained to sabotage work’** (Products and applications · TechCrunch) — A top AI development today
-4. **OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’** (Products and applications · TechCrunch) — A top AI development today
-5. **Bitcoin price drops below $59K as Anthropic joins tech stock rebound** (Crypto and AI intersections · Cointelegraph) — A major development affecting both AI and blockchain
-6. **Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.** (Regulation and policy · CoinDesk) — Outside your usual reads — worth a skim
+1. **Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’** (Markets and business · CoinDesk) — A top crypto development today
+2. **Here’s what happened in crypto today** (Regulation and policy · Cointelegraph) — A top crypto development today
+3. **AI agents can already move money — who is accountable when they get it wrong?** (Products and applications · Cointelegraph) — A top AI development today
+4. **Musk says Google is interested in renting more computing capacity from SpaceX** (Products and applications · Cointelegraph) — A top AI development today
+5. **Crypto ATM kiosks face potential January deadline in Massachusetts: Report** (Markets and business · Cointelegraph) — Outside your usual reads — worth a skim
+6. **Pots Money IBS exploit drains $5.71M in USDT on BNB Chain** (Security and privacy · Cointelegraph) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it..
+- Discovery pick of the week: Crypto ATM kiosks face potential January deadline in Massachusetts: Report.
 
 _News, not investment advice._
