@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T16:58:36.527Z",
+  "generated_at": "2026-11-29T01:24:11.799Z",
   "mix": {
-    "familiar": 7,
-    "discovery": 37
+    "familiar": 8,
+    "discovery": 38
   },
   "items": [
     {
@@ -69,6 +69,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-a-guide-to-blockchain-and-cr",
+      "title": "A guide to blockchain and cryptocurrency laws and regulations 2027: Cayman Islands (GLI chapter)",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
       "id": "st-law-enforcement-follow-crypt",
       "title": "Law enforcement follow crypto money trail behind billion-euro illegal streaming industry",
       "category": "Regulation and policy",
@@ -76,6 +85,15 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-latvia-s-central-bank-pushes",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-not-delivering-the-b",
@@ -114,11 +132,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-s-thank",
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-anthropic-denies-that-claude",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-s-new-countersuit-acc",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -143,15 +170,6 @@
     {
       "id": "st-nvidia-hits-pause-on-chip-sh",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-grand-theft-auto-vi-proves-w",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -258,8 +276,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-here-s-what-other-verge-read",
-      "title": "Here’s what other Verge readers bought during Black Friday",
+      "id": "st-you-can-save-20-on-nimble-s",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
       "category": "Markets and business",
       "bucket": "ai",
       "score": 7,
@@ -267,8 +285,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-kodak-s-adorable-charmera-ke",
-      "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
+      "id": "st-govee-s-smart-outdoor-lights",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-samsung-is-testing-a-feature",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
@@ -276,17 +303,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-m5-macbook-air-just-got",
-      "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-labs-sitting-on-bombshell",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "id": "st-birdbuddy-s-latest-smart-fee",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -303,10 +321,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-cryptocurrency-is-now-legal",
-      "title": "Cryptocurrency is now legal: what comes next?",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-ai-labs-sitting-on-bombshell",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -316,15 +334,6 @@
       "title": "Artificial intelligence is democratising interference operations",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-onondaga-county-victim-lost",
-      "title": "Onondaga County victim lost money to $674,000 cryptocurrency scam",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -348,37 +357,28 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-stoc",
-      "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-barg",
-      "title": "Artificial Intelligence Bargaining Rights",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-usi-receives-8-5-million-art",
-      "title": "USI receives $8.5 million artificial intelligence grant through Lilly Endowment",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-inside-trump-s-cryptocurrenc",
-      "title": "Inside Trump's cryptocurrency gala for $TRUMP meme coin's largest buyers",
+      "id": "st-justice-department-warning-o",
+      "title": "Justice department warning online users of scammers using real women in cryptocurrency scheme",
       "category": "Markets and business",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-inside-the-black-market-for",
+      "title": "Inside the Black Market for America’s Artificial Intelligence",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-faith-in-the-age-of-ai-how-r",
+      "title": "Faith in the Age of AI: How Religious Americans Are Using Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -393,8 +393,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-the-double-alignment-problem",
+      "title": "The Double Alignment Problem: Civil-Military Relations in the Age of Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-trump-hosts-third-crypto-gal",
       "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-is-this-cryptocurrency-a-pot",
+      "title": "Is This Cryptocurrency a Potential Millionaire Maker?",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
