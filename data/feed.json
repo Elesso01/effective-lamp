@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T22:43:55.278Z",
+  "generated_at": "2026-11-30T08:42:48.256Z",
   "mix": {
-    "familiar": 6,
+    "familiar": 5,
     "discovery": 40
   },
   "items": [
@@ -24,15 +24,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bybit-s-1-4-billion-hack-pos",
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
       "category": "Regulation and policy",
@@ -42,10 +33,10 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-asean-3-agrees-on-initiative",
-      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
+      "id": "st-anthropic-lattice-breakthrou",
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -58,6 +49,24 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-ripple-s-lending-system-wins",
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-climbs-back-above-60",
+      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-russia-s-crypto-pivot-shows",
@@ -96,11 +105,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-not-delivering-the-b",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-      "category": "Markets and business",
+      "id": "st-india-s-astrobase-raises-75m",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8.5,
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -153,15 +162,6 @@
       "id": "st-the-cadillac-vistiq-is-a-lux",
       "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
       "category": "Markets and business",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-techcrunch-mobility-uber-and",
-      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -222,6 +222,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-buda-says-hacker-accessed-19",
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-spacex-tesla-merger-could-co",
+      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-crypto-atm-kiosks-face-poten",
       "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
       "category": "Markets and business",
@@ -253,24 +271,6 @@
       "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-justin-sun-calls-for-trump-f",
-      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-binance-plans-asia-hub-in-bh",
-      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-      "category": "Products and applications",
-      "bucket": "crypto",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -330,8 +330,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-us-china-ai-competition-supe",
-      "title": "US-China AI Competition: Superintelligence & Geopolitics",
+      "id": "st-artificial-intelligence-is-d",
+      "title": "Artificial intelligence is democratising interference operations",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -357,10 +357,37 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-artificial-intelligence-stoc",
+      "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-barg",
+      "title": "Artificial Intelligence Bargaining Rights",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-best-crypto-exchanges-and-ap",
       "title": "Best Crypto Exchanges and Apps for November 2026",
       "category": "Markets and business",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-usi-receives-8-5-million-art",
+      "title": "USI receives $8.5 million artificial intelligence grant through Lilly Endowment",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -375,44 +402,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-inside-the-black-market-for",
-      "title": "Inside the Black Market for America’s Artificial Intelligence",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-faith-in-the-age-of-ai-how-r",
-      "title": "Faith in the Age of AI: How Religious Americans Are Using Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-artificial-intelligence",
-      "title": "How Artificial Intelligence Is Transforming The Future Of Investing",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-from-wall-street-to-main-str",
       "title": "From Wall Street to Main Street, how artificial intelligence is affecting the economy",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-double-alignment-problem",
-      "title": "The Double Alignment Problem: Civil-Military Relations in the Age of Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
