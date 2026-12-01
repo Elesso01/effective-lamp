@@ -1,13 +1,22 @@
 {
-  "generated_at": "2026-12-01T02:37:05.700Z",
+  "generated_at": "2026-12-01T22:50:49.628Z",
   "mix": {
-    "familiar": 6,
-    "discovery": 34
+    "familiar": 11,
+    "discovery": 36
   },
   "items": [
     {
-      "id": "st-u-s-senate-committee-advance",
-      "title": "U.S. Senate committee advances CFTC nominees to final vote",
+      "id": "st-u-s-senate-committee-signs-o",
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-binance-executive-handled-fu",
+      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10.5,
@@ -15,11 +24,38 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-anthropic-s-claude-discovers",
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "id": "st-ethereum-researcher-says-ant",
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-spacex-is-planning-to-launch",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-spacex-wants-to-power-starmi",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-ai-data-startup-eon-raises-2",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -33,11 +69,29 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-galaxy-led-investors-buy-103",
-      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "id": "st-fed-s-bowman-warns-stablecoi",
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-new-cftc-picks-old-hurdles-c",
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-securities-law-clinic-studen",
+      "title": "Securities Law Clinic Students Submit Comment Letter to SEC on Proposed Cryptocurrency Rules",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -51,44 +105,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-a-guide-to-blockchain-and-cr",
-      "title": "A guide to blockchain and cryptocurrency laws and regulations 2027: Cayman Islands (GLI chapter)",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-anthropic-s-ai-finds-new-way",
-      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-shopping-agents-reached-h",
-      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-quantum-resistant-signatures",
-      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-trump-backed-world-liberty-c",
-      "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+      "id": "st-wlfi-surges-as-trump-backed",
+      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -96,35 +114,62 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-echoes-anthropic-s-ca",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-openai-s-latest-model-cracke",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-uk-says-cyberattack-on-pensi",
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "category": "Security and privacy",
+      "id": "st-ripple-s-dollar-stablecoin-o",
+      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "category": "Markets and business",
       "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-las-vegas-fraudster-gets-12",
+      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-uphold-buys-dlt-finance-to-e",
+      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-once-worth-over-1b-bankrupt",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-new-ai-driven-chemistry-disc",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "id": "st-meta-s-muse-charm-is-officia",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-and-anthropic-ai-agen",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-and-aws-expand-partne",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -177,26 +222,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-anthropic-tests-14-day-speed",
-      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-cosmos-hub-validators-halt-b",
-      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-usd1-recovered-its-peg-but-c",
-      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "id": "st-binance-admits-delay-in-firi",
+      "title": "Binance admits delay in firing executive over suspicious transfers",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -204,35 +231,35 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-mercado-bitcoin-restores-mor",
-      "title": "Mercado Bitcoin restores more trading services after $49M hack",
-      "category": "Security and privacy",
+      "id": "st-bitcoin-stalls-at-61-4k-as-i",
+      "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-anthropic-plans-announcement",
-      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-ecb-digital-euro-initiative",
+      "title": "ECB digital euro initiative draws interest from 130 institutions",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-anthropic-says-its-ai-hasn-t",
-      "title": "Anthropic says its AI hasn’t broken current encryption standards",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-itch-io-announces-indie-game",
+      "title": "Itch.io announces indie game festival after Steam cancellation",
+      "category": "Products and applications",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-how-is-ai-affecting-health-i",
-      "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
+      "id": "st-google-will-allow-you-to-opt",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -240,8 +267,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-i-love-this-gaming-laptop-an",
-      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
+      "id": "st-anthropic-seemed-poised-to-e",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-google-reportedly-plans-to-f",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-meta-is-launching-a-new-app",
+      "title": "Meta is launching a new app to help you find local events",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
@@ -249,9 +294,63 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-8bitdo-s-ultimate-2-is-a-ver",
-      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
+      "id": "st-webcast-the-2027-cryptocurre",
+      "title": "Webcast: The 2027 Cryptocurrency Outlook",
       "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-amazon-and-best-buy-are-runn",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-wrapped-2026-the-annual-app",
+      "title": "Wrapped 2026: the annual app recaps are back again",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-nyu-launches-faculty-led-art",
+      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-fear",
+      "title": "Artificial intelligence fears and profits play yin-and-yang roles in California politics",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-las-vegas-businessman-senten",
+      "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-research-shows-small-hospita",
+      "title": "Research shows small hospitality firms can make artificial intelligence work on a budget",
+      "category": "Research and development",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -285,8 +384,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-trump-backed-crypto-token-pl",
-      "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+      "id": "st-states-cities-move-to-ban-cr",
+      "title": "States, cities move to ban cryptocurrency kiosks as scams mount",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-trump-backed-world-liberty-f",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -303,55 +411,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-today-s-crypto-news-bitcoin",
-      "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-is-d",
-      "title": "Artificial intelligence is democratising interference operations",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-rise-of-bitcoin-and-why",
-      "title": "The rise of bitcoin and why it matters now",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-artificial-intelligence-stoc",
       "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing",
       "category": "Markets and business",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-barg",
-      "title": "Artificial Intelligence Bargaining Rights",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-best-crypto-exchanges-and-ap",
-      "title": "Best Crypto Exchanges and Apps for November 2026",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
