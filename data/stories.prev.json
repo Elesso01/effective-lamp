@@ -13,7 +13,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.9,
-    "imported_at": "2026-11-29T22:43:54.580Z"
+    "imported_at": "2026-11-30T08:42:47.799Z"
+  },
+  {
+    "id": "st-ripple-s-lending-system-wins",
+    "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-11-30T05:13:26.000Z",
+    "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+    "type": "News",
+    "summary": "The upgrade lets XRP and stablecoin holders fund loans to businesses that brokers vet offchain, and the first lenders are already lined up.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-11-30T08:42:47.000Z"
+  },
+  {
+    "id": "st-bitcoin-climbs-back-above-60",
+    "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-11-30T04:15:23.000Z",
+    "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
+    "type": "News",
+    "summary": "ZEC and HYPE led the majors higher, while South Korean shares jumped nearly 4% after officials agreed to expand a market stabilization fund.",
+    "category": "Crypto and AI intersections",
+    "bucket": "crossover",
+    "crossover": true,
+    "quality": 0.85,
+    "imported_at": "2026-11-30T08:42:47.000Z"
   },
   {
     "id": "st-russia-s-crypto-pivot-shows",
@@ -29,7 +61,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-29T22:43:53.891Z"
+    "imported_at": "2026-11-30T08:42:47.000Z"
   },
   {
     "id": "st-prediction-market-court-move",
@@ -45,7 +77,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-29T22:43:53.891Z"
+    "imported_at": "2026-11-30T08:42:47.000Z"
   },
   {
     "id": "st-top-cryptographers-form-revi",
@@ -61,7 +93,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-11-29T22:43:53.891Z"
+    "imported_at": "2026-11-30T08:42:47.000Z"
   },
   {
     "id": "st-binance-founder-cz-blasts-ou",
@@ -77,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-29T22:43:53.891Z"
+    "imported_at": "2026-11-30T08:42:47.000Z"
   },
   {
     "id": "st-latvia-s-central-bank-pushes",
@@ -93,39 +125,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-11-29T22:43:53.891Z"
+    "imported_at": "2026-11-30T08:42:47.000Z"
   },
   {
-    "id": "st-bybit-s-1-4-billion-hack-pos",
-    "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-11-28T14:00:00.000Z",
-    "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "id": "st-india-s-astrobase-raises-75m",
+    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-11-30T00:00:00.000Z",
+    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
     "type": "News",
-    "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance.",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-11-29T22:43:53.891Z"
-  },
-  {
-    "id": "st-bitcoin-not-delivering-the-b",
-    "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-11-28T13:02:18.000Z",
-    "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-    "type": "News",
-    "summary": "There's rock bottom, and then there's something many layers below that, and that's where bitcoin sentiment is right now.",
-    "category": "Markets and business",
+    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "category": "Products and applications",
     "bucket": "crypto",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-11-29T22:43:53.891Z"
+    "quality": 0.8,
+    "imported_at": "2026-11-30T08:42:47.367Z"
   },
   {
     "id": "st-from-smart-contact-lenses-to",
@@ -141,7 +157,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.182Z"
+    "imported_at": "2026-11-30T08:42:47.367Z"
   },
   {
     "id": "st-whatever-you-do-with-ai-don",
@@ -157,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.182Z"
+    "imported_at": "2026-11-30T08:42:47.367Z"
   },
   {
     "id": "st-is-the-newsletter-business-s",
@@ -173,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.182Z"
+    "imported_at": "2026-11-30T08:42:47.367Z"
   },
   {
     "id": "st-trump-backed-crypto-token-ta",
@@ -189,7 +205,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.182Z"
+    "imported_at": "2026-11-30T08:42:47.367Z"
   },
   {
     "id": "st-quieton-4-noise-cancellation",
@@ -205,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.182Z"
+    "imported_at": "2026-11-30T08:42:47.367Z"
   },
   {
     "id": "st-the-cadillac-vistiq-is-a-lux",
@@ -221,23 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.182Z"
-  },
-  {
-    "id": "st-techcrunch-mobility-uber-and",
-    "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-11-29T17:06:00.000Z",
-    "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-    "type": "News",
-    "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.182Z"
+    "imported_at": "2026-11-30T08:42:47.367Z"
   },
   {
     "id": "st-gpt-6-models-demonstrate-int",
@@ -253,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.123Z"
+    "imported_at": "2026-11-30T08:42:47.322Z"
   },
   {
     "id": "st-how-intentful-uses-dots-to-m",
@@ -269,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.123Z"
+    "imported_at": "2026-11-30T08:42:47.322Z"
   },
   {
     "id": "st-clay-helps-sales-teams-win-w",
@@ -285,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.123Z"
+    "imported_at": "2026-11-30T08:42:47.322Z"
   },
   {
     "id": "st-openai-and-cisco-introduce-s",
@@ -301,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.123Z"
+    "imported_at": "2026-11-30T08:42:47.322Z"
   },
   {
     "id": "st-connected-intelligence-for-i",
@@ -317,7 +317,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.123Z"
+    "imported_at": "2026-11-30T08:42:47.322Z"
   },
   {
     "id": "st-richpanel-helps-companies-au",
@@ -333,7 +333,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-11-29T22:43:54.123Z"
+    "imported_at": "2026-11-30T08:42:47.322Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -341,7 +341,7 @@
     "source": "Cointelegraph",
     "sourceId": "rss-cointelegraph",
     "author": "Cointelegraph",
-    "published_at": "2026-11-29T13:22:00.000Z",
+    "published_at": "2026-11-30T06:00:00.000Z",
     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "type": "News",
     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -349,7 +349,55 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
+    "imported_at": "2026-11-30T08:42:47.044Z"
+  },
+  {
+    "id": "st-buda-says-hacker-accessed-19",
+    "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-11-30T04:44:54.000Z",
+    "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "The Latin American crypto exchange said customer funds and wallets were unaffected.",
+    "category": "Security and privacy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-11-30T08:42:47.044Z"
+  },
+  {
+    "id": "st-spacex-tesla-merger-could-co",
+    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-11-30T03:00:46.000Z",
+    "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
+    "category": "Markets and business",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-11-30T08:42:47.044Z"
+  },
+  {
+    "id": "st-anthropic-lattice-breakthrou",
+    "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-11-29T23:10:47.000Z",
+    "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+    "category": "Crypto and AI intersections",
+    "bucket": "crossover",
+    "crossover": true,
+    "quality": 0.75,
+    "imported_at": "2026-11-30T08:42:47.044Z"
   },
   {
     "id": "st-crypto-atm-kiosks-face-poten",
@@ -365,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
+    "imported_at": "2026-11-30T08:42:47.044Z"
   },
   {
     "id": "st-ai-agents-can-already-move-m",
@@ -381,7 +429,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
+    "imported_at": "2026-11-30T08:42:47.044Z"
   },
   {
     "id": "st-pots-money-ibs-exploit-drain",
@@ -397,7 +445,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
+    "imported_at": "2026-11-30T08:42:47.044Z"
   },
   {
     "id": "st-musk-says-google-is-interest",
@@ -413,55 +461,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
-  },
-  {
-    "id": "st-justin-sun-calls-for-trump-f",
-    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-11-28T13:28:00.000Z",
-    "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
-  },
-  {
-    "id": "st-asean-3-agrees-on-initiative",
-    "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-11-28T10:31:00.000Z",
-    "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "A working group will examine enhancing connectivity between domestic digital payment networks and bringing their regulations into more alignment.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
-  },
-  {
-    "id": "st-binance-plans-asia-hub-in-bh",
-    "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-11-28T07:43:00.000Z",
-    "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "The agreement is a milestone in Binance’s effort to expand its presence in Bhutan since launching a national crypto-powered tourism payment system in 2025.",
-    "category": "Products and applications",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-11-29T22:43:53.966Z"
+    "imported_at": "2026-11-30T08:42:47.044Z"
   },
   {
     "id": "st-qobuz-is-my-streaming-servic",
@@ -477,7 +477,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.195Z"
+    "imported_at": "2026-11-30T08:42:48.193Z"
   },
   {
     "id": "st-these-cyber-monday-deals-hel",
@@ -493,7 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.195Z"
+    "imported_at": "2026-11-30T08:42:48.193Z"
   },
   {
     "id": "st-runescape-breached-dev-says",
@@ -509,7 +509,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.195Z"
+    "imported_at": "2026-11-30T08:42:48.193Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -525,7 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.119Z"
+    "imported_at": "2026-11-30T08:42:48.156Z"
   },
   {
     "id": "st-ai-labs-sitting-on-bombshell",
@@ -541,7 +541,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.120Z"
+    "imported_at": "2026-11-30T08:42:48.156Z"
   },
   {
     "id": "st-top-10-cryptocurrencies-of-n",
@@ -557,23 +557,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:54.581Z"
+    "imported_at": "2026-11-30T08:42:47.799Z"
   },
   {
-    "id": "st-us-china-ai-competition-supe",
-    "title": "US-China AI Competition: Superintelligence & Geopolitics",
-    "source": "World Economic Forum",
-    "sourceId": "rss-world-economic-forum",
+    "id": "st-artificial-intelligence-is-d",
+    "title": "Artificial intelligence is democratising interference operations",
+    "source": "The International Institute for Strategic Studies",
+    "sourceId": "rss-the-international-institute-for-strategic-studies",
     "author": "Google News (AI)",
-    "published_at": "2026-11-26T11:27:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDN2ZmFXTWNVRFh4cjRfSElnT0YxcFpMTHoyUmZad0ptdkc4Q1E5ekdmV0N6MmpCZWhpRXhWMGgyZkluMXZxVzUxd2loQmQxX1NDS1B4Y1ROdl9INmR5emZmeG5CXzBTYzZsQndLUV9jbU9Eb29JckdORjA5SnJ6SllzTVZvMUNvU2NBN2ZUcE1hRk5VdzlZM0kyMGNfYjZPWl9rWU9kcFF0b2czenc?oc=5",
+    "published_at": "2026-11-26T16:35:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzVENC1Lcy1iWUllSjJMaE9NUEh1X3pyUHhXSk0tTEVaZDY5YjJKZldOVE1vNl8tX0hub0pCZ2pGT0c0b1RxSV9xeVFXaDFYUWpHNFpNa2UtVlhqdWFGOWc1Zk9UVHFYZy10ZnNibHp4MWJ2Ri10c2xCVWM3TkdCRDQyMHJXSmlZYXBQUnRScTkxN0JudWtmQ0FMbjUzaTl5S0ZYTG1XZnB6Y2o2X3FieGJPbXZCT2t0WEFwUE9wblE4dC1r?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDN2ZmFXTWNVRFh4cjRfSElnT0YxcFpMTHoyUmZad0ptdkc4Q1E5ekdmV0N6MmpCZWhpRXhWMGgyZkluMXZxVzUxd2loQmQxX1NDS1B4Y1ROdl9INmR5emZmeG5CXzBTYzZsQndLUV9jbU9Eb29JckdORjA5SnJ6SllzTVZvMUNvU2NBN2ZUcE1hRk5VdzlZM0kyMGNfYjZPWl9rWU9kcFF0b2",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzVENC1Lcy1iWUllSjJMaE9NUEh1X3pyUHhXSk0tTEVaZDY5YjJKZldOVE1vNl8tX0hub0pCZ2pGT0c0b1RxSV9xeVFXaDFYUWpHNFpNa2UtVlhqdWFGOWc1Zk9UVHFYZy10ZnNibHp4MWJ2Ri10c2xCVWM3TkdCRDQyMHJXSmlZYXBQUnRScTkxN0JudWtmQ0FMbjUzaTl5S0ZYTG1XZnB6Y2",
     "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.120Z"
+    "imported_at": "2026-11-30T08:42:48.156Z"
   },
   {
     "id": "st-douglas-county-investigator",
@@ -589,7 +589,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:54.581Z"
+    "imported_at": "2026-11-30T08:42:47.799Z"
   },
   {
     "id": "st-today-s-crypto-news-bitcoin",
@@ -605,7 +605,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:54.580Z"
+    "imported_at": "2026-11-30T08:42:47.799Z"
   },
   {
     "id": "st-a-guide-to-blockchain-and-cr",
@@ -621,7 +621,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:54.580Z"
+    "imported_at": "2026-11-30T08:42:47.799Z"
+  },
+  {
+    "id": "st-artificial-intelligence-stoc",
+    "title": "Artificial Intelligence Stocks: The 10 Best AI Companies | Investing",
+    "source": "US News Money",
+    "sourceId": "rss-us-news-money",
+    "author": "Google News (AI)",
+    "published_at": "2026-11-25T17:40:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFZQW0zOUM3ZVhtZy1HVEZmbXBSdlFubi1OYWFjSktBMEdlaks0NU84UmJaSTlyMF9tZkU0dERkdURhTzN2VVd0RkFhem15Q21POEpacUllc3p2cnZpRjdMRzV4ell1WGx0enhHc29IaVdHNE9hWjFoRDczY1l6ckwzLUJ0WFp2aGx1SGJOTkpycVRReVN0YVA5c2ZDMGxT?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPNHFZQW0zOUM3ZVhtZy1HVEZmbXBSdlFubi1OYWFjSktBMEdlaks0NU84UmJaSTlyMF9tZkU0dERkdURhTzN2VVd0RkFhem15Q21POEpacUllc3p2cnZpRjdMRzV4ell1WGx0enhHc29IaVdHNE9hWjFoRDczY1l6ckwzLUJ0WFp2aGx1SGJOTkpycVRReVN0YVA5c2ZDMGxT?oc=5\" target=",
+    "category": "Markets and business",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-11-30T08:42:48.156Z"
+  },
+  {
+    "id": "st-artificial-intelligence-barg",
+    "title": "Artificial Intelligence Bargaining Rights",
+    "source": "Washington Federation of State Employees",
+    "sourceId": "rss-washington-federation-of-state-employees",
+    "author": "Google News (AI)",
+    "published_at": "2026-11-25T09:22:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZTmFuQTRMQ0lRUUlUcDNacFlUZWo3R0NCRHV2Q0w5T25aSkV3d2xJQ09VRmVkaUpGZkk0SS01Wk14WU9DemRBQzI3MkxtUTJwaTZ6ZnQtRTE3cDlNZXZvTVV0MDNtbVVENmc?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZTmFuQTRMQ0lRUUlUcDNacFlUZWo3R0NCRHV2Q0w5T25aSkV3d2xJQ09VRmVkaUpGZkk0SS01Wk14WU9DemRBQzI3MkxtUTJwaTZ6ZnQtRTE3cDlNZXZvTVV0MDNtbVVENmc?oc=5\" target=\"_blank\">Artificial Intelligence Bargaining Rights</a>&nbsp;&nbsp;<font c",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-11-30T08:42:48.156Z"
   },
   {
     "id": "st-best-crypto-exchanges-and-ap",
@@ -637,7 +669,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:54.580Z"
+    "imported_at": "2026-11-30T08:42:47.799Z"
+  },
+  {
+    "id": "st-usi-receives-8-5-million-art",
+    "title": "USI receives $8.5 million artificial intelligence grant through Lilly Endowment",
+    "source": "University of Southern Indiana | USI",
+    "sourceId": "rss-university-of-southern-indiana-usi",
+    "author": "Google News (AI)",
+    "published_at": "2026-11-25T00:32:15.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1lBVzdKYlRyYVJZOFF1XzczMk5HczRKekFFNjZqWnpxT1FXbW1VTjZVMTNNVkZWN1FvYlNqVTRNTXpSeERtbVVaM01zNERhYmg4V0o5dl85T3BOYkJ6bTJvdTN3b0pkSTZ4TXRMeHlFQUUzOGNEem01VDdzcTRjc3NaNTVqSHY1dDduUmlWSlIwdnN0YWF1c0k1eU5FLWR2ZkhXRXZJcWVqdWlfbWk5UXczaWpXRWtadHhV?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1lBVzdKYlRyYVJZOFF1XzczMk5HczRKekFFNjZqWnpxT1FXbW1VTjZVMTNNVkZWN1FvYlNqVTRNTXpSeERtbVVaM01zNERhYmg4V0o5dl85T3BOYkJ6bTJvdTN3b0pkSTZ4TXRMeHlFQUUzOGNEem01VDdzcTRjc3NaNTVqSHY1dDduUmlWSlIwdnN0YWF1c0k1eU5FLWR2ZkhXRXZJcWVqdW",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-11-30T08:42:48.156Z"
   },
   {
     "id": "st-justice-department-warning-o",
@@ -653,55 +701,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:54.580Z"
-  },
-  {
-    "id": "st-inside-the-black-market-for",
-    "title": "Inside the Black Market for America’s Artificial Intelligence",
-    "source": "Lawfare",
-    "sourceId": "rss-lawfare",
-    "author": "Google News (AI)",
-    "published_at": "2026-11-23T19:09:53.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWVHLWI2RnpUOEpLdGVnTkRidUdXUmVZMHJmaTk5QmM0c2E1U0FWNjZzTnRfVWtxcDA1V1EyTjNjUi1oTjV0YUpBVWFBaVNiY0YzR2szN2hubkgyUzJwQk9hTVdoSm5zRTZtZzY2S2ZRLWc5dWNJSUxiQkpIWXpuRXlNZnZQNS1LbF8xalVWUEJidlFsYTFMYnNLMXVLSUU?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWVHLWI2RnpUOEpLdGVnTkRidUdXUmVZMHJmaTk5QmM0c2E1U0FWNjZzTnRfVWtxcDA1V1EyTjNjUi1oTjV0YUpBVWFBaVNiY0YzR2szN2hubkgyUzJwQk9hTVdoSm5zRTZtZzY2S2ZRLWc5dWNJSUxiQkpIWXpuRXlNZnZQNS1LbF8xalVWUEJidlFsYTFMYnNLMXVLSUU?oc=5\" target=\"",
-    "category": "Markets and business",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.120Z"
-  },
-  {
-    "id": "st-faith-in-the-age-of-ai-how-r",
-    "title": "Faith in the Age of AI: How Religious Americans Are Using Artificial Intelligence",
-    "source": "PRRI",
-    "sourceId": "rss-prri",
-    "author": "Google News (AI)",
-    "published_at": "2026-11-23T18:46:46.000Z",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBxVldZNnVrUnVCMzdmajh3NWpLblcwcFAzVDhQdmVha3pYcENyWWNHQ1pWWGFSbnJpMlZ4QndHbFR0ZWl0YWsxYWNIMl83RXpLX1c4SGNidWtWSnRUVm53MzZIa2laQUlPQmVzRGN2NUdVSkk?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBxVldZNnVrUnVCMzdmajh3NWpLblcwcFAzVDhQdmVha3pYcENyWWNHQ1pWWGFSbnJpMlZ4QndHbFR0ZWl0YWsxYWNIMl83RXpLX1c4SGNidWtWSnRUVm53MzZIa2laQUlPQmVzRGN2NUdVSkk?oc=5\" target=\"_blank\">Faith in the Age of AI: How Religious Americans Are ",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.120Z"
-  },
-  {
-    "id": "st-how-artificial-intelligence",
-    "title": "How Artificial Intelligence Is Transforming The Future Of Investing",
-    "source": "Forbes",
-    "sourceId": "rss-forbes",
-    "author": "Google News (AI)",
-    "published_at": "2026-11-23T14:42:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONWFpRmpwOVZCaUt3eFdTeHR4STlFeFo3RmR6OVpzcTcxTjR4ZlFuSU1SX1FCMHo3TWhfN0s1TjFnM0lONTRZdG5fWlU3cXlxVlgwWlA0MWxMUHJic3hiUmx4LS13aDJWc2JoWFhmRnJXaGYtQW1ad1pjemVWMm9KbC1DeXBsUW9GbkZwTkZLa0FsZFp4OXA0Xy1SYVdtVmpHTXNRTFYxZ2Y3SkNtRkY1VlRnalBsMThFQTEyVA?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxONWFpRmpwOVZCaUt3eFdTeHR4STlFeFo3RmR6OVpzcTcxTjR4ZlFuSU1SX1FCMHo3TWhfN0s1TjFnM0lONTRZdG5fWlU3cXlxVlgwWlA0MWxMUHJic3hiUmx4LS13aDJWc2JoWFhmRnJXaGYtQW1ad1pjemVWMm9KbC1DeXBsUW9GbkZwTkZLa0FsZFp4OXA0Xy1SYVdtVmpHTXNRTFYxZ2Y3Sk",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.120Z"
+    "imported_at": "2026-11-30T08:42:47.799Z"
   },
   {
     "id": "st-from-wall-street-to-main-str",
@@ -717,22 +717,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.119Z"
-  },
-  {
-    "id": "st-the-double-alignment-problem",
-    "title": "The Double Alignment Problem: Civil-Military Relations in the Age of Artificial Intelligence",
-    "source": "War on the Rocks",
-    "sourceId": "rss-war-on-the-rocks",
-    "author": "Google News (AI)",
-    "published_at": "2026-11-23T08:34:37.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Y5bFdTbGFaaDhyeWdsVGdxWnZlUTNzSTFMYzd2NWgxXy1neWpFSU1BdWdkSzhwbkFtdGRGR09VR3hPWk5QcGpLYUVwcHlyV1ZLQXF0Y0Y5MGxYejYzS1FTdXlTaVF1VUJHbTZ0UjZZaUJLakpyZGpQZ1lNSEpzTjVlUUZJS1lMZzNyVEhMNGVDNnpPaDAyU0dpaVlhcEVJME04VUxfMV8zMjBDTWhEQS1ZbUlleTBlalE?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0Y5bFdTbGFaaDhyeWdsVGdxWnZlUTNzSTFMYzd2NWgxXy1neWpFSU1BdWdkSzhwbkFtdGRGR09VR3hPWk5QcGpLYUVwcHlyV1ZLQXF0Y0Y5MGxYejYzS1FTdXlTaVF1VUJHbTZ0UjZZaUJLakpyZGpQZ1lNSEpzTjVlUUZJS1lMZzNyVEhMNGVDNnpPaDAyU0dpaVlhcEVJME04VUxfMV8zMj",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-11-29T22:43:55.120Z"
+    "imported_at": "2026-11-30T08:42:48.156Z"
   }
 ]

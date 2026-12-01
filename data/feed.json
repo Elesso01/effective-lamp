@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-11-30T08:42:48.256Z",
+  "generated_at": "2026-12-01T02:37:05.700Z",
   "mix": {
-    "familiar": 5,
-    "discovery": 40
+    "familiar": 6,
+    "discovery": 34
   },
   "items": [
     {
-      "id": "st-us-files-action-to-recover-o",
-      "title": "US files action to recover over $1 billion in cryptocurrency stolen in Binance hack",
+      "id": "st-u-s-senate-committee-advance",
+      "title": "U.S. Senate committee advances CFTC nominees to final vote",
       "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 11,
+      "bucket": "ai",
+      "score": 10.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-prediction-market-court-move",
-      "title": "Prediction market court moves will take some time: State of Crypto",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
+      "id": "st-anthropic-s-claude-discovers",
+      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 10.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -33,11 +33,20 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-anthropic-lattice-breakthrou",
-      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-galaxy-led-investors-buy-103",
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
       "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-united-states-moves-to-recov",
+      "title": "United States moves to recover $1.1B in cryptocurrency assets stolen in Binance hack",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -51,17 +60,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ripple-s-lending-system-wins",
-      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-anthropic-s-ai-finds-new-way",
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-climbs-back-above-60",
-      "title": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+      "id": "st-ai-shopping-agents-reached-h",
+      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 8.5,
@@ -69,62 +78,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-russia-s-crypto-pivot-shows",
-      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-top-cryptographers-form-revi",
-      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-binance-founder-cz-blasts-ou",
-      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-latvia-s-central-bank-pushes",
-      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-india-s-astrobase-raises-75m",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-from-smart-contact-lenses-to",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "category": "Startups and companies",
+      "id": "st-quantum-resistant-signatures",
+      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+      "category": "Research and development",
       "bucket": "ai",
-      "score": 8,
+      "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-whatever-you-do-with-ai-don",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "id": "st-trump-backed-world-liberty-c",
+      "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-echoes-anthropic-s-ca",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -132,8 +105,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-is-the-newsletter-business-s",
-      "title": "Is the newsletter business slowing down?",
+      "id": "st-openai-s-latest-model-cracke",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -141,27 +114,36 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-trump-backed-crypto-token-ta",
-      "title": "Trump-backed crypto token takes another dive",
-      "category": "Markets and business",
+      "id": "st-uk-says-cyberattack-on-pensi",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "category": "Security and privacy",
       "bucket": "crypto",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-quieton-4-noise-cancellation",
-      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-      "category": "Markets and business",
+      "id": "st-new-ai-driven-chemistry-disc",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-cadillac-vistiq-is-a-lux",
-      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
-      "category": "Markets and business",
+      "id": "st-netomi-unlocks-the-agentic-w",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-people-must-remain-in-contro",
+      "title": "People must remain in control of the future",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -195,35 +177,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-and-cisco-introduce-s",
-      "title": "OpenAI and Cisco introduce Shirudo",
+      "id": "st-anthropic-tests-14-day-speed",
+      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 8,
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-connected-intelligence-for-i",
-      "title": "Connected intelligence for in-house legal",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-richpanel-helps-companies-au",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-buda-says-hacker-accessed-19",
-      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "id": "st-cosmos-hub-validators-halt-b",
+      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 7.5,
@@ -231,17 +195,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-spacex-tesla-merger-could-co",
-      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-crypto-atm-kiosks-face-poten",
-      "title": "Crypto ATM kiosks face potential January deadline in Massachusetts: Report",
+      "id": "st-usd1-recovered-its-peg-but-c",
+      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -249,17 +204,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ai-agents-can-already-move-m",
-      "title": "AI agents can already move money — who is accountable when they get it wrong?",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-pots-money-ibs-exploit-drain",
-      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "id": "st-mercado-bitcoin-restores-mor",
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 7.5,
@@ -267,17 +213,35 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-musk-says-google-is-interest",
-      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-      "category": "Products and applications",
-      "bucket": "ai",
+      "id": "st-anthropic-plans-announcement",
+      "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-qobuz-is-my-streaming-servic",
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "id": "st-anthropic-says-its-ai-hasn-t",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-is-ai-affecting-health-i",
+      "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-i-love-this-gaming-laptop-an",
+      "title": "I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
@@ -285,8 +249,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-these-cyber-monday-deals-hel",
-      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "id": "st-8bitdo-s-ultimate-2-is-a-ver",
+      "title": "8BitDo’s Ultimate 2 is a Verge-favorite controller that’s rarely under $50 dollars",
       "category": "Markets and business",
       "bucket": "ai",
       "score": 7,
@@ -294,9 +258,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-runescape-breached-dev-says",
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "category": "Security and privacy",
+      "id": "st-trump-backed-world-liberty-f",
+      "title": "Trump-backed World Liberty Financial's crypto token continues to slide Monday after weekend rout",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
@@ -312,6 +276,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-opinion-what-s-in-a-name-tru",
+      "title": "Opinion | What’s in a name? Trump wants everyone to stop calling AI artificial intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-trump-backed-crypto-token-pl",
+      "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-ai-labs-sitting-on-bombshell",
       "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
       "category": "Products and applications",
@@ -321,8 +303,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-top-10-cryptocurrencies-of-n",
-      "title": "Top 10 Cryptocurrencies Of November 27, 2026",
+      "id": "st-today-s-crypto-news-bitcoin",
+      "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -339,17 +321,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-douglas-county-investigator",
-      "title": "Douglas County investigator recovers $671K for alleged cryptocurrency scam victim",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-today-s-crypto-news-bitcoin",
-      "title": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights",
+      "id": "st-the-rise-of-bitcoin-and-why",
+      "title": "The rise of bitcoin and why it matters now",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -386,24 +359,6 @@
     {
       "id": "st-usi-receives-8-5-million-art",
       "title": "USI receives $8.5 million artificial intelligence grant through Lilly Endowment",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-justice-department-warning-o",
-      "title": "Justice department warning online users of scammers using real women in cryptocurrency scheme",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-from-wall-street-to-main-str",
-      "title": "From Wall Street to Main Street, how artificial intelligence is affecting the economy",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
