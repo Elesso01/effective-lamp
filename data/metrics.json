@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T22:50:49.673Z",
+  "generated_at": "2026-12-02T21:43:50.023Z",
   "pipeline": {
-    "stories": 47,
+    "stories": 45,
     "briefed": 6,
     "labelCoverage": 100,
-    "categoriesCovered": 5,
+    "categoriesCovered": 7,
     "buckets": {
-      "crypto": 19,
-      "ai": 25,
-      "crossover": 3
+      "crypto": 23,
+      "ai": 21,
+      "crossover": 1
     }
   },
   "behavioralDefinitions": {
