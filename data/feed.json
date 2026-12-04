@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-04T13:54:37.206Z",
+  "generated_at": "2026-12-04T23:20:30.391Z",
   "mix": {
-    "familiar": 10,
+    "familiar": 8,
     "discovery": 35
   },
   "items": [
     {
-      "id": "st-nvidia-ceo-jensen-huang-s-cr",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "id": "st-u-s-cftc-issues-prediction-m",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-ethereum-puts-quantum-securi",
+      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-tsmc-adds-100b-to-arizona-fa",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
@@ -15,8 +33,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-jensen-huang-lied-to-congres",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "id": "st-data-centers-and-startups-fa",
+      "title": "Data centers and startups face big changes with new permitting bill",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
@@ -33,19 +51,19 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-blackrock-says-l2-fee-sharin",
-      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-      "category": "Markets and business",
+      "id": "st-bitcoin-exchange-inflows-rea",
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-s-next-post-quantum",
-      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
-      "category": "Products and applications",
-      "bucket": "crypto",
+      "id": "st-cftc-sets-out-public-interes",
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "category": "Regulation and policy",
+      "bucket": "ai",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -60,49 +78,40 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-coindesk-bitcoin-ethereum-xr",
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "id": "st-trump-is-flip-flopping-on-je",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-kraken-parent-payward-clears",
+      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-silicon-valley-is-this-your",
-      "title": "Silicon Valley, is this your king?",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-9-big-moments-from-jensen-hu",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-securities-law-clinic-studen",
-      "title": "Securities Law Clinic Students Submit Comment Letter to SEC on Proposed Cryptocurrency Rules",
-      "category": "Regulation and policy",
+      "id": "st-bitcoin-s-plunge-raises-liqu",
+      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+      "category": "Startups and companies",
       "bucket": "crypto",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ccia-report-illustrates-expa",
-      "title": "CCIA Report Illustrates Expanding State Artificial Intelligence Regulation This Year",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "id": "st-bitcoin-adds-to-plunge-falli",
+      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-extends-decline-test",
@@ -114,38 +123,38 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-early-bitcoin-miners-move-18",
-      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-openai-is-restricting-its-in",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ark-buys-the-market-slump-wi",
-      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-india-gives-global-startup-i",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-news-bitcoin-gets-small",
-      "title": "Live news: Bitcoin gets small bump from soft jobs numbers, but quantum threat remains the focus",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-openai-revenue-said-to-fall",
-      "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+      "id": "st-expanding-ai-access-for-cali",
+      "title": "Expanding AI access for California’s public servants",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 8.5,
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-no-amazon-didn-t-lay-off-goo",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -159,27 +168,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-t-rowe-price-raises-880m-for",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-inference-startup-baseten-ra",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-vibe-coding-startups-look-to",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "category": "Startups and companies",
+      "id": "st-sierra-completes-3-months-of",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -213,15 +204,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-joint-statement-on-transitio",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-openai-and-salesforce-expand",
       "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
       "category": "Markets and business",
@@ -231,17 +213,35 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-how-godaddy-brings-openai-da",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "category": "Security and privacy",
+      "id": "st-why-metaplanet-might-sell-bi",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "category": "Markets and business",
       "bucket": "crypto",
-      "score": 8,
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-gemini-eyes-switch-to-amazon",
-      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "id": "st-fincen-delays-mexc-transfer",
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-memecoins-had-to-walk-so-tok",
+      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-token-terminal-to-acquire-ar",
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 7.5,
@@ -249,53 +249,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-price-tags-50k-as-de",
-      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-hardware-wallet-implants-may",
-      "title": "Hardware wallet implants may share a source, Mark Karpelès says",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-metaplanet-drops-100k-bitcoi",
-      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-satoshi-era-bitcoin-awakenin",
-      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-video-can-now-reframe-rea",
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-googlebooks-now-let-you-rema",
-      "title": "Googlebooks now let you remap Caps Lock",
+      "id": "st-sonos-adds-iphone-home-scree",
+      "title": "Sonos adds iPhone home screen widgets to its iOS app",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
@@ -303,19 +258,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-real",
-      "title": "Artificial Intelligence, Real Pollution",
-      "category": "Products and applications",
-      "bucket": "ai",
+      "id": "st-1-top-cryptocurrency-to-buy",
+      "title": "1 Top Cryptocurrency to Buy Before January 2027",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-rumors-of-the-encryption-ai",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-the-reason-behind-crypto-s-p",
+      "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -330,8 +285,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-human-intelligence-in-an-age",
-      "title": "Human Intelligence in an Age of Artificial Intelligence",
+      "id": "st-bitcoin-drops-12-as-quantum",
+      "title": "Bitcoin drops 12% as quantum security worries grow",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-artificial-intelligence",
+      "title": "How artificial intelligence is offering new hope for stroke patients in Alaska",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-reassessing-the-gulf-s-advan",
+      "title": "Reassessing the Gulf’s Advantages in Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -366,10 +339,28 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-world-liberty-financial-the",
+      "title": "World Liberty Financial, the Trump family-backed cryptocurrency firm, struggles under pressure",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-where-the-name-artificial-in",
       "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
       "category": "Products and applications",
       "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-is-c",
+      "title": "Artificial intelligence is coming for cryptography",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -388,15 +379,6 @@
       "title": "Artificial intelligence fears and profits play yin-and-yang roles in California politics",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-6-best-crypto-exchanges-of-d",
-      "title": "6 Best Crypto Exchanges of December 2026",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"

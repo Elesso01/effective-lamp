@@ -1,5 +1,14 @@
 {
-  "generated_at": "2026-12-04T13:54:37.234Z",
-  "count": 0,
-  "alerts": []
+  "generated_at": "2026-12-04T23:20:30.425Z",
+  "count": 1,
+  "alerts": [
+    {
+      "id": "st-u-s-cftc-issues-prediction-m",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T17:11:04.000Z",
+      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest"
+    }
+  ]
 }
