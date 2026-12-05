@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-04T23:20:30.425Z",
-  "count": 1,
+  "generated_at": "2026-12-05T08:03:14.402Z",
+  "count": 2,
   "alerts": [
+    {
+      "id": "st-custody-firm-anchorage-says",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-04T23:59:34.000Z",
+      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
+    },
     {
       "id": "st-u-s-cftc-issues-prediction-m",
       "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",

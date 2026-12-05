@@ -1,10 +1,19 @@
 {
-  "generated_at": "2026-12-04T23:20:30.391Z",
+  "generated_at": "2026-12-05T08:03:14.380Z",
   "mix": {
     "familiar": 8,
-    "discovery": 35
+    "discovery": 37
   },
   "items": [
+    {
+      "id": "st-custody-firm-anchorage-says",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
     {
       "id": "st-u-s-cftc-issues-prediction-m",
       "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
@@ -15,17 +24,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-puts-quantum-securi",
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-tsmc-adds-100b-to-arizona-fa",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "id": "st-in-new-sec-filing-nvidia-fau",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
@@ -33,8 +33,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-data-centers-and-startups-fa",
-      "title": "Data centers and startups face big changes with new permitting bill",
+      "id": "st-openai-s-annualized-revenue",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-tsmc-adds-100b-to-arizona-fa",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
@@ -60,15 +69,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-cftc-sets-out-public-interes",
-      "title": "CFTC sets out public-interest test for prediction markets",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-crypto-market-value-plunges",
       "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
       "category": "Markets and business",
@@ -85,6 +85,33 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-falls-below-42-000-l",
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-margin-calls-are-going-out-a",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-trump-media-reportedly-hit-b",
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-kraken-parent-payward-clears",
@@ -109,15 +136,6 @@
       "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-extends-decline-test",
-      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -154,15 +172,6 @@
       "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
       "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-biggest-obstacle-to-runa",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -213,6 +222,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-trump-media-transfers-25m-to",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-why-metaplanet-might-sell-bi",
       "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
       "category": "Markets and business",
@@ -249,6 +267,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-chamberlain-is-giving-itself",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-sonos-adds-iphone-home-scree",
       "title": "Sonos adds iPhone home screen widgets to its iOS app",
       "category": "Products and applications",
@@ -262,6 +289,15 @@
       "title": "1 Top Cryptocurrency to Buy Before January 2027",
       "category": "Markets and business",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-associate-professor-artifici",
+      "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -289,15 +325,6 @@
       "title": "Bitcoin drops 12% as quantum security worries grow",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-artificial-intelligence",
-      "title": "How artificial intelligence is offering new hope for stroke patients in Alaska",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -332,15 +359,6 @@
     {
       "id": "st-is-xrp-the-best-cryptocurren",
       "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-world-liberty-financial-the",
-      "title": "World Liberty Financial, the Trump family-backed cryptocurrency firm, struggles under pressure",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -384,8 +402,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ai-labs-sitting-on-bombshell",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "id": "st-artificial-intelligence-deve",
+      "title": "Artificial Intelligence Developers Testify Technology's Impact on American Lives - C-SPAN",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
