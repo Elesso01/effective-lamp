@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T08:03:14.380Z",
+  "generated_at": "2026-12-05T17:18:02.088Z",
   "mix": {
-    "familiar": 8,
-    "discovery": 37
+    "familiar": 6,
+    "discovery": 38
   },
   "items": [
     {
-      "id": "st-custody-firm-anchorage-says",
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "id": "st-fincen-delays-u-s-transfer-b",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
@@ -15,10 +15,10 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-u-s-cftc-issues-prediction-m",
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "id": "st-custody-firm-anchorage-says",
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
       "category": "Regulation and policy",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 10.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -60,15 +60,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-exchange-inflows-rea",
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-crypto-market-value-plunges",
       "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
       "category": "Markets and business",
@@ -78,13 +69,31 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-trump-is-flip-flopping-on-je",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "category": "Regulation and policy",
+      "id": "st-iran-restricts-bank-withdraw",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-stablecoin-demand-lowers-u-s",
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "category": "Research and development",
       "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-lottura-unveils-blockchain-b",
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-falls-below-42-000-l",
@@ -114,45 +123,18 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-kraken-parent-payward-clears",
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "category": "Markets and business",
+      "id": "st-xgimi-elfin-flip-4k-projecto",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-s-plunge-raises-liqu",
-      "title": "Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-      "category": "Startups and companies",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-adds-to-plunge-falli",
-      "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-openai-is-restricting-its-in",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "category": "Research and development",
-      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-india-gives-global-startup-i",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "category": "Startups and companies",
+      "id": "st-pebble-s-75-ring-puts-ai-age",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -163,15 +145,6 @@
       "title": "Expanding AI access for California’s public servants",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-no-amazon-didn-t-lay-off-goo",
-      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-      "category": "Products and applications",
-      "bucket": "crypto",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -222,6 +195,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-binance-announces-post-quant",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bronx-man-charged-with-6m-cr",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-trump-media-transfers-25m-to",
       "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
       "category": "Markets and business",
@@ -258,11 +249,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-token-terminal-to-acquire-ar",
-      "title": "Token Terminal to acquire Artemis’ crypto data business",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
+      "id": "st-how-to-train-your-robot-with",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -276,8 +267,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-sonos-adds-iphone-home-scree",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
+      "id": "st-mark-cuban-speaks-out-amid-c",
+      "title": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-a-great-new-app-for-saving-a",
+      "title": "A great new app for saving almost anything",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
@@ -321,6 +321,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-21-2-of-cathie-wood-s-portfo",
+      "title": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-bitcoin-drops-12-as-quantum",
       "title": "Bitcoin drops 12% as quantum security worries grow",
       "category": "Markets and business",
@@ -330,8 +339,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-reassessing-the-gulf-s-advan",
-      "title": "Reassessing the Gulf’s Advantages in Artificial Intelligence",
+      "id": "st-human-intelligence-in-an-age",
+      "title": "Human Intelligence in an Age of Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -350,15 +359,6 @@
     {
       "id": "st-trump-backed-cryptocurrency",
       "title": "Trump-backed cryptocurrency melts down",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-is-xrp-the-best-cryptocurren",
-      "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -395,15 +395,6 @@
     {
       "id": "st-artificial-intelligence-fear",
       "title": "Artificial intelligence fears and profits play yin-and-yang roles in California politics",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-deve",
-      "title": "Artificial Intelligence Developers Testify Technology's Impact on American Lives - C-SPAN",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,

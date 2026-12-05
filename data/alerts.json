@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-05T08:03:14.402Z",
+  "generated_at": "2026-12-05T17:18:02.119Z",
   "count": 2,
   "alerts": [
+    {
+      "id": "st-fincen-delays-u-s-transfer-b",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-05T14:28:51.000Z",
+      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+    },
     {
       "id": "st-custody-firm-anchorage-says",
       "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
@@ -9,14 +17,6 @@
       "source": "CoinDesk",
       "published_at": "2026-12-04T23:59:34.000Z",
       "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
-    },
-    {
-      "id": "st-u-s-cftc-issues-prediction-m",
-      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-      "category": "Regulation and policy",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T17:11:04.000Z",
-      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest"
     }
   ]
 }

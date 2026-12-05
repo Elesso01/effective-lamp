@@ -13,7 +13,71 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.9,
-    "imported_at": "2026-12-04T23:20:29.753Z"
+    "imported_at": "2026-12-05T08:03:13.732Z"
+  },
+  {
+    "id": "st-bitcoin-falls-below-42-000-l",
+    "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-05T02:11:09.000Z",
+    "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+    "type": "News",
+    "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-05T08:03:12.893Z"
+  },
+  {
+    "id": "st-margin-calls-are-going-out-a",
+    "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-05T01:33:03.000Z",
+    "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+    "type": "News",
+    "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-05T08:03:12.893Z"
+  },
+  {
+    "id": "st-custody-firm-anchorage-says",
+    "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-04T23:59:34.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+    "type": "News",
+    "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-05T08:03:12.893Z"
+  },
+  {
+    "id": "st-trump-media-reportedly-hit-b",
+    "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-04T23:51:40.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+    "type": "News",
+    "summary": "Trump Media borrowed $200 million from Blockchain.com earlier this week, but bitcoin's steep plunge since triggered a $25 million margin call on Friday evening, Reuters reported.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-05T08:03:12.893Z"
   },
   {
     "id": "st-kraken-parent-payward-clears",
@@ -29,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-04T23:20:29.110Z"
+    "imported_at": "2026-12-05T08:03:12.893Z"
   },
   {
     "id": "st-bitcoin-s-plunge-raises-liqu",
@@ -45,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-04T23:20:29.110Z"
+    "imported_at": "2026-12-05T08:03:12.893Z"
   },
   {
     "id": "st-u-s-cftc-issues-prediction-m",
@@ -61,7 +125,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-04T23:20:29.111Z"
+    "imported_at": "2026-12-05T08:03:12.893Z"
   },
   {
     "id": "st-bitcoin-adds-to-plunge-falli",
@@ -77,39 +141,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-04T23:20:29.111Z"
+    "imported_at": "2026-12-05T08:03:12.893Z"
   },
   {
-    "id": "st-ethereum-puts-quantum-securi",
-    "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-04T15:10:31.000Z",
-    "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+    "id": "st-in-new-sec-filing-nvidia-fau",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-05T01:29:08.000Z",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "type": "News",
-    "summary": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on quantum-resistant signatures. The network is now targeting a smaller upgrade as early as March.",
-    "category": "Crypto and AI intersections",
-    "bucket": "crossover",
-    "crossover": true,
-    "quality": 0.85,
-    "imported_at": "2026-12-04T23:20:29.111Z"
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-05T08:03:13.240Z"
   },
   {
-    "id": "st-bitcoin-extends-decline-test",
-    "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-04T11:55:07.000Z",
-    "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+    "id": "st-openai-s-annualized-revenue",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-05T00:14:47.000Z",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
     "type": "News",
-    "summary": "Bitcoin (BTC) has dropped 4.3% since midnight UTC to around $50,400, heading for a ninth straight weekly loss as an AI stock selloff adds to the pressure.",
-    "category": "Crypto and AI intersections",
-    "bucket": "crossover",
-    "crossover": true,
-    "quality": 0.85,
-    "imported_at": "2026-12-04T23:20:29.111Z"
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-05T08:03:13.240Z"
   },
   {
     "id": "st-tsmc-adds-100b-to-arizona-fa",
@@ -125,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.339Z"
+    "imported_at": "2026-12-05T08:03:13.240Z"
   },
   {
     "id": "st-openai-is-restricting-its-in",
@@ -141,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.339Z"
+    "imported_at": "2026-12-05T08:03:13.240Z"
   },
   {
     "id": "st-india-gives-global-startup-i",
@@ -157,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.339Z"
+    "imported_at": "2026-12-05T08:03:13.240Z"
   },
   {
     "id": "st-expanding-ai-access-for-cali",
@@ -173,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.306Z"
+    "imported_at": "2026-12-05T08:03:13.147Z"
   },
   {
     "id": "st-no-amazon-didn-t-lay-off-goo",
@@ -189,39 +253,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.339Z"
-  },
-  {
-    "id": "st-data-centers-and-startups-fa",
-    "title": "Data centers and startups face big changes with new permitting bill",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-04T14:14:01.000Z",
-    "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-    "type": "News",
-    "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.339Z"
-  },
-  {
-    "id": "st-the-biggest-obstacle-to-runa",
-    "title": "The biggest obstacle to runaway AI is paying for compute",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-04T13:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-    "type": "News",
-    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.339Z"
+    "imported_at": "2026-12-05T08:03:13.240Z"
   },
   {
     "id": "st-sierra-completes-3-months-of",
@@ -237,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.306Z"
+    "imported_at": "2026-12-05T08:03:13.147Z"
   },
   {
     "id": "st-intuit-and-openai-build-nigh",
@@ -253,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.306Z"
+    "imported_at": "2026-12-05T08:03:13.147Z"
   },
   {
     "id": "st-pillsbury-is-rethinking-acce",
@@ -269,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.306Z"
+    "imported_at": "2026-12-05T08:03:13.147Z"
   },
   {
     "id": "st-the-demand-for-frontier-inte",
@@ -285,7 +317,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.306Z"
+    "imported_at": "2026-12-05T08:03:13.147Z"
   },
   {
     "id": "st-openai-and-salesforce-expand",
@@ -301,7 +333,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-04T23:20:29.306Z"
+    "imported_at": "2026-12-05T08:03:13.147Z"
+  },
+  {
+    "id": "st-trump-media-transfers-25m-to",
+    "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-05T07:46:00.000Z",
+    "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-05T08:03:12.967Z"
   },
   {
     "id": "st-why-metaplanet-might-sell-bi",
@@ -317,7 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-04T23:20:29.152Z"
+    "imported_at": "2026-12-05T08:03:12.967Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -333,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-04T23:20:29.152Z"
+    "imported_at": "2026-12-05T08:03:12.967Z"
   },
   {
     "id": "st-fincen-delays-mexc-transfer",
@@ -349,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-04T23:20:29.152Z"
+    "imported_at": "2026-12-05T08:03:12.967Z"
   },
   {
     "id": "st-memecoins-had-to-walk-so-tok",
@@ -365,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-04T23:20:29.152Z"
+    "imported_at": "2026-12-05T08:03:12.967Z"
   },
   {
     "id": "st-bitcoin-exchange-inflows-rea",
@@ -381,7 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-04T23:20:29.152Z"
+    "imported_at": "2026-12-05T08:03:12.967Z"
   },
   {
     "id": "st-token-terminal-to-acquire-ar",
@@ -397,23 +445,23 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.75,
-    "imported_at": "2026-12-04T23:20:29.152Z"
+    "imported_at": "2026-12-05T08:03:12.967Z"
   },
   {
-    "id": "st-cftc-sets-out-public-interes",
-    "title": "CFTC sets out public-interest test for prediction markets",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-04T17:48:49.000Z",
-    "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "st-chamberlain-is-giving-itself",
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-05T06:21:39.000Z",
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
     "type": "News",
-    "summary": "The rule comes as the US Senate advances nominees who would restore bipartisan representation at both the SEC and CFTC.",
-    "category": "Regulation and policy",
+    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, i",
+    "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-04T23:20:29.152Z"
+    "quality": 0.7,
+    "imported_at": "2026-12-05T08:03:14.311Z"
   },
   {
     "id": "st-trump-is-flip-flopping-on-je",
@@ -429,7 +477,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.310Z"
+    "imported_at": "2026-12-05T08:03:14.311Z"
   },
   {
     "id": "st-sonos-adds-iphone-home-scree",
@@ -445,7 +493,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.310Z"
+    "imported_at": "2026-12-05T08:03:14.311Z"
   },
   {
     "id": "st-1-top-cryptocurrency-to-buy",
@@ -461,7 +509,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:29.753Z"
+    "imported_at": "2026-12-05T08:03:13.732Z"
+  },
+  {
+    "id": "st-associate-professor-artifici",
+    "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
+    "source": "Auburn University",
+    "sourceId": "rss-auburn-university",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-03T22:34:37.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWxPdjNOUkktRUZ6T0xsUGdvTmJNRXd0STE0ZHlyVHNzRTQ5c3lKVlpkaXRTQllRYXkwOHhWajdrRGwyMV9mZUszQVFCR2JocHI4Sm94dmxPa0hzSUcteC1iY3pWZnlyZVhLUHdDV1ZKaEFQUHBIRVJJbnNnYmVhZ1diY0NoYXR4U3hWc2htR3Z5OHRZSVR3YmpSSldpdVNkRjdkUDBUQlRWTmZH?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWxPdjNOUkktRUZ6T0xsUGdvTmJNRXd0STE0ZHlyVHNzRTQ5c3lKVlpkaXRTQllRYXkwOHhWajdrRGwyMV9mZUszQVFCR2JocHI4Sm94dmxPa0hzSUcteC1iY3pWZnlyZVhLUHdDV1ZKaEFQUHBIRVJJbnNnYmVhZ1diY0NoYXR4U3hWc2htR3Z5OHRZSVR3YmpSSldpdVNkRjdkUDBUQlRWTm",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-05T08:03:14.207Z"
   },
   {
     "id": "st-the-reason-behind-crypto-s-p",
@@ -477,7 +541,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:29.753Z"
+    "imported_at": "2026-12-05T08:03:13.732Z"
   },
   {
     "id": "st-the-anti-corruption-agenda-m",
@@ -493,7 +557,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:29.753Z"
+    "imported_at": "2026-12-05T08:03:13.732Z"
   },
   {
     "id": "st-bitcoin-drops-12-as-quantum",
@@ -509,23 +573,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:29.753Z"
-  },
-  {
-    "id": "st-how-artificial-intelligence",
-    "title": "How artificial intelligence is offering new hope for stroke patients in Alaska",
-    "source": "University of Cincinnati",
-    "sourceId": "rss-university-of-cincinnati",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-02T22:44:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVdFUzcHZyS2JySUZDdjAzRGNsdkRJMnhTQkZNd0EzaWZhSTFHd2MzWkI2UjlzSkc3dEdHRTNCME5sc1BrWlJGTjAyNF85Nkw5T3VjMmhpRnhrRExOaHItMWJrUnpCZw?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVdFUzcHZyS2JySUZDdjAzRGNsdkRJMnhTQkZNd0EzaWZhSTFHd2MzWkI2UjlzSkc3dEdHRTNCME5sc1BrWlJGTjAyNF85Nkw5T3VjMmhpRnhrRExOaHItMWJrUnpCZw?oc=5\" target=\"_blank\">How artificial intelligence is offering new hope for stroke patients ",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:13.732Z"
   },
   {
     "id": "st-reassessing-the-gulf-s-advan",
@@ -541,7 +589,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:14.207Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -557,7 +605,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:14.207Z"
   },
   {
     "id": "st-trump-backed-cryptocurrency",
@@ -573,7 +621,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:29.753Z"
+    "imported_at": "2026-12-05T08:03:13.732Z"
   },
   {
     "id": "st-is-xrp-the-best-cryptocurren",
@@ -589,23 +637,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:29.753Z"
-  },
-  {
-    "id": "st-world-liberty-financial-the",
-    "title": "World Liberty Financial, the Trump family-backed cryptocurrency firm, struggles under pressure",
-    "source": "Le Monde.fr",
-    "sourceId": "rss-le-monde-fr",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-02T16:00:06.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaXBYRmFFdTZET2Y4azEtbE13eUI2d3BySUhqWlF3TU9QR285Vkhmc2I1cGxMcVBPaXlpMVlGNWU1LWR6Y2x1TDVyR3k5aUdfeDNEU1NsYzB1REsyeDNNTUNVeWluMzNDNkVUczdib0lZaEc1U3ZLNlZhbHNMbl9TX0JqS0FVdldnZE55UXh1emp2N0M1TmdpZ1BYN2RyRkNtQ0xFeVQ4MnUyTDJPcWpsOG0wVVVXUUVCOWNHaWE0MXc0ZUNNVXRCRXdPYjRmWnhDRzFRQnRFNmpwVHVZcHI3U2RDSTVMSzByMHBTcUdGUVpMaTQ?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaXBYRmFFdTZET2Y4azEtbE13eUI2d3BySUhqWlF3TU9QR285Vkhmc2I1cGxMcVBPaXlpMVlGNWU1LWR6Y2x1TDVyR3k5aUdfeDNEU1NsYzB1REsyeDNNTUNVeWluMzNDNkVUczdib0lZaEc1U3ZLNlZhbHNMbl9TX0JqS0FVdldnZE55UXh1emp2N0M1TmdpZ1BYN2RyRkNtQ0xFeVQ4MnUyTD",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:29.753Z"
+    "imported_at": "2026-12-05T08:03:13.732Z"
   },
   {
     "id": "st-where-the-name-artificial-in",
@@ -621,7 +653,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:14.207Z"
   },
   {
     "id": "st-artificial-intelligence-is-c",
@@ -637,7 +669,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:14.207Z"
   },
   {
     "id": "st-nyu-launches-faculty-led-art",
@@ -653,7 +685,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:14.207Z"
   },
   {
     "id": "st-artificial-intelligence-fear",
@@ -669,22 +701,22 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:14.207Z"
   },
   {
-    "id": "st-ai-labs-sitting-on-bombshell",
-    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-    "source": "The Guardian",
-    "sourceId": "rss-the-guardian",
+    "id": "st-artificial-intelligence-deve",
+    "title": "Artificial Intelligence Developers Testify Technology's Impact on American Lives - C-SPAN",
+    "source": "C-SPAN",
+    "sourceId": "rss-c-span",
     "author": "Google News (AI)",
-    "published_at": "2026-11-28T05:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
+    "published_at": "2026-12-01T05:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY09saTNScjZ4Q1MweGJLWjRSb0VJUm5BZ0gxYmo0VVRuNmFiTFdlMjlrTUpGSTB1aGROSXVWa21MS0xEQUFaYWlzOWtNanJseTlINTVTSEdURTladzk2OS1kWEw0VUlUT0RtTDBRVW5OM3FDZjMzUVhTZ0VmNElKenZ3RFByYWNrR2VFTkFXVEpUdHMxWmZkVG13SDRZWFJfZFV0S3d5ZEpnMVJ2QnBEU0k3eTVQQVhGWGJxVE9iYjM1MXU1YUVVdUlwTQ?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5\" tar",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNY09saTNScjZ4Q1MweGJLWjRSb0VJUm5BZ0gxYmo0VVRuNmFiTFdlMjlrTUpGSTB1aGROSXVWa21MS0xEQUFaYWlzOWtNanJseTlINTVTSEdURTladzk2OS1kWEw0VUlUT0RtTDBRVW5OM3FDZjMzUVhTZ0VmNElKenZ3RFByYWNrR2VFTkFXVEpUdHMxWmZkVG13SDRZWFJfZFV0S3d5ZEpnMV",
     "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-04T23:20:30.252Z"
+    "imported_at": "2026-12-05T08:03:14.207Z"
   }
 ]
