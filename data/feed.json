@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T17:18:02.088Z",
+  "generated_at": "2026-12-06T01:46:10.586Z",
   "mix": {
     "familiar": 6,
-    "discovery": 38
+    "discovery": 40
   },
   "items": [
     {
@@ -42,15 +42,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-tsmc-adds-100b-to-arizona-fa",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
       "category": "Regulation and policy",
@@ -65,6 +56,24 @@
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 9,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ccia-report-illustrates-expa",
+      "title": "CCIA Report Illustrates Expanding State Artificial Intelligence Regulation This Year",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-rebounds-to-44-600-a",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -114,11 +123,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-trump-media-reportedly-hit-b",
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-openai-and-anthropic-say-new",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-youtube-says-it-s-cutting-of",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -136,6 +154,15 @@
       "title": "Pebble’s $75 ring puts AI agents at your fingertips",
       "category": "Products and applications",
       "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-joint-statement-from-openai",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -180,15 +207,6 @@
       "id": "st-the-demand-for-frontier-inte",
       "title": "The demand for frontier intelligence",
       "category": "Research and development",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-openai-and-salesforce-expand",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "category": "Markets and business",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -249,6 +267,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-yo-one-of-the-most-pointless",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-fortnite-launches-its-next-e",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-and-anthropic-found-w",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-how-to-train-your-robot-with",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "category": "Products and applications",
@@ -258,26 +303,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-chamberlain-is-giving-itself",
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-mark-cuban-speaks-out-amid-c",
-      "title": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-a-great-new-app-for-saving-a",
-      "title": "A great new app for saving almost anything",
+      "id": "st-telepathic-instruments-co-fo",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
@@ -294,19 +321,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-associate-professor-artifici",
-      "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
-      "category": "Products and applications",
-      "bucket": "ai",
+      "id": "st-the-reason-behind-crypto-s-p",
+      "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-reason-behind-crypto-s-p",
-      "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-associate-professor-artifici",
+      "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -342,15 +369,6 @@
       "id": "st-human-intelligence-in-an-age",
       "title": "Human Intelligence in an Age of Artificial Intelligence",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial intelligence and the future of public opinion research",
-      "category": "Research and development",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
