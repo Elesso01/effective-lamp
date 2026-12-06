@@ -1,17 +1,17 @@
 # Weekly digest — week of 2026-12-06
 
-6 stories briefed · feed mix 6 familiar / 40 discovery.
+6 stories briefed · feed mix 7 familiar / 41 discovery.
 
 ## Top stories
-1. **Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar** (Markets and business · CoinDesk) — A top crypto development today
-2. **FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns** (Regulation and policy · CoinDesk) — A top crypto development today
-3. **YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts** (Products and applications · TechCrunch) — A top AI development today
-4. **Pebble’s $75 ring puts AI agents at your fingertips** (Products and applications · TechCrunch) — A top AI development today
-5. **Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat** (Crypto and AI intersections · CoinDesk) — A major development affecting both AI and blockchain
-6. **OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’** (Crypto and AI intersections · TechCrunch) — Outside your usual reads — worth a skim
+1. **Crypto market value plunges below $2 trillion after big tech encryption warning** (Markets and business · Reuters) — A top crypto development today
+2. **Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar** (Markets and business · CoinDesk) — A top crypto development today
+3. **Meta has cut 1.5M teen accounts following Australia social media ban: Reuters** (Regulation and policy · Cointelegraph) — A top AI development today
+4. **Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper** (Research and development · CoinDesk) — A top AI development today
+5. **OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat** (Crypto and AI intersections · Cointelegraph) — A major development affecting both AI and blockchain
+6. **Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat** (Crypto and AI intersections · CoinDesk) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’.
+- Discovery pick of the week: Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat.
 
 _News, not investment advice._

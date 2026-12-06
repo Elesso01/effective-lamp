@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T01:46:10.586Z",
+  "generated_at": "2026-12-06T13:42:03.639Z",
   "mix": {
-    "familiar": 6,
-    "discovery": 40
+    "familiar": 7,
+    "discovery": 41
   },
   "items": [
     {
@@ -38,6 +38,15 @@
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-meta-has-cut-1-5m-teen-accou",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -213,6 +222,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-openai-anthropic-say-cryptog",
+      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-binance-announces-post-quant",
       "title": "Binance announces post-quantum upgrade for blockchain security",
       "category": "Products and applications",
@@ -258,15 +276,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-memecoins-had-to-walk-so-tok",
-      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-yo-one-of-the-most-pointless",
       "title": "Yo, one of the most pointless apps ever, is back",
       "category": "Products and applications",
@@ -303,8 +312,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-telepathic-instruments-co-fo",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "id": "st-artificial-intelligence-emer",
+      "title": "Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-there-are-too-many-yearly-ap",
+      "title": "There are too many yearly app recaps",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
@@ -312,18 +330,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-1-top-cryptocurrency-to-buy",
-      "title": "1 Top Cryptocurrency to Buy Before January 2027",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-reason-behind-crypto-s-p",
-      "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
-      "category": "Markets and business",
+      "id": "st-telepathic-instruments-co-fo",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
@@ -334,6 +343,15 @@
       "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
       "category": "Products and applications",
       "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-reason-behind-crypto-s-p",
+      "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -384,6 +402,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-is-xrp-the-best-cryptocurren",
+      "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-where-the-name-artificial-in",
       "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
       "category": "Products and applications",
@@ -397,15 +424,6 @@
       "title": "Artificial intelligence is coming for cryptography",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-nyu-launches-faculty-led-art",
-      "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI",
-      "category": "Research and development",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
