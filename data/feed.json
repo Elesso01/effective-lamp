@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T13:42:03.639Z",
+  "generated_at": "2026-12-06T22:49:56.818Z",
   "mix": {
-    "familiar": 7,
+    "familiar": 5,
     "discovery": 41
   },
   "items": [
@@ -15,38 +15,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-custody-firm-anchorage-says",
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-in-new-sec-filing-nvidia-fau",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "id": "st-snl-lampoons-the-bipartisan",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-openai-s-annualized-revenue",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-meta-has-cut-1-5m-teen-accou",
-      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -55,6 +28,15 @@
       "title": "Here’s what happened in crypto today",
       "category": "Regulation and policy",
       "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-meta-has-cut-1-5m-teen-accou",
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+      "category": "Regulation and policy",
+      "bucket": "ai",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -78,8 +60,26 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-rebounds-to-44-600-a",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "id": "st-unpacking-the-way-ai-threats",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-peak-fear-bitcoin-vix-surged",
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-rebounds-as-openai-a",
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 8.5,
@@ -123,11 +123,29 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-margin-calls-are-going-out-a",
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-vibe-coding-startup-anything",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-techcrunch-mobility-motional",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-pangram-ceo-says-we-should-n",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -143,24 +161,6 @@
     {
       "id": "st-youtube-says-it-s-cutting-of",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-xgimi-elfin-flip-4k-projecto",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-pebble-s-75-ring-puts-ai-age",
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -222,6 +222,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-france-s-defi-liability-prop",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-openai-anthropic-say-cryptog",
       "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
       "category": "Crypto and AI intersections",
@@ -258,20 +267,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-why-metaplanet-might-sell-bi",
-      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-apple-could-build-an-app-sto",
+      "title": "Apple could build an App Store for AI agents",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-fincen-delays-mexc-transfer",
-      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-youtube-is-demonetizing-ai-m",
+      "title": "YouTube is demonetizing AI music",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -294,19 +303,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-and-anthropic-found-w",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-to-train-your-robot-with",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "category": "Products and applications",
-      "bucket": "ai",
+      "id": "st-extreme-panic-in-crypto-sect",
+      "title": "‘Extreme panic’ in crypto sector as assets lose US$200b on NSA warning",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -330,9 +330,18 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-telepathic-instruments-co-fo",
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "category": "Products and applications",
+      "id": "st-cryptocurrency-market-value",
+      "title": "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-reason-behind-crypto-s-p",
+      "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
@@ -343,15 +352,6 @@
       "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-reason-behind-crypto-s-p",
-      "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -384,8 +384,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-human-intelligence-in-an-age",
-      "title": "Human Intelligence in an Age of Artificial Intelligence",
+      "id": "st-where-the-name-artificial-in",
+      "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -393,26 +393,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-trump-backed-cryptocurrency",
-      "title": "Trump-backed cryptocurrency melts down",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-is-xrp-the-best-cryptocurren",
-      "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-where-the-name-artificial-in",
-      "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
+      "id": "st-global-consultations-on-educ",
+      "title": "Global consultations on education in the age of AI",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,

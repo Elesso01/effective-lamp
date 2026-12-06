@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T13:42:03.663Z",
-  "count": 2,
+  "generated_at": "2026-12-06T22:49:56.845Z",
+  "count": 1,
   "alerts": [
     {
       "id": "st-fincen-delays-u-s-transfer-b",
@@ -9,14 +9,6 @@
       "source": "CoinDesk",
       "published_at": "2026-12-05T14:28:51.000Z",
       "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
-    },
-    {
-      "id": "st-custody-firm-anchorage-says",
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "category": "Regulation and policy",
-      "source": "CoinDesk",
-      "published_at": "2026-12-04T23:59:34.000Z",
-      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
     }
   ]
 }
