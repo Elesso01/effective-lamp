@@ -1,25 +1,34 @@
 {
-  "generated_at": "2026-12-06T22:49:56.818Z",
+  "generated_at": "2026-12-07T08:35:07.950Z",
   "mix": {
-    "familiar": 5,
-    "discovery": 41
+    "familiar": 6,
+    "discovery": 39
   },
   "items": [
-    {
-      "id": "st-fincen-delays-u-s-transfer-b",
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
     {
       "id": "st-snl-lampoons-the-bipartisan",
       "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bn254-explained-what-ethereu",
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-cryptography-behind-tornado",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -60,6 +69,51 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-bitcoin-jumps-2-after-steepe",
+      "title": "Bitcoin jumps 2% after steepest weekly slide since Three Arrows' collapse",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-u-k-s-third-largest-lender-l",
+      "title": "U.K.'s third-largest lender, Lloyds Bank, joins the FCA’s crypto asset register",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-xrp-ledger-tests-quantum-saf",
+      "title": "XRP Ledger tests quantum-safe security without restarting its network",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-google-openai-and-anthropic",
+      "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-binance-moves-248-600-bitcoi",
+      "title": "Binance moves 248,600 bitcoin, worth $11 billion, to new wallets after AI warnings",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-unpacking-the-way-ai-threats",
       "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
       "category": "Crypto and AI intersections",
@@ -82,42 +136,6 @@
       "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-iran-restricts-bank-withdraw",
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-stablecoin-demand-lowers-u-s",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-lottura-unveils-blockchain-b",
-      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-falls-below-42-000-l",
-      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -222,17 +240,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-france-s-defi-liability-prop",
-      "title": "France’s DeFi liability proposal could leave platforms paying",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-openai-anthropic-say-cryptog",
-      "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "id": "st-nsa-mulls-restrictions-on-ai",
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 7.5,
@@ -240,26 +249,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-binance-announces-post-quant",
-      "title": "Binance announces post-quantum upgrade for blockchain security",
-      "category": "Products and applications",
-      "bucket": "crypto",
+      "id": "st-crypto-fights-back-did-ai-fi",
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bronx-man-charged-with-6m-cr",
-      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-trump-media-transfers-25m-to",
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "id": "st-france-s-defi-liability-prop",
+      "title": "France’s DeFi liability proposal could leave platforms paying",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -278,6 +278,15 @@
     {
       "id": "st-youtube-is-demonetizing-ai-m",
       "title": "YouTube is demonetizing AI music",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-are-universities-ready-for-t",
+      "title": "Are universities ready for the age of artificial intelligence?",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -312,27 +321,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-emer",
-      "title": "Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-there-are-too-many-yearly-ap",
       "title": "There are too many yearly app recaps",
       "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-cryptocurrency-market-value",
-      "title": "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off",
-      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
@@ -343,15 +334,6 @@
       "title": "The reason behind crypto's plunge could reach far beyond the digital currency",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-associate-professor-artifici",
-      "title": "Associate professor: Artificial intelligence agents opening the door to self-improving systems",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -384,17 +366,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-where-the-name-artificial-in",
-      "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
-      "category": "Products and applications",
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial intelligence and the future of public opinion research",
+      "category": "Research and development",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-global-consultations-on-educ",
-      "title": "Global consultations on education in the age of AI",
+      "id": "st-is-xrp-the-best-cryptocurren",
+      "title": "Is XRP the Best Cryptocurrency You Can Buy Right Now?",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-where-the-name-artificial-in",
+      "title": "Where the name artificial intelligence came from and why super intelligence is something else altogether",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
