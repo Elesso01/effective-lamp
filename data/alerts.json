@@ -1,5 +1,22 @@
 {
-  "generated_at": "2026-12-07T08:35:07.980Z",
-  "count": 0,
-  "alerts": []
+  "generated_at": "2026-12-08T02:19:03.417Z",
+  "count": 2,
+  "alerts": [
+    {
+      "id": "st-u-s-senate-advances-new-sec",
+      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T23:21:40.000Z",
+      "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
+    },
+    {
+      "id": "st-too-early-for-supreme-court",
+      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-07T19:09:10.000Z",
+      "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings"
+    }
+  ]
 }
