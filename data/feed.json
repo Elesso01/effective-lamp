@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T15:41:00.222Z",
+  "generated_at": "2026-12-09T01:56:40.377Z",
   "mix": {
-    "familiar": 8,
-    "discovery": 39
+    "familiar": 6,
+    "discovery": 42
   },
   "items": [
     {
-      "id": "st-eu-policy-makers-propose-ban",
-      "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
+      "id": "st-u-s-sec-pushes-framework-for",
+      "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
@@ -15,8 +15,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-the-new-york-times-sues-spac",
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "id": "st-microsoft-ai-agents-evade-hu",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
@@ -33,19 +33,10 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-qivalis-begins-euro-stableco",
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-eu-weighs-kucoin-transaction",
-      "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "id": "st-sec-proposes-broker-dealer-o",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
       "category": "Regulation and policy",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -60,8 +51,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-new-york-times-sues-spacex-o",
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "id": "st-exclusive-us-nsa-weighing-re",
+      "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 9,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-in-f",
+      "title": "Artificial intelligence in Fintech: US legal and regulatory perspectives",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 9,
@@ -78,13 +78,49 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-the-year-the-techlash-came-t",
-      "title": "The year the techlash came to city council",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "id": "st-wall-street-heavyweight-broa",
+      "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-gamestop-exits-its-entire-bi",
+      "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-s-wild-west-lending-e",
+      "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-u-s-finalizes-401-k-rule-all",
+      "title": "U.S. finalizes 401(k) rule allowing crypto in retirement plans, even as market slides",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-microsoft-warns-ai-could-cra",
+      "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-beyond-bitcoin-how-wall-stre",
@@ -105,53 +141,35 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-tether-plans-to-bring-stable",
-      "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-robotics-startup-mecka-raise",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-inside-bitcoin-developers-ne",
-      "title": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-concept-raises-18m-to-teach",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-holding",
-      "title": "Live updates: Bitcoin holding near $47,000 as quantum upgrade proposal gets debated",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-anthropic-bans-use-of-claude",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ubs-taps-galaxy-to-help-weal",
-      "title": "UBS taps Galaxy to help wealth clients shift crypto holdings into ETPs",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-and-the-dollar-are-s",
-      "title": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-teamviewer-urges-immediate-s",
-      "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+      "id": "st-scaling-a-coordinated-respon",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 8,
@@ -159,18 +177,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-grubhub-co-founder-s-ai-nati",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "id": "st-perplexity-builds-and-secure",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-inco-ai-wants-to-speed-up-ai",
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "category": "Research and development",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -179,15 +188,6 @@
     {
       "id": "st-millennium-expands-access-to",
       "title": "Millennium expands access to OpenAI models and expertise",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-instinct-and-doordash-team-u",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -231,35 +231,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-pillsbury-is-rethinking-acce",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-demand-for-frontier-inte",
-      "title": "The demand for frontier intelligence",
+      "id": "st-anthropic-restricts-frontier",
+      "title": "Anthropic restricts frontier AI models from code-breaking research",
       "category": "Research and development",
       "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-crypto-hacks-nearly-triple-a",
-      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-zcash-poll-sees-near-unanimo",
-      "title": "Zcash poll sees near-unanimous support for quantum security measures",
+      "id": "st-gamestop-empties-bitcoin-hol",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -267,26 +249,71 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-higher-interest-rates-will-h",
-      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "id": "st-nexo-eyes-two-crypto-exchang",
+      "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+      "category": "Startups and companies",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-tether-plans-stake-in-ethena",
+      "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-in-401-k-s-gets-new-g",
+      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-consolidates-near-47",
+      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-agents-of-change-the-current",
+      "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-anthropic-blocks-claude-from",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-apechain-plans-restart-after",
-      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-      "category": "Security and privacy",
+      "id": "st-apple-s-robot-homeview-may-l",
+      "title": "Apple’s robot HomeView may launch next year",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-uco-responds-to-workforce-ne",
-      "title": "UCO Responds to Workforce Needs with Three-Year Bachelor’s Degree in Artificial Intelligence",
+      "id": "st-doj-links-megaspeed-to-alleg",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -294,19 +321,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-roblox-s-ai-game-making-tool",
-      "title": "Roblox’s AI game-making tool is rolling out in the US",
+      "id": "st-vampire-survivors-is-joining",
+      "title": "Vampire Survivors is joining Netflix’s TV games lineup",
       "category": "Products and applications",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-life360-s-new-apple-watch-ap",
-      "title": "Life360’s new Apple Watch app tracks kids who don’t have a smartphone",
+      "id": "st-a-data-center-trade-group-se",
+      "title": "A data center trade group set new standards for companies",
       "category": "Products and applications",
-      "bucket": "crypto",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -330,8 +357,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-cryptocurrency-market-value",
-      "title": "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off",
+      "id": "st-mark-cuban-speaks-out-amid-c",
+      "title": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -339,8 +366,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-1-top-cryptocurrency-to-buy",
-      "title": "1 Top Cryptocurrency to Buy Before January 2027",
+      "id": "st-cryptocurrency-market-value",
+      "title": "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -361,6 +388,15 @@
       "title": "The Anti-Corruption Agenda Must Address Cryptocurrency’s Role",
       "category": "Markets and business",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial intelligence and the future of public opinion research",
+      "category": "Research and development",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -397,33 +433,6 @@
       "title": "This Artificial Intelligence (AI) Stock Is the Key to the AI Trade, According to Jim Cramer (Hint: It's Not Nvidia)",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-global-consultations-on-educ",
-      "title": "Global consultations on education in the age of AI",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bringing-artificial-intellig",
-      "title": "Bringing artificial intelligence into orbit",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-is-c",
-      "title": "Artificial intelligence is coming for cryptography",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"

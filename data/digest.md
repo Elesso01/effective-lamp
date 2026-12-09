@@ -1,17 +1,17 @@
-# Weekly digest — week of 2026-12-08
+# Weekly digest — week of 2026-12-09
 
-6 stories briefed · feed mix 8 familiar / 39 discovery.
+6 stories briefed · feed mix 6 familiar / 42 discovery.
 
 ## Top stories
-1. **Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027** (Markets and business · CoinDesk) — A top crypto development today
-2. **The crypto-Congress honeymoon is over. Next up in 2027: scrutiny** (Markets and business · CoinDesk) — A top crypto development today
-3. **The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work** (Regulation and policy · TechCrunch) — A top AI development today
-4. **Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million** (Products and applications · TechCrunch) — A top AI development today
-5. **Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi** (Crypto and AI intersections · Cointelegraph) — A major development affecting both AI and blockchain
-6. **Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
+1. **Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business** (Markets and business · CoinDesk) — A top crypto development today
+2. **GameStop exits its entire bitcoin position at nearly 20% below purchase price** (Markets and business · CoinDesk) — A top crypto development today
+3. **Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers** (Regulation and policy · TechCrunch) — A top AI development today
+4. **Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round** (Startups and companies · TechCrunch) — A top AI development today
+5. **Bitcoin steadies above near-3-year low, but worries over AI risks persist** (Crypto and AI intersections · Reuters) — A major development affecting both AI and blockchain
+6. **Anthropic restricts frontier AI models from code-breaking research** (Research and development · Cointelegraph) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment.
+- Discovery pick of the week: Anthropic restricts frontier AI models from code-breaking research.
 
 _News, not investment advice._
