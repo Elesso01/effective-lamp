@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-09T18:02:09.713Z",
+  "generated_at": "2026-12-10T08:53:42.521Z",
   "mix": {
-    "familiar": 6,
+    "familiar": 8,
     "discovery": 37
   },
   "items": [
     {
-      "id": "st-crypto-long-short-crypto-had",
-      "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-new-lummis-bill-would-bar-bi",
+      "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
       "score": 10.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-billionaire-investor-chamath",
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "id": "st-ai-drug-discovery-startup-va",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
@@ -24,35 +24,35 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-wall-street-already-has-the",
-      "title": "Wall Street already has the customers crypto wants",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-polymarket-says-secured-fund",
-      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "id": "st-senator-hawley-introduces-a",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
       "category": "Regulation and policy",
       "bucket": "ai",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-ethereum-foundation-bitmine",
-      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
+      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-hong-kong-passes-crypto-tax",
+      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-lummis-says-us-regulators-co",
+      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -69,8 +69,35 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-solana-aims-to-get-ahead-of",
-      "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
+      "id": "st-artificial-intelligence-in-f",
+      "title": "Artificial intelligence in Fintech: US legal and regulatory perspectives",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-california-bill-to-strengthe",
+      "title": "California bill to strengthen artificial intelligence guardrails; lawmakers aim to slow development of self-improving AI",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-eu-announces-digital-euro-de",
+      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-this-137-desktop-bitcoin-min",
+      "title": "This $137 desktop bitcoin miner offers a one-in-25,400 annual shot at $150,000",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -78,8 +105,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-stablecoins-had-a-rough-2026",
-      "title": "Stablecoins had a rough 2026. Wall Street and AI agents could drive their next wave of growth",
+      "id": "st-bitcoin-falls-back-to-49-000",
+      "title": "Bitcoin falls back to $49,000 ahead of U.S. CPI inflation report",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-uk-s-nscale-pauses-construct",
+      "title": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 8.5,
@@ -87,17 +123,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-how-parody-of-cloudflare-s-c",
-      "title": "How parody of Cloudflare's CEO's tweets spiraled into speculation of a security breach",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-u-s-occ-treasury-finishing-g",
-      "title": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
+      "id": "st-some-u-s-house-democrats-thi",
+      "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -105,35 +132,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-google-researchers-model-21",
-      "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-ai-threat-isn-t-immediate-bu",
+      "title": "AI threat isn't immediate, but companies and networks should be moving to PQC compliance, CISA official says",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-climbs",
-      "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
-      "category": "Markets and business",
+      "id": "st-fed-raises-interest-rates-by",
+      "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+      "category": "Startups and companies",
       "bucket": "crypto",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-economist-asks-if-bitcoi",
-      "title": "The Economist asks if bitcoin is dead. Its record says otherwise",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-as-google-launches-its-ai-ag",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "id": "st-nothing-plans-to-be-more-tha",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -141,36 +159,18 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-chatgpt-is-once-again-apple",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "id": "st-former-product-chief-at-x-la",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "category": "Products and applications",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-founder-who-sold-fig-to-amaz",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-karta-raises-50m-series-b-to",
-      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-sequoia-backed-astrocade-bet",
-      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-      "category": "Startups and companies",
+      "id": "st-world-mechanics-launches-wit",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -186,18 +186,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-agentphone-raises-4-5m-to-gi",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-google-launches-gemini-minis",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "category": "Products and applications",
+      "id": "st-how-much-water-and-electrici",
+      "title": "How much water and electricity does AI use?",
+      "category": "Research and development",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -249,17 +240,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-sierra-completes-3-months-of",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
+      "id": "st-anthropic-s-elliptic-curve-a",
+      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-reclaims-50k-as-mark",
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "id": "st-broadridge-pilots-stock-toke",
+      "title": "Broadridge pilots stock tokenization for employee shareholders",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -267,82 +258,91 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-google-researchers-bitcoin-q",
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "category": "Research and development",
+      "id": "st-fed-s-warsh-holds-hawkish-li",
+      "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-cypherpunk-moves-to-shore-up",
+      "title": "Cypherpunk moves to shore up share price with reverse stock split",
+      "category": "Markets and business",
       "bucket": "ai",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-s-race-to-pqai-will",
-      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-anxiety-and-housing-costs",
-      "title": "AI anxiety and housing costs push young US adults toward speculation",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-xbox-now-lets-you-create-cus",
-      "title": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
-      "category": "Products and applications",
+      "id": "st-fed-raises-rates-by-25-basis",
+      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+      "category": "Startups and companies",
       "bucket": "crypto",
-      "score": 7,
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-transition-to-post-quant",
-      "title": "The transition to post-quantum cryptography is urgent but confusing",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-6g-hype-cycle-has-just-b",
-      "title": "The 6G hype cycle has just begun",
-      "category": "Research and development",
+      "id": "st-openai-says-chatgpt-has-new",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-verge-s-guide-to-the-bes",
-      "title": "The Verge’s guide to the best gifts under $100",
-      "category": "Products and applications",
-      "bucket": "crypto",
+      "id": "st-just-how-shady-is-trump-s-nv",
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "category": "Markets and business",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ferrari-s-ceo-blames-the-luc",
-      "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-q-a-how-are-ai-encryption-fe",
-      "title": "Q&A: How are AI encryption fears impacting the cryptocurrency industry?",
+      "id": "st-q-a-how-are-fears-that-ai-co",
+      "title": "Q&A: How are fears that AI could weaken encryption affecting the cryptocurrency industry?",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-trading-away-our-humanity-to",
+      "title": "Trading Away Our Humanity to Artificial Intelligence",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-agents-of-change-the-current",
+      "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ai-is-for-every-major-new-uc",
+      "title": "AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-artificial-intelligence",
+      "title": "How Artificial Intelligence Got Its Name",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -350,6 +350,15 @@
     {
       "id": "st-extreme-panic-in-crypto-sect",
       "title": "‘Extreme panic’ in crypto sector as assets lose US$200b on NSA warning",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-cryptocurrency-works-kno",
+      "title": "How Cryptocurrency Works – Know What Can’t Be Undone Before You Buy",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -388,6 +397,15 @@
       "title": "The Anti-Corruption Agenda Must Address Cryptocurrency’s Role",
       "category": "Markets and business",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-21-2-of-cathie-wood-s-portfo",
+      "title": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks",
+      "category": "Markets and business",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
