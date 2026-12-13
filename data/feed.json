@@ -1,28 +1,10 @@
 {
-  "generated_at": "2026-12-12T19:50:03.821Z",
+  "generated_at": "2026-12-13T08:43:28.036Z",
   "mix": {
-    "familiar": 6,
+    "familiar": 4,
     "discovery": 41
   },
   "items": [
-    {
-      "id": "st-spacex-is-building-a-64-foot",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-anthropic-co-founder-tom-bro",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
     {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
@@ -141,6 +123,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-google-may-have-paused-its-w",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-ex-openai-and-anthropic-safe",
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "category": "Products and applications",
@@ -172,15 +163,6 @@
       "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
       "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-zoox-co-founder-s-newest-pro",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -231,6 +213,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-hylo-offers-10-bounty-to-rec",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-coinbase-chief-armstrong-say",
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "category": "Crypto and AI intersections",
@@ -276,15 +267,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-eyes-45k-as-oil-tumb",
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-researchers-derailed-ai-cybe",
       "title": "Researchers derailed AI cyberattacks with video games",
       "category": "Research and development",
@@ -312,10 +294,46 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-the-bad-news-years-of-artifi",
+      "title": "🔥 The bad news years of artificial intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-talk",
+      "title": "Artificial intelligence talks a good game, but it has nothing to lose",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-artificial-intelligence-and",
       "title": "Artificial Intelligence and the Ethics of Self-Study",
       "category": "Research and development",
       "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-georgia-man-indicted-in-case",
+      "title": "Georgia man indicted in case over alleged cryptocurrency payments to ISIS affiliates",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-why-the-cryptocurrency-xrp-i",
+      "title": "Why the Cryptocurrency XRP Is Down Today",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -339,45 +357,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-baltimore-sues-cryptocurrenc",
-      "title": "Baltimore sues cryptocurrency kiosk companies over alleged consumer fraud",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-can-cryptography-help-us-tru",
-      "title": "Can cryptography help us trust artificial intelligence?",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-agents-of-change-the-current",
       "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-new-graduate-class-on-artifi",
-      "title": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-study-artificial-intelligenc",
-      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare",
-      "category": "Research and development",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -393,10 +375,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-dol-finalizes-401-k-rule-cle",
-      "title": "DOL finalizes 401(k) rule clearing the way for cryptocurrency, private equity investments",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-what-a-year-experimenting-wi",
+      "title": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning - Modern War Institute -",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -411,8 +393,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-pares-gains-as-conce",
-      "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
+      "id": "st-cryptocurrency-crash-exacerb",
+      "title": "Cryptocurrency crash exacerbates the sector’s problems in Switzerland",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
