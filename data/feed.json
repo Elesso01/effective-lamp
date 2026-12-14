@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-13T08:43:28.036Z",
+  "generated_at": "2026-12-14T03:51:46.783Z",
   "mix": {
-    "familiar": 4,
-    "discovery": 41
+    "familiar": 6,
+    "discovery": 38
   },
   "items": [
     {
-      "id": "st-here-s-what-happened-in-cryp",
-      "title": "Here’s what happened in crypto today",
+      "id": "st-kalshi-asks-scotus-not-to-st",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-ethereum-s-25-day-staking-wa",
+      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-holders-moved-30b-ou",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -15,8 +33,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-mesh-expands-into-brazil-wit",
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "id": "st-vitalik-not-selling-og-bitco",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-here-s-what-happened-in-cryp",
+      "title": "Here’s what happened in crypto today",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -42,13 +69,31 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ad-law-reading-room-the-cons",
-      "title": "Ad Law Reading Room: \"The Constitution of Artificial Intelligence,\" by Ramakrishnan and West",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "id": "st-blockchain-based-bank-n3xt-b",
+      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-s-security-scare-rai",
+      "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-rare-bitcoin-collectibles-li",
+      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-staking-pioneer-baby",
@@ -78,53 +123,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-australian-crypto-app-bamboo",
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "id": "st-in-2027-apple-could-launch-s",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
       "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8.5,
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-a-darwinian-market-is-coming",
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-claude-users-biggest-request",
+      "title": "Claude users’ biggest request is AI safety",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-rebounds-toward-48-0",
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-after-ai-ate-the-seed-fundin",
-      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-agents-went-mainstream-in",
-      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-google-may-have-paused-its-w",
-      "title": "Google may have paused its work with data labeling startup Mercor",
+      "id": "st-the-quiet-dc-outfit-that-hel",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
       "category": "Startups and companies",
       "bucket": "ai",
       "score": 8,
@@ -132,8 +150,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ex-openai-and-anthropic-safe",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "id": "st-techcrunch-mobility-rivian-s",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -141,8 +159,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-reportedly-sees-major",
-      "title": "OpenAI reportedly sees major revenue slowdown",
+      "id": "st-there-s-more-to-the-ai-vikin",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -150,19 +168,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-best-apps-for-tracking-y",
-      "title": "The best apps for tracking your reading and discovering new books",
-      "category": "Markets and business",
+      "id": "st-researchers-found-that-video",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "category": "Research and development",
       "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-skylight-buddy-is-a-kid-frie",
-      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-      "category": "Products and applications",
-      "bucket": "crypto",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -213,6 +222,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-bitcoin-snaps-9-week-losing",
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-australian-pm-to-discuss-wav",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-hylo-offers-10-bounty-to-rec",
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "category": "Security and privacy",
@@ -231,38 +258,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-scaramucci-says-bitcoin-s-pr",
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ecb-considering-adaptable-di",
-      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-us-lawmaker-moves-to-block-c",
-      "title": "US lawmaker moves to block CFTC’s prediction market framework",
-      "category": "Markets and business",
+      "id": "st-opinion-can-artificial-intel",
+      "title": "Opinion | Can Artificial Intelligence Write Good Novels?",
+      "category": "Products and applications",
       "bucket": "ai",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ledger-finds-7-more-apps-aff",
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "category": "Security and privacy",
+      "id": "st-boox-s-picco-takes-the-tiny",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -276,55 +285,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-s-new-water-and-power",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ledger-tells-taproot-users-t",
-      "title": "Ledger tells Taproot users to move funds",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-bad-news-years-of-artifi",
-      "title": "🔥 The bad news years of artificial intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-artificial-intelligence-talk",
       "title": "Artificial intelligence talks a good game, but it has nothing to lose",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial Intelligence and the Ethics of Self-Study",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-georgia-man-indicted-in-case",
-      "title": "Georgia man indicted in case over alleged cryptocurrency payments to ISIS affiliates",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -357,9 +321,36 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-baltimore-sues-cryptocurrenc",
+      "title": "Baltimore sues cryptocurrency kiosk companies over alleged consumer fraud",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-agents-of-change-the-current",
       "title": "Agents of Change: The Current State of Artificial Intelligence Policy",
       "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-new-graduate-class-on-artifi",
+      "title": "New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-study-artificial-intelligenc",
+      "title": "Study: Artificial Intelligence Can Connect People to Much-Needed HIV Healthcare",
+      "category": "Research and development",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -375,19 +366,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-what-a-year-experimenting-wi",
-      "title": "What a Year Experimenting with Artificial Intelligence Taught Us About the Art of Military Planning - Modern War Institute -",
-      "category": "Products and applications",
-      "bucket": "ai",
+      "id": "st-dol-finalizes-401-k-rule-cle",
+      "title": "DOL finalizes 401(k) rule clearing the way for cryptocurrency, private equity investments",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-s-struggles-raise-a",
-      "title": "Bitcoin’s Struggles Raise a Key Question for Investors",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-ai-safety-can-t-wait-we-need",
+      "title": "AI safety can't wait—We need bold action now to protect the public",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"

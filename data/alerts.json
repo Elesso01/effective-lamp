@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-13T08:43:28.058Z",
-  "count": 1,
+  "generated_at": "2026-12-14T03:51:46.812Z",
+  "count": 2,
   "alerts": [
+    {
+      "id": "st-kalshi-asks-scotus-not-to-st",
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-13T19:30:00.000Z",
+      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto"
+    },
     {
       "id": "st-defi-protocol-collected-2-68",
       "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",

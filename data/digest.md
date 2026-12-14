@@ -1,17 +1,17 @@
-# Weekly digest — week of 2026-12-13
+# Weekly digest — week of 2026-12-14
 
-6 stories briefed · feed mix 4 familiar / 41 discovery.
+6 stories briefed · feed mix 6 familiar / 38 discovery.
 
 ## Top stories
-1. **Hylo offers 10% bounty to recover funds after $9.86M Solana exploit** (Security and privacy · Cointelegraph) — A top crypto development today
-2. **Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits** (Markets and business · CoinDesk) — A top crypto development today
-3. **Google may have paused its work with data labeling startup Mercor** (Startups and companies · TechCrunch) — A top AI development today
-4. **Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers** (Products and applications · TechCrunch) — A top AI development today
-5. **Bitcoin steadies above near-3-year low, but worries over AI risks persist** (Crypto and AI intersections · Reuters) — A major development affecting both AI and blockchain
-6. **A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
+1. **Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week** (Regulation and policy · Cointelegraph) — A top crypto development today
+2. **Kalshi asks SCOTUS not to step in yet: State of Crypto** (Regulation and policy · CoinDesk) — A top crypto development today
+3. **Claude users’ biggest request is AI safety** (Products and applications · TechCrunch) — A top AI development today
+4. **The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’** (Startups and companies · TechCrunch) — A top AI development today
+5. **Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs** (Crypto and AI intersections · CoinDesk) — A major development affecting both AI and blockchain
+6. **In 2027, Apple could launch smart glasses and so many iPhones** (Products and applications · TechCrunch) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error.
+- Discovery pick of the week: In 2027, Apple could launch smart glasses and so many iPhones.
 
 _News, not investment advice._
