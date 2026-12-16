@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:39:37.409Z",
+  "generated_at": "2026-12-16T09:14:09.439Z",
   "mix": {
     "familiar": 5,
     "discovery": 40
@@ -15,17 +15,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-as-stripe-shows-no-signs-of",
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "id": "st-here-s-what-happened-in-cryp",
+      "title": "Here’s what happened in crypto today",
       "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-tests-faster-stakin",
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "id": "st-rushing-to-quantum-safe-wall",
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 9.5,
@@ -33,8 +33,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-here-s-what-happened-in-cryp",
-      "title": "Here’s what happened in crypto today",
+      "id": "st-wisdomtree-secures-sec-relie",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -49,6 +49,24 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-strategy-s-bitcoin-floor-fal",
+      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-u-s-cftc-weighs-wider-tradin",
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-u-s-senator-warren-previews",
@@ -87,62 +105,53 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-australia-sold-half-its-gold",
-      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-      "category": "Markets and business",
+      "id": "st-meta-brings-muse-to-india-af",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8.5,
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-slips-b",
-      "title": "Live updates: Bitcoin slips below $45,000 as stocks continue to struggle",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-allstate-finally-admits-mass",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-goodfire-one-of-openai-s-saf",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-nvidia-is-latest-to-challeng",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-a-new-kind-of-cyberattack-is",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-dynamic-weird-machine-progra",
       "title": "Dynamic Weird Machine Programming",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-gm-s-ceo-succession-plans-ar",
-      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-apple-expands-the-app-store",
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-nvidia-reportedly-pauses-ai",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-metlife-confirms-data-breach",
-      "title": "MetLife confirms data breach after November cyberattack",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 8,
@@ -186,8 +195,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-us-stablecoin-rules-could-pu",
-      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "id": "st-bitcoin-could-bottom-at-40k",
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -195,8 +204,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-us-producer-prices-fall-less",
-      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "id": "st-crypto-insurers-could-scruti",
+      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -204,26 +213,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-google-cloud-shuts-down-bloc",
-      "title": "Google Cloud shuts down blockchain node services amid institutional push",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-listings-could-suck-oxyge",
-      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-hong-kong-taps-wholesale-cbd",
-      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+      "id": "st-ava-labs-ceo-denies-promotin",
+      "title": "Ava Labs CEO denies promoting prediction markets amid Turkey probe",
       "category": "Markets and business",
       "bucket": "ai",
       "score": 7.5,
@@ -231,11 +222,65 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ledger-traces-private-key-vu",
-      "title": "Ledger traces private key vulnerability to operating system bug",
-      "category": "Security and privacy",
+      "id": "st-bitcoin-dormant-for-15-years",
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-opinion-bitcoin-s-plunge-sho",
+      "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-sky-blue-is-the-future-of-lg",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-gemini-s-computer-use-is-now",
+      "title": "Gemini’s computer use is now free on Mac",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-shif",
+      "title": "Artificial intelligence shifts college computer science options",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-new-york-times-reaches-a",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-skylight-s-latest-smart-cale",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -249,27 +294,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ai-is-getting-smarter-and-be",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-google-s-lyria-4-lays-out-a",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "id": "st-artificial-intelligence-for",
+      "title": "Artificial intelligence for peer review",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-nintendo-s-switch-2-pro-cont",
-      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
-      "category": "Markets and business",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -280,33 +307,6 @@
       "title": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-got-1-000-3-magnificent-arti",
-      "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-ai-a",
-      "title": "Artificial Intelligence (AI) Across Public Health",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-harnessing-artificial-intell",
-      "title": "Harnessing Artificial Intelligence to Strengthen Financial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -402,10 +402,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-q-a-how-are-ai-encryption-fe",
-      "title": "Q&A: How are AI encryption fears impacting the cryptocurrency industry?",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-trading-away-our-humanity-to",
+      "title": "Trading Away Our Humanity to Artificial Intelligence",
+      "category": "Markets and business",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
