@@ -1,7 +1,15 @@
 {
-  "generated_at": "2026-12-17T20:38:37.265Z",
-  "count": 1,
+  "generated_at": "2026-12-18T05:37:44.669Z",
+  "count": 2,
   "alerts": [
+    {
+      "id": "st-cash-app-builder-block-to-pa",
+      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-17T21:47:02.000Z",
+      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
+    },
     {
       "id": "st-kraken-s-parent-bets-on-toke",
       "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
