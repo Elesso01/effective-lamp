@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T15:07:10.529Z",
+  "generated_at": "2026-12-18T20:37:47.201Z",
   "mix": {
-    "familiar": 8,
-    "discovery": 38
+    "familiar": 6,
+    "discovery": 40
   },
   "items": [
     {
@@ -15,11 +15,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-coinbase-s-base-enlists-aave",
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 10.5,
+      "id": "st-advancedmd-takes-healthcare",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -51,24 +51,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-crypto-firms-make-case-for-f",
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-tp-link-changed-its-name-to",
-      "title": "TP-Link changed its name to Arqorem in the US",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-not-bitcoin-not-ethereum-thi",
       "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
       "category": "Markets and business",
@@ -76,6 +58,24 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bullish-equiniti-plan-to-mak",
+      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-coinbase-taps-former-deribit",
+      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-s-year-in-summary-mo",
@@ -87,8 +87,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-slips-t",
-      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+      "id": "st-live-updates-bitcoin-pulls-o",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -123,11 +123,47 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-crypto-for-advisors-payments",
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
+      "id": "st-techcrunch-s-2027-event-cale",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-adds-live-video-chat",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-staying-in-the-loop-measurin",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-introducing-gpt-live-1-2-wit",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -153,15 +189,6 @@
       "id": "st-vw-spinoff-scout-motors-will",
       "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
       "category": "Markets and business",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-mercor-acknowledges-customer",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "category": "Startups and companies",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -195,29 +222,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-dynamic-weird-machine-progra",
-      "title": "Dynamic Weird Machine Programming",
-      "category": "Security and privacy",
+      "id": "st-bitcoin-reclaims-45k-as-japa",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "category": "Startups and companies",
       "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-meesho-lets-ai-clear-low",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-use-is-accelerating-so-is",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -285,15 +294,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-rivian-thinks-it-can-shrink",
-      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-silksong-s-first-expansion-f",
       "title": "Silksong’s first expansion feels like a grand pirate adventure",
       "category": "Products and applications",
@@ -303,8 +303,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-asu-grad-puts-artificial-int",
-      "title": "ASU grad puts artificial intelligence in motion",
+      "id": "st-feds-seek-to-seize-cryptocur",
+      "title": "Feds seek to seize cryptocurrency after Fairview Park man loses half a million dollars in scam",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-what-pilots-learned-from-aut",
+      "title": "What Pilots Learned from Autopilot Could Change How Doctors Use Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -312,8 +321,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-nmsu-launches-bs-in-artifici",
-      "title": "NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027",
+      "id": "st-asu-grad-puts-artificial-int",
+      "title": "ASU grad puts artificial intelligence in motion",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -406,15 +415,6 @@
       "title": "🔥 The bad news years of artificial intelligence",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-georgia-man-indicted-in-case",
-      "title": "Georgia man indicted in case over alleged cryptocurrency payments to ISIS affiliates",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"

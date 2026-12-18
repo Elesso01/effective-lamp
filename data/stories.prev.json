@@ -1,5 +1,53 @@
 [
   {
+    "id": "st-bitcoin-s-year-in-summary-mo",
+    "title": "Bitcoin’s year in summary: More pain, less gain",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-18T12:22:40.000Z",
+    "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+    "type": "News",
+    "summary": "Your day-ahead look for Dec. 18, 2026",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-18T15:07:08.911Z"
+  },
+  {
+    "id": "st-live-updates-bitcoin-slips-t",
+    "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-18T10:37:46.000Z",
+    "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+    "type": "News",
+    "summary": "Micron falls 5% despite beating earnings expectations, while Nvidia retains most of its 11% rally and the dollar index remains near 106.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-18T15:07:08.911Z"
+  },
+  {
+    "id": "st-bank-of-japan-lifts-rates-to",
+    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-18T07:52:10.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+    "type": "News",
+    "summary": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-18T15:07:08.911Z"
+  },
+  {
     "id": "st-bitcoin-developers-pitch-way",
     "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
     "source": "CoinDesk",
@@ -13,7 +61,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.396Z"
+    "imported_at": "2026-12-18T15:07:08.911Z"
   },
   {
     "id": "st-cash-app-builder-block-to-pa",
@@ -29,7 +77,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.397Z"
+    "imported_at": "2026-12-18T15:07:08.911Z"
   },
   {
     "id": "st-ubs-joins-stablecoin-reserve",
@@ -45,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.397Z"
+    "imported_at": "2026-12-18T15:07:08.911Z"
   },
   {
     "id": "st-coinbase-s-base-enlists-aave",
@@ -61,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.397Z"
+    "imported_at": "2026-12-18T15:07:08.911Z"
   },
   {
     "id": "st-crypto-for-advisors-payments",
@@ -77,59 +125,11 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.397Z"
-  },
-  {
-    "id": "st-eu-cuts-off-kyrgyzstan-s-ent",
-    "title": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-17T16:09:17.000Z",
-    "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
-    "type": "News",
-    "summary": "Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its intention to challenge the decision.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.397Z"
-  },
-  {
-    "id": "st-kraken-s-parent-bets-on-toke",
-    "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-17T13:00:00.000Z",
-    "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-    "type": "News",
-    "summary": "Payward's xPO platform extends its tokenized stock business into private markets, with three firms already lined up as first issuers aiming to raise $1 billion.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.397Z"
-  },
-  {
-    "id": "st-bitcoin-s-scariest-signal-is",
-    "title": "Bitcoin's scariest signal is here and it has a bullish history",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-17T12:22:17.000Z",
-    "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-    "type": "News",
-    "summary": "Your day-ahead look for Dec. 17, 2026",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-18T05:37:43.397Z"
+    "imported_at": "2026-12-18T15:07:08.911Z"
   },
   {
     "id": "st-thinking-machines-launches-i",
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
     "source": "TechCrunch",
     "sourceId": "rss-techcrunch",
     "author": "TechCrunch",
@@ -141,7 +141,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.610Z"
+    "imported_at": "2026-12-18T15:07:09.344Z"
   },
   {
     "id": "st-india-s-deep-tech-ambitions",
@@ -157,7 +157,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.610Z"
+    "imported_at": "2026-12-18T15:07:09.344Z"
   },
   {
     "id": "st-grok-offered-suicide-advice",
@@ -173,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.610Z"
+    "imported_at": "2026-12-18T15:07:09.344Z"
   },
   {
     "id": "st-vw-spinoff-scout-motors-will",
@@ -189,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.610Z"
+    "imported_at": "2026-12-18T15:07:09.344Z"
   },
   {
     "id": "st-mercor-acknowledges-customer",
@@ -205,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.610Z"
+    "imported_at": "2026-12-18T15:07:09.344Z"
   },
   {
     "id": "st-perfectted-is-making-ai-ever",
@@ -221,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.579Z"
+    "imported_at": "2026-12-18T15:07:09.218Z"
   },
   {
     "id": "st-how-deutsche-telekom-turns-c",
@@ -237,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.579Z"
+    "imported_at": "2026-12-18T15:07:09.218Z"
   },
   {
     "id": "st-how-brex-is-testing-daybreak",
@@ -253,7 +253,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.579Z"
+    "imported_at": "2026-12-18T15:07:09.219Z"
   },
   {
     "id": "st-dynamic-weird-machine-progra",
@@ -269,7 +269,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.579Z"
+    "imported_at": "2026-12-18T15:07:09.219Z"
   },
   {
     "id": "st-how-meesho-lets-ai-clear-low",
@@ -285,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.579Z"
+    "imported_at": "2026-12-18T15:07:09.219Z"
   },
   {
     "id": "st-ai-use-is-accelerating-so-is",
@@ -301,7 +301,103 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-18T05:37:43.579Z"
+    "imported_at": "2026-12-18T15:07:09.219Z"
+  },
+  {
+    "id": "st-here-s-what-happened-in-cryp",
+    "title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-18T14:43:56.000Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-18T15:07:09.021Z"
+  },
+  {
+    "id": "st-bitget-secures-dubai-license",
+    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-18T14:35:31.000Z",
+    "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-18T15:07:09.021Z"
+  },
+  {
+    "id": "st-aave-weighs-53m-treasury-con",
+    "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-18T12:00:07.000Z",
+    "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
+    "category": "Startups and companies",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-18T15:07:09.021Z"
+  },
+  {
+    "id": "st-okx-credits-regulated-deriva",
+    "title": "OKX credits regulated derivatives for its European volume surge",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-18T11:03:17.000Z",
+    "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Coinbase and Kraken have also expanded regulated crypto derivatives offerings in Europe as exchanges compete for traders in the region.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-18T15:07:09.021Z"
+  },
+  {
+    "id": "st-bitcoin-developers-unveil-wa",
+    "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-18T09:54:19.000Z",
+    "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-18T15:07:09.021Z"
+  },
+  {
+    "id": "st-ether-reclaims-no-2-spot-fro",
+    "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-18T07:24:15.000Z",
+    "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-18T15:07:09.021Z"
   },
   {
     "id": "st-crypto-firms-make-case-for-f",
@@ -317,183 +413,103 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
+    "imported_at": "2026-12-18T15:07:09.021Z"
   },
   {
-    "id": "st-coinbase-joins-okx-in-offeri",
-    "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-18T01:45:14.000Z",
-    "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "The launch adds to competition among crypto exchanges racing to become “everything exchanges” in Australia and globally.",
-    "category": "Products and applications",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
-  },
-  {
-    "id": "st-block-agrees-to-964m-penalty",
-    "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-18T00:18:02.000Z",
-    "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
-    "category": "Security and privacy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
-  },
-  {
-    "id": "st-north-korean-hackers-record",
-    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-17T22:02:28.000Z",
-    "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-    "category": "Crypto and AI intersections",
-    "bucket": "crossover",
-    "crossover": true,
-    "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
-  },
-  {
-    "id": "st-base-forms-quantum-security",
-    "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-17T21:44:08.000Z",
-    "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
-  },
-  {
-    "id": "st-japan-s-megabanks-near-stabl",
-    "title": "Japan’s megabanks near stablecoin trading approval: Report",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-17T20:55:43.000Z",
-    "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "The registrations would be a first for Japanese banks as the three lenders aim to begin commercial transactions with their joint stablecoin by March 2027.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
-  },
-  {
-    "id": "st-s-p-ranks-ethereum-lowest-ri",
-    "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-17T20:05:06.000Z",
-    "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
-  },
-  {
-    "id": "st-russia-brazil-move-to-close",
-    "title": "Russia, Brazil move to close gaps in crypto regulation",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-17T18:45:33.000Z",
-    "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-18T05:37:43.469Z"
-  },
-  {
-    "id": "st-meta-s-massive-ai-data-cente",
-    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "id": "st-the-first-live-action-zelda",
+    "title": "The first live-action Zelda movie footage is coming next week",
     "source": "The Verge",
     "sourceId": "rss-the-verge",
     "author": "The Verge",
-    "published_at": "2026-12-18T02:01:55.000Z",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "published_at": "2026-12-18T14:54:59.000Z",
+    "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
     "type": "News",
-    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of b",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.572Z"
-  },
-  {
-    "id": "st-nyc-passes-delivery-protecti",
-    "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-17T23:52:44.000Z",
-    "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-    "type": "News",
-    "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.572Z"
-  },
-  {
-    "id": "st-googlebooks-are-getting-a-ne",
-    "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-17T22:00:03.000Z",
-    "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-    "type": "News",
-    "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Ter",
+    "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage fro",
     "category": "Products and applications",
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.572Z"
+    "imported_at": "2026-12-18T15:07:10.459Z"
   },
   {
-    "id": "st-hoto-s-electric-pixeldrive-s",
-    "title": "Hoto’s electric PixelDrive screwdriver is matching its lowest price to date",
+    "id": "st-anthropic-wants-scientists-t",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
     "source": "The Verge",
     "sourceId": "rss-the-verge",
     "author": "The Verge",
-    "published_at": "2026-12-17T19:55:56.000Z",
-    "url": "https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale",
+    "published_at": "2026-12-18T13:00:03.000Z",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
     "type": "News",
-    "summary": "If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive Cordless Screwdriver, which is currently matching its all-time l",
-    "category": "Markets and business",
+    "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. ",
+    "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.573Z"
+    "imported_at": "2026-12-18T15:07:10.459Z"
+  },
+  {
+    "id": "st-tp-link-changed-its-name-to",
+    "title": "TP-Link changed its name to Arqorem in the US",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-18T11:55:56.000Z",
+    "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+    "type": "News",
+    "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commit",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-18T15:07:10.459Z"
+  },
+  {
+    "id": "st-crypto-thefts-soar-past-9bn",
+    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "source": "BBC",
+    "sourceId": "rss-bbc",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-18T02:13:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5\" target=\"_blank\">Crypto thefts soar past $9bn to new high, researchers say</a>&nbsp;&nbsp;<font color",
+    "category": "Research and development",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-18T15:07:09.797Z"
+  },
+  {
+    "id": "st-rivian-thinks-it-can-shrink",
+    "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-17T22:07:19.000Z",
+    "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+    "type": "News",
+    "summary": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-18T15:07:10.459Z"
+  },
+  {
+    "id": "st-silksong-s-first-expansion-f",
+    "title": "Silksong’s first expansion feels like a grand pirate adventure",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-17T19:30:18.000Z",
+    "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+    "type": "News",
+    "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, w",
+    "category": "Products and applications",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-18T15:07:10.459Z"
   },
   {
     "id": "st-asu-grad-puts-artificial-int",
@@ -509,7 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.515Z"
+    "imported_at": "2026-12-18T15:07:10.288Z"
   },
   {
     "id": "st-nmsu-launches-bs-in-artifici",
@@ -525,7 +541,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.515Z"
+    "imported_at": "2026-12-18T15:07:10.288Z"
   },
   {
     "id": "st-north-korean-hackers-stole-a",
@@ -541,7 +557,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
+    "imported_at": "2026-12-18T15:07:09.797Z"
   },
   {
     "id": "st-artificial-intelligence-driv",
@@ -557,7 +573,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.515Z"
+    "imported_at": "2026-12-18T15:07:10.288Z"
   },
   {
     "id": "st-if-history-is-any-guide-this",
@@ -573,7 +589,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
+    "imported_at": "2026-12-18T15:07:09.797Z"
   },
   {
     "id": "st-opinion-bitcoin-s-plunge-sho",
@@ -589,7 +605,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
+    "imported_at": "2026-12-18T15:07:09.797Z"
   },
   {
     "id": "st-artificial-intelligence-shif",
@@ -605,7 +621,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.515Z"
+    "imported_at": "2026-12-18T15:07:10.288Z"
   },
   {
     "id": "st-breaking-bitcoin-why-the-ori",
@@ -621,7 +637,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
+    "imported_at": "2026-12-18T15:07:09.797Z"
   },
   {
     "id": "st-united-nations-inter-agency",
@@ -637,7 +653,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.515Z"
+    "imported_at": "2026-12-18T15:07:10.288Z"
   },
   {
     "id": "st-virginia-state-police-warn-o",
@@ -653,7 +669,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
+    "imported_at": "2026-12-18T15:07:09.797Z"
+  },
+  {
+    "id": "st-opinion-can-artificial-intel",
+    "title": "Opinion | Can Artificial Intelligence Write Good Novels?",
+    "source": "WSJ",
+    "sourceId": "rss-wsj",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-13T18:43:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0NZbGVmZlNZajRlTHpoR3NsUWpNUDhKajRWN1l1SXVuS3Y2aWVTSXItczNhLVZ4UmFuRkpwd2N3emI2T0d1YVNmSFA1WS1XSFlwS3Z5Z1k4NkVJbVVMMHR2UnZxZXl6ZHUyWUl2ZWc2dVF0MlQzaXNtazdBVW5fdVZNWEZ0a2FJeVE?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQX0NZbGVmZlNZajRlTHpoR3NsUWpNUDhKajRWN1l1SXVuS3Y2aWVTSXItczNhLVZ4UmFuRkpwd2N3emI2T0d1YVNmSFA1WS1XSFlwS3Z5Z1k4NkVJbVVMMHR2UnZxZXl6ZHUyWUl2ZWc2dVF0MlQzaXNtazdBVW5fdVZNWEZ0a2FJeVE?oc=5\" target=\"_blank\">Opinion | Can Artifi",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-18T15:07:10.288Z"
   },
   {
     "id": "st-not-bitcoin-not-ethereum-thi",
@@ -669,7 +701,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
+    "imported_at": "2026-12-18T15:07:09.797Z"
   },
   {
     "id": "st-the-bad-news-years-of-artifi",
@@ -685,7 +717,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.515Z"
+    "imported_at": "2026-12-18T15:07:10.288Z"
   },
   {
     "id": "st-georgia-man-indicted-in-case",
@@ -701,38 +733,6 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
-  },
-  {
-    "id": "st-can-artificial-intelligence",
-    "title": "Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes",
-    "source": "The74million",
-    "sourceId": "rss-the74million",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-11T11:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcGptTnI4MDUzMnAyQQ?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPR05vQXVpWW1oX0FsUnFVdnBza01DNnJ4Ykp1ZmpHTkZiZnVVbV9uR25XaGU0Z1lCZk9jZ3drc2VBSG56NFI4cDJzanFaVWk0MmRYUlhLRHdpQ043RnJEYmp2emV2WjYwWThtempESW8xUXo2YWxLdFhGem41TVZvTVVRaHZadXVGQ2pyTEp2Wjh5eHJqZWx6TGtzVFFNV0x6RnJsMWpnTEphcG",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.515Z"
-  },
-  {
-    "id": "st-commentary-bitcoin-has-often",
-    "title": "Commentary: Bitcoin has often been declared dead. This time is it for real?",
-    "source": "Los Angeles Times",
-    "sourceId": "rss-los-angeles-times",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-11T11:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlVubFJkYi1QRTJseC1mYXgzWkpXYzRHbUFNZGRwZVZRLUJfLXJYM2htYjNxOXNzc1prMHhPRnZUM2wzbE1qRlRXelhuMURUMlRjaFh6VFBfZTVVbVlHYl9rUVpWdzlYekJ3UmV5Z0JKV20xcWRyc1F4RURSX3JPQ29YMWJfUGtGRDY1YzRwVW53QTk0SkY5MnJhcGtVdU9VLTlpY2JvOEp4QjBjTU9RVWRCU1ZRUQ?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQUlVubFJkYi1QRTJseC1mYXgzWkpXYzRHbUFNZGRwZVZRLUJfLXJYM2htYjNxOXNzc1prMHhPRnZUM2wzbE1qRlRXelhuMURUMlRjaFh6VFBfZTVVbVlHYl9rUVpWdzlYekJ3UmV5Z0JKV20xcWRyc1F4RURSX3JPQ29YMWJfUGtGRDY1YzRwVW53QTk0SkY5MnJhcGtVdU9VLTlpY2JvOEp4Qj",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-18T05:37:44.028Z"
+    "imported_at": "2026-12-18T15:07:09.797Z"
   }
 ]
