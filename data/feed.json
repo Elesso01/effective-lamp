@@ -1,19 +1,10 @@
 {
-  "generated_at": "2026-12-19T19:53:17.532Z",
+  "generated_at": "2026-12-19T23:11:47.883Z",
   "mix": {
-    "familiar": 5,
-    "discovery": 45
+    "familiar": 3,
+    "discovery": 23
   },
   "items": [
-    {
-      "id": "st-tether-says-it-can-put-more",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
     {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
@@ -42,83 +33,20 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-likely-to-remain-sub",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 9,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-aarp-new-jersey-applauds-pas",
-      "title": "AARP New Jersey Applauds Passage of Cryptocurrency ATM Ban, Urges Governor Sherrill to Sign Bill into Law",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-auditor-downgraded-pricing-f",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-tops-47-000-after-6",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-army-sergeant-who-won-400-00",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "category": "Markets and business",
+      "id": "st-faa-whistleblower-says-ai-ro",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "category": "Products and applications",
       "bucket": "ai",
-      "score": 8.5,
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bullish-equiniti-plan-to-mak",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-coinbase-taps-former-deribit",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-s-year-in-summary-mo",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-live-updates-bitcoin-pulls-o",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-is-anthropic-restricting-ai",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -144,24 +72,6 @@
       "id": "st-a16z-star-martin-casado-on-w",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-eff-calls-on-google-to-let-e",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-anthropic-wants-to-pace-ai-d",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "category": "Research and development",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -323,132 +233,6 @@
     {
       "id": "st-chatgpt-s-skydive-voice-cont",
       "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-you-can-now-buy-the-spyker-c",
-      "title": "You Can Now Buy the Spyker C8 Using Cryptocurrency",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-crypto-thefts-soar-past-9bn",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-what-pilots-learned-from-aut",
-      "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-asu-grad-puts-artificial-int",
-      "title": "ASU grad puts artificial intelligence in motion",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-north-korean-hackers-stole-a",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-doomsday-fears-have-perme",
-      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-driv",
-      "title": "Artificial intelligence drives divergent emission futures",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-opinion-bitcoin-s-plunge-sho",
-      "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-shif",
-      "title": "Artificial intelligence shifts college computer science options",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-breaking-bitcoin-why-the-ori",
-      "title": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-got-1-000-3-magnificent-arti",
-      "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-virginia-state-police-warn-o",
-      "title": "Virginia State Police warn of cryptocurrency investigation phone scam",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-artificial-intelligence",
-      "title": "How artificial intelligence is shaping UMass",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-opinion-can-artificial-intel",
-      "title": "Opinion | Can Artificial Intelligence Write Good Novels?",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
