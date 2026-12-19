@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-19T05:28:25.436Z",
+  "generated_at": "2026-12-19T14:21:24.394Z",
   "mix": {
-    "familiar": 5,
-    "discovery": 27
+    "familiar": 6,
+    "discovery": 44
   },
   "items": [
     {
-      "id": "st-cash-app-builder-block-to-pa",
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+      "id": "st-tether-says-it-can-put-more",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
       "category": "Regulation and policy",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 10.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -49,6 +49,24 @@
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-aarp-new-jersey-applauds-pas",
+      "title": "AARP New Jersey Applauds Passage of Cryptocurrency ATM Ban, Urges Governor Sherrill to Sign Bill into Law",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-tops-47-000-in-6-jum",
+      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-army-sergeant-who-won-400-00",
@@ -98,15 +116,6 @@
     {
       "id": "st-bank-of-japan-lifts-rates-to",
       "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-developers-pitch-way",
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -258,6 +267,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-of-course-ai-can-t-make-gta",
+      "title": "Of course AI can’t make GTA VI",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-it-sure-looks-like-lg-tried",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-linux-app-support-fixes-one",
       "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
       "category": "Products and applications",
@@ -285,10 +312,145 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-first-live-action-zelda",
-      "title": "The first live-action Zelda movie footage is coming next week",
+      "id": "st-our-favorite-installer-thing",
+      "title": "Our favorite Installer things of 2026",
       "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-you-can-now-buy-the-spyker-c",
+      "title": "You Can Now Buy the Spyker C8 Using Cryptocurrency",
+      "category": "Markets and business",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-scal",
+      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-thefts-soar-past-9bn",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-feds-seek-to-seize-cryptocur",
+      "title": "Feds seek to seize cryptocurrency after Fairview Park man loses half a million dollars in scam",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-what-pilots-learned-from-aut",
+      "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-asu-grad-puts-artificial-int",
+      "title": "ASU grad puts artificial intelligence in motion",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ai-doomsday-fears-have-perme",
+      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-north-korean-hackers-stole-a",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-opinion-bitcoin-s-plunge-sho",
+      "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-shif",
+      "title": "Artificial intelligence shifts college computer science options",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-breaking-bitcoin-why-the-ori",
+      "title": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-got-1-000-3-magnificent-arti",
+      "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-virginia-state-police-warn-o",
+      "title": "Virginia State Police warn of cryptocurrency investigation phone scam",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-artificial-intelligence",
+      "title": "How artificial intelligence is shaping UMass",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-opinion-can-artificial-intel",
+      "title": "Opinion | Can Artificial Intelligence Write Good Novels?",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
