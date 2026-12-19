@@ -1,5 +1,37 @@
 [
   {
+    "id": "st-bitcoin-likely-to-remain-sub",
+    "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+    "source": "Reuters",
+    "sourceId": "rss-reuters",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-18T20:26:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5\"",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.9,
+    "imported_at": "2026-12-19T19:53:16.978Z"
+  },
+  {
+    "id": "st-auditor-downgraded-pricing-f",
+    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-19T15:00:00.000Z",
+    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+    "type": "News",
+    "summary": "An attacker manipulated hyloSOL token backing via direct transfers and exploited stored price discrepancies using flash loans.",
+    "category": "Security and privacy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-19T19:53:16.258Z"
+  },
+  {
     "id": "st-tether-says-it-can-put-more",
     "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
     "source": "CoinDesk",
@@ -13,11 +45,11 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.871Z"
+    "imported_at": "2026-12-19T19:53:16.258Z"
   },
   {
-    "id": "st-bitcoin-tops-47-000-in-6-jum",
-    "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+    "id": "st-bitcoin-tops-47-000-after-6",
+    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
     "source": "CoinDesk",
     "sourceId": "rss-coindesk",
     "author": "CoinDesk",
@@ -29,7 +61,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.871Z"
+    "imported_at": "2026-12-19T19:53:16.258Z"
   },
   {
     "id": "st-army-sergeant-who-won-400-00",
@@ -45,7 +77,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.871Z"
+    "imported_at": "2026-12-19T19:53:16.258Z"
   },
   {
     "id": "st-bullish-equiniti-plan-to-mak",
@@ -61,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.871Z"
+    "imported_at": "2026-12-19T19:53:16.258Z"
   },
   {
     "id": "st-coinbase-taps-former-deribit",
@@ -77,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.872Z"
+    "imported_at": "2026-12-19T19:53:16.259Z"
   },
   {
     "id": "st-bitcoin-s-year-in-summary-mo",
@@ -93,7 +125,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.872Z"
+    "imported_at": "2026-12-19T19:53:16.259Z"
   },
   {
     "id": "st-live-updates-bitcoin-pulls-o",
@@ -109,23 +141,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.872Z"
+    "imported_at": "2026-12-19T19:53:16.259Z"
   },
   {
-    "id": "st-bank-of-japan-lifts-rates-to",
-    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-18T07:52:10.000Z",
-    "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+    "id": "st-the-xteink-x4-classic-is-a-g",
+    "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-19T18:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
     "type": "News",
-    "summary": "Bitcoin was lower by 2% overnight while the Japanese yen strengthened after the rate hike. Observers called the global tightening cycle a serious headwind for cryptocurrencies and other assets.",
-    "category": "Markets and business",
+    "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+    "category": "Products and applications",
     "bucket": "crypto",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-19T14:21:22.872Z"
+    "quality": 0.8,
+    "imported_at": "2026-12-19T19:53:16.523Z"
   },
   {
     "id": "st-cybersecurity-leaders-are-no",
@@ -141,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.157Z"
+    "imported_at": "2026-12-19T19:53:16.523Z"
   },
   {
     "id": "st-a16z-star-martin-casado-on-w",
@@ -157,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.157Z"
+    "imported_at": "2026-12-19T19:53:16.523Z"
   },
   {
     "id": "st-eff-calls-on-google-to-let-e",
@@ -173,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.157Z"
+    "imported_at": "2026-12-19T19:53:16.523Z"
   },
   {
     "id": "st-anthropic-wants-to-pace-ai-d",
@@ -189,39 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.157Z"
-  },
-  {
-    "id": "st-techcrunch-s-2027-event-cale",
-    "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-18T19:29:10.000Z",
-    "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-    "type": "News",
-    "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-    "category": "Products and applications",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.157Z"
-  },
-  {
-    "id": "st-advancedmd-takes-healthcare",
-    "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-18T17:04:15.000Z",
-    "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-    "type": "News",
-    "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.157Z"
+    "imported_at": "2026-12-19T19:53:16.523Z"
   },
   {
     "id": "st-staying-in-the-loop-measurin",
@@ -237,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.101Z"
+    "imported_at": "2026-12-19T19:53:16.476Z"
   },
   {
     "id": "st-how-we-built-intelligent-ui",
@@ -253,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.101Z"
+    "imported_at": "2026-12-19T19:53:16.476Z"
   },
   {
     "id": "st-introducing-gpt-live-1-2-wit",
@@ -269,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.101Z"
+    "imported_at": "2026-12-19T19:53:16.476Z"
   },
   {
     "id": "st-how-a-small-wealth-firm-puts",
@@ -285,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.101Z"
+    "imported_at": "2026-12-19T19:53:16.476Z"
   },
   {
     "id": "st-qodo-reviews-code-1-5x-as-fa",
@@ -301,7 +301,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.101Z"
+    "imported_at": "2026-12-19T19:53:16.476Z"
   },
   {
     "id": "st-from-better-models-to-faster",
@@ -317,7 +317,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-19T14:21:23.101Z"
+    "imported_at": "2026-12-19T19:53:16.476Z"
   },
   {
     "id": "st-binance-restricts-kucoin-tra",
@@ -333,7 +333,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.957Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -349,7 +349,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.957Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
   },
   {
     "id": "st-bittensor-upgrades-to-quantu",
@@ -365,7 +365,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.957Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
   },
   {
     "id": "st-texas-adopts-new-power-grid",
@@ -381,7 +381,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.957Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
   },
   {
     "id": "st-french-parliament-passes-202",
@@ -397,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.957Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
   },
   {
     "id": "st-sec-staff-grants-relief-for",
@@ -413,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.957Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
   },
   {
     "id": "st-bitcoin-reclaims-45k-as-japa",
@@ -429,7 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.957Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
   },
   {
     "id": "st-bitget-secures-dubai-license",
@@ -445,7 +445,55 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-19T14:21:22.958Z"
+    "imported_at": "2026-12-19T19:53:16.338Z"
+  },
+  {
+    "id": "st-our-favorite-installer-thing",
+    "title": "Our favorite Installer things of 2026",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-19T18:42:05.000Z",
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "type": "News",
+    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-19T19:53:17.463Z"
+  },
+  {
+    "id": "st-these-are-our-favorite-on-sa",
+    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-19T18:00:18.000Z",
+    "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+    "type": "News",
+    "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lo",
+    "category": "Markets and business",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-19T19:53:17.462Z"
+  },
+  {
+    "id": "st-the-year-ai-got-better-and-t",
+    "title": "The year AI got better, and the backlash got worse",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-19T05:56:32.000Z",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "type": "News",
+    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the pu",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-19T19:53:17.462Z"
   },
   {
     "id": "st-of-course-ai-can-t-make-gta",
@@ -461,7 +509,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.315Z"
+    "imported_at": "2026-12-19T19:53:17.462Z"
   },
   {
     "id": "st-it-sure-looks-like-lg-tried",
@@ -477,7 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.315Z"
+    "imported_at": "2026-12-19T19:53:17.463Z"
   },
   {
     "id": "st-linux-app-support-fixes-one",
@@ -493,7 +541,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.315Z"
+    "imported_at": "2026-12-19T19:53:17.463Z"
   },
   {
     "id": "st-chatgpt-s-skydive-voice-cont",
@@ -509,39 +557,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.315Z"
-  },
-  {
-    "id": "st-ftc-and-doj-say-that-reverse",
-    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-18T22:37:33.000Z",
-    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-    "type": "News",
-    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"rev",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.315Z"
-  },
-  {
-    "id": "st-our-favorite-installer-thing",
-    "title": "Our favorite Installer things of 2026",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-18T19:59:49.000Z",
-    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-    "type": "News",
-    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.315Z"
+    "imported_at": "2026-12-19T19:53:17.463Z"
   },
   {
     "id": "st-aarp-new-jersey-applauds-pas",
@@ -557,7 +573,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.675Z"
+    "imported_at": "2026-12-19T19:53:16.978Z"
   },
   {
     "id": "st-you-can-now-buy-the-spyker-c",
@@ -573,23 +589,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.675Z"
-  },
-  {
-    "id": "st-artificial-intelligence-scal",
-    "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-    "source": "Nature",
-    "sourceId": "rss-nature",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-18T12:41:32.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE16WlNCUU1oY1lMODVJc1VkaU1vOGRPZHI3X2dOQnJmSktJZ3FJX3JTVkxFRUdqNlhjR25iRFVRRmltOVNSQlFnQ1Z0bGM1R05NbVVDbTA3VHMzMFBDeTdF?oc=5\" target=\"_blank\">Artificial intelligence scaling competes with the clean energy transition for c",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
+    "imported_at": "2026-12-19T19:53:16.978Z"
   },
   {
     "id": "st-crypto-thefts-soar-past-9bn",
@@ -605,23 +605,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.675Z"
-  },
-  {
-    "id": "st-feds-seek-to-seize-cryptocur",
-    "title": "Feds seek to seize cryptocurrency after Fairview Park man loses half a million dollars in scam",
-    "source": "Cleveland 19 News",
-    "sourceId": "rss-cleveland-19-news",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-17T16:49:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmlac0NxaVVPaXE1MjZ5NGJ4NEVKVG9LaFJCeFg2dG9LN0kwRG13WkVtQzJSd3FscS0ycTVHYnVzN1FvNHBRU0drLXg3ZUtRR1lNVW1uVVl1bGJsYUFaOUoxY1JxclVSTGJYNk1nZE1tRHNFdVdSNHdhazZfbkM3S1lxMDZ4UUdRaDl5Q19vZTVaajJHYm9venBCT0pNOEVEamRVOGtBXzI4RjRBbHRCeDhSMUFHajByWU81UUtlaDV0bnNu?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxONmlac0NxaVVPaXE1MjZ5NGJ4NEVKVG9LaFJCeFg2dG9LN0kwRG13WkVtQzJSd3FscS0ycTVHYnVzN1FvNHBRU0drLXg3ZUtRR1lNVW1uVVl1bGJsYUFaOUoxY1JxclVSTGJYNk1nZE1tRHNFdVdSNHdhazZfbkM3S1lxMDZ4UUdRaDl5Q19vZTVaajJHYm9venBCT0pNOEVEamRVOGtBXzI4Rj",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.675Z"
+    "imported_at": "2026-12-19T19:53:16.978Z"
   },
   {
     "id": "st-what-pilots-learned-from-aut",
@@ -637,7 +621,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
+    "imported_at": "2026-12-19T19:53:17.405Z"
   },
   {
     "id": "st-asu-grad-puts-artificial-int",
@@ -653,23 +637,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
-  },
-  {
-    "id": "st-ai-doomsday-fears-have-perme",
-    "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
-    "source": "AP News",
-    "sourceId": "rss-ap-news",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-16T19:04:43.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5\" target=\"_blank\">AI doomsday fears ha",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
+    "imported_at": "2026-12-19T19:53:17.405Z"
   },
   {
     "id": "st-north-korean-hackers-stole-a",
@@ -685,7 +653,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.674Z"
+    "imported_at": "2026-12-19T19:53:16.978Z"
+  },
+  {
+    "id": "st-ai-doomsday-fears-have-perme",
+    "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+    "source": "AP News",
+    "sourceId": "rss-ap-news",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-16T14:03:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPcTllYy1mSXdkQ0stRHFPeTBsYUlIVkRpc3dNdFRQQXlBQkIxYWVVREJsOTBXN0xPZ1VvdDNfZUZHWWdSZWtzMmV0SmpCdHdtTnR6dURram40V1h0RnRUeDFhQ213WUFXXzgxMDFKTmZvdWtuczZrVmNET3YzRUN5aEp3ZXctS3JaMlE?oc=5\" target=\"_blank\">AI doomsday fears ha",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-19T19:53:17.405Z"
+  },
+  {
+    "id": "st-artificial-intelligence-driv",
+    "title": "Artificial intelligence drives divergent emission futures",
+    "source": "Nature",
+    "sourceId": "rss-nature",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-16T13:38:34.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuZG9scHg5Z05oRElwRHdjR3B2U09Ba0k1aXU2WjcxUktzSkxuMzUtRElnQjZYWTZaellFMEZXaXRMbXhJVWtIdURuQ0F2VF9zbFJxUWtzeFEwQkxKQXF3?oc=5\" target=\"_blank\">Artificial intelligence drives divergent emission futures</a>&nbsp;&nbsp;<font ",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-19T19:53:17.405Z"
   },
   {
     "id": "st-opinion-bitcoin-s-plunge-sho",
@@ -701,7 +701,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.674Z"
+    "imported_at": "2026-12-19T19:53:16.978Z"
   },
   {
     "id": "st-artificial-intelligence-shif",
@@ -717,7 +717,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
+    "imported_at": "2026-12-19T19:53:17.405Z"
   },
   {
     "id": "st-breaking-bitcoin-why-the-ori",
@@ -733,7 +733,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.674Z"
+    "imported_at": "2026-12-19T19:53:16.978Z"
   },
   {
     "id": "st-got-1-000-3-magnificent-arti",
@@ -749,7 +749,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
+    "imported_at": "2026-12-19T19:53:17.405Z"
   },
   {
     "id": "st-virginia-state-police-warn-o",
@@ -765,7 +765,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:23.674Z"
+    "imported_at": "2026-12-19T19:53:16.978Z"
   },
   {
     "id": "st-how-artificial-intelligence",
@@ -781,7 +781,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
+    "imported_at": "2026-12-19T19:53:17.405Z"
   },
   {
     "id": "st-opinion-can-artificial-intel",
@@ -797,6 +797,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-19T14:21:24.186Z"
+    "imported_at": "2026-12-19T19:53:17.405Z"
   }
 ]

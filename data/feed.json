@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T14:21:24.394Z",
+  "generated_at": "2026-12-19T19:53:17.532Z",
   "mix": {
-    "familiar": 6,
-    "discovery": 44
+    "familiar": 5,
+    "discovery": 45
   },
   "items": [
     {
@@ -11,15 +11,6 @@
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-advancedmd-takes-healthcare",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -51,6 +42,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-bitcoin-likely-to-remain-sub",
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 9,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-aarp-new-jersey-applauds-pas",
       "title": "AARP New Jersey Applauds Passage of Cryptocurrency ATM Ban, Urges Governor Sherrill to Sign Bill into Law",
       "category": "Regulation and policy",
@@ -60,8 +60,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-tops-47-000-in-6-jum",
-      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "id": "st-auditor-downgraded-pricing-f",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-tops-47-000-after-6",
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -114,11 +123,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bank-of-japan-lifts-rates-to",
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "category": "Markets and business",
+      "id": "st-the-xteink-x4-classic-is-a-g",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8.5,
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -154,15 +163,6 @@
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "category": "Research and development",
       "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-techcrunch-s-2027-event-cale",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "category": "Products and applications",
-      "bucket": "crypto",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -267,6 +267,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-our-favorite-installer-thing",
+      "title": "Our favorite Installer things of 2026",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-these-are-our-favorite-on-sa",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-year-ai-got-better-and-t",
+      "title": "The year AI got better, and the backlash got worse",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-of-course-ai-can-t-make-gta",
       "title": "Of course AI can’t make GTA VI",
       "category": "Products and applications",
@@ -303,24 +330,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ftc-and-doj-say-that-reverse",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-our-favorite-installer-thing",
-      "title": "Our favorite Installer things of 2026",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-you-can-now-buy-the-spyker-c",
       "title": "You Can Now Buy the Spyker C8 Using Cryptocurrency",
       "category": "Markets and business",
@@ -330,28 +339,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-scal",
-      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-crypto-thefts-soar-past-9bn",
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "category": "Research and development",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-feds-seek-to-seize-cryptocur",
-      "title": "Feds seek to seize cryptocurrency after Fairview Park man loses half a million dollars in scam",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -375,6 +366,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-north-korean-hackers-stole-a",
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-ai-doomsday-fears-have-perme",
       "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
       "category": "Products and applications",
@@ -384,10 +384,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-north-korean-hackers-stole-a",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "category": "Security and privacy",
-      "bucket": "crypto",
+      "id": "st-artificial-intelligence-driv",
+      "title": "Artificial intelligence drives divergent emission futures",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
