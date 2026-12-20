@@ -1,16 +1,34 @@
 {
-  "generated_at": "2026-12-20T20:11:16.264Z",
+  "generated_at": "2026-12-20T23:42:01.121Z",
   "mix": {
-    "familiar": 4,
-    "discovery": 44
+    "familiar": 6,
+    "discovery": 42
   },
   "items": [
+    {
+      "id": "st-u-s-senate-confirms-sec-cftc",
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
     {
       "id": "st-tether-says-it-can-put-more",
       "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-us-senate-passes-new-chip-ex",
+      "title": "US Senate passes new chip export controls",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -105,11 +123,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-pulls-o",
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-dune-director-says-there-s-n",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -145,24 +163,6 @@
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-is-anthropic-restricting-ai",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-xteink-x4-classic-is-a-g",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "category": "Products and applications",
-      "bucket": "crypto",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -276,8 +276,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-claims-to-have-solved",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "id": "st-the-year-ai-got-better-and-t",
+      "title": "The year AI got better, and the backlash got worse",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -285,8 +285,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-year-ai-got-better-and-t",
-      "title": "The year AI got better, and the backlash got worse",
+      "id": "st-openai-claims-to-have-solved",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -351,6 +351,15 @@
       "id": "st-crypto-thefts-soar-past-9bn",
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-commerce-under-secretary-tes",
+      "title": "Commerce Under Secretary Testifies on Artificial Intelligence Governance - C-SPAN",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -422,15 +431,6 @@
     {
       "id": "st-how-artificial-intelligence",
       "title": "How artificial intelligence is shaping UMass",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-california-s-catholics-ponde",
-      "title": "California’s Catholics ponder the pope’s manifesto on artificial intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
