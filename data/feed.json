@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:40:18.892Z",
+  "generated_at": "2026-12-20T20:11:16.264Z",
   "mix": {
     "familiar": 4,
     "discovery": 44
@@ -31,6 +31,15 @@
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-likely-to-remain-sub",
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 9,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-aarp-new-jersey-applauds-pas",
@@ -105,6 +114,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-timoth-e-chalamet-closes-snl",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-techcrunch-mobility-from-a-b",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-a16z-s-martin-casado-has-bee",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-faa-whistleblower-says-ai-ro",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "category": "Products and applications",
@@ -127,24 +163,6 @@
       "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
       "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-cybersecurity-leaders-are-no",
-      "title": "Cybersecurity leaders are not alright",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-a16z-star-martin-casado-on-w",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -204,6 +222,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-hodler-s-digest-2026-ai-apoc",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-how-the-fight-against-financ",
       "title": "How the fight against financial crime is helping criminals",
       "category": "Markets and business",
@@ -249,28 +276,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-texas-adopts-new-power-grid",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-openai-claims-to-have-solved",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-got-500-1-cryptocurrency-to",
-      "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -321,15 +330,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-it-sure-looks-like-lg-tried",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-york-students-explore-readin",
       "title": "York Students Explore Readiness for Artificial Intelligence",
       "category": "Products and applications",
@@ -351,6 +351,15 @@
       "id": "st-crypto-thefts-soar-past-9bn",
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-take",
+      "title": "Artificial intelligence takes center stage at G20 Summit",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -422,15 +431,6 @@
     {
       "id": "st-california-s-catholics-ponde",
       "title": "California’s Catholics ponder the pope’s manifesto on artificial intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-opinion-can-artificial-intel",
-      "title": "Opinion | Can Artificial Intelligence Write Good Novels?",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
