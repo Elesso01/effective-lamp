@@ -1,5 +1,22 @@
 {
-  "generated_at": "2026-12-19T23:11:47.907Z",
-  "count": 0,
-  "alerts": []
+  "generated_at": "2026-12-20T05:18:37.586Z",
+  "count": 2,
+  "alerts": [
+    {
+      "id": "st-auditor-downgraded-pricing-f",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "category": "Security and privacy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-19T15:00:00.000Z",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
+    },
+    {
+      "id": "st-tether-says-it-can-put-more",
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "category": "Regulation and policy",
+      "source": "CoinDesk",
+      "published_at": "2026-12-19T13:00:00.000Z",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
+    }
+  ]
 }

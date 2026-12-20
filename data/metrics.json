@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T23:11:47.928Z",
+  "generated_at": "2026-12-20T05:18:37.618Z",
   "pipeline": {
-    "stories": 26,
+    "stories": 50,
     "briefed": 6,
     "labelCoverage": 100,
-    "categoriesCovered": 6,
+    "categoriesCovered": 7,
     "buckets": {
-      "ai": 15,
-      "crypto": 9,
+      "crypto": 23,
+      "ai": 25,
       "crossover": 2
     }
   },
