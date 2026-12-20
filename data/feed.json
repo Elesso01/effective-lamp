@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T05:18:37.549Z",
+  "generated_at": "2026-12-20T14:40:18.892Z",
   "mix": {
-    "familiar": 5,
-    "discovery": 45
+    "familiar": 4,
+    "discovery": 44
   },
   "items": [
     {
@@ -24,31 +24,13 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-french-parliament-passes-202",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-sec-staff-grants-relief-for",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-bitcoin-likely-to-remain-sub",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "id": "st-ethereum-wallets-should-be-q",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 9,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
     },
     {
       "id": "st-aarp-new-jersey-applauds-pas",
@@ -222,6 +204,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-how-the-fight-against-financ",
+      "title": "How the fight against financial crime is helping criminals",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-microsoft-accelerates-post-q",
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-korean-crypto-investors-feel",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-binance-restricts-kucoin-tra",
       "title": "Binance restricts KuCoin transactions following EU sanctions",
       "category": "Products and applications",
@@ -249,20 +258,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-reclaims-45k-as-japa",
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "category": "Startups and companies",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-openai-claims-to-have-solved",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitget-secures-dubai-license",
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "id": "st-got-500-1-cryptocurrency-to",
+      "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -276,19 +285,28 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-our-favorite-installer-thing",
-      "title": "Our favorite Installer things of 2026",
-      "category": "Products and applications",
+      "id": "st-these-are-our-favorite-on-sa",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "category": "Markets and business",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-these-are-our-favorite-on-sa",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "id": "st-sonos-original-ace-headphone",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-this-cryptocurrency-is-the-m",
+      "title": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million",
       "category": "Markets and business",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -312,37 +330,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-linux-app-support-fixes-one",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-chatgpt-s-skydive-voice-cont",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-york-students-explore-readin",
       "title": "York Students Explore Readiness for Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-you-can-now-buy-the-spyker-c",
-      "title": "You Can Now Buy the Spyker C8 Using Cryptocurrency",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -360,15 +351,6 @@
       "id": "st-crypto-thefts-soar-past-9bn",
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-what-pilots-learned-from-aut",
-      "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -397,15 +379,6 @@
       "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-shif",
-      "title": "Artificial intelligence shifts college computer science options",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -440,6 +413,15 @@
     {
       "id": "st-how-artificial-intelligence",
       "title": "How artificial intelligence is shaping UMass",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-california-s-catholics-ponde",
+      "title": "California’s Catholics ponder the pope’s manifesto on artificial intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
