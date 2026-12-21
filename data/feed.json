@@ -1,10 +1,19 @@
 {
-  "generated_at": "2026-12-20T23:42:01.121Z",
+  "generated_at": "2026-12-21T05:54:21.806Z",
   "mix": {
     "familiar": 6,
     "discovery": 42
   },
   "items": [
+    {
+      "id": "st-dogecoin-bridge-loses-5-mill",
+      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
     {
       "id": "st-u-s-senate-confirms-sec-cftc",
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
@@ -29,15 +38,6 @@
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-here-s-what-happened-in-cryp",
-      "title": "Here’s what happened in crypto today",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -69,6 +69,24 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-bitcoin-s-exposure-to-future",
+      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-adam-back-sparks-speculation",
+      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-auditor-downgraded-pricing-f",
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "category": "Security and privacy",
@@ -96,29 +114,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bullish-equiniti-plan-to-mak",
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-coinbase-taps-former-deribit",
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-s-year-in-summary-mo",
-      "title": "Bitcoin’s year in summary: More pain, less gain",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-in-india-astrology-apps-have",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -152,15 +152,6 @@
     {
       "id": "st-a16z-s-martin-casado-has-bee",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-faa-whistleblower-says-ai-ro",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -222,6 +213,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-michael-saylor-sees-no-case",
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-microsoft-ceo-warns-ai-risks",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-hodler-s-digest-2026-ai-apoc",
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
       "category": "Crypto and AI intersections",
@@ -267,11 +276,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bittensor-upgrades-to-quantu",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
+      "id": "st-asian-equities-rise-amid-imp",
+      "title": "Asian Equities Rise Amid Improved AI Sentiment",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-says-an-experimental",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -321,15 +339,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-of-course-ai-can-t-make-gta",
-      "title": "Of course AI can’t make GTA VI",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-york-students-explore-readin",
       "title": "York Students Explore Readiness for Artificial Intelligence",
       "category": "Products and applications",
@@ -339,8 +348,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-scal",
-      "title": "Artificial intelligence scaling competes with the clean energy transition for critical minerals",
+      "id": "st-georgetown-releases-new-prin",
+      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -351,15 +360,6 @@
       "id": "st-crypto-thefts-soar-past-9bn",
       "title": "Crypto thefts soar past $9bn to new high, researchers say",
       "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-commerce-under-secretary-tes",
-      "title": "Commerce Under Secretary Testifies on Artificial Intelligence Governance - C-SPAN",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -386,6 +386,15 @@
     {
       "id": "st-ai-doomsday-fears-have-perme",
       "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-driv",
+      "title": "Artificial intelligence drives divergent emission futures",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -424,15 +433,6 @@
       "title": "Virginia State Police warn of cryptocurrency investigation phone scam",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-artificial-intelligence",
-      "title": "How artificial intelligence is shaping UMass",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
