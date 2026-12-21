@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T05:54:21.806Z",
+  "generated_at": "2026-12-21T17:58:58.495Z",
   "mix": {
     "familiar": 6,
-    "discovery": 42
+    "discovery": 46
   },
   "items": [
     {
-      "id": "st-dogecoin-bridge-loses-5-mill",
-      "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+      "id": "st-tom-lee-says-bitmine-is-done",
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 10.5,
@@ -15,49 +15,40 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-u-s-senate-confirms-sec-cftc",
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-tether-says-it-can-put-more",
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-us-senate-passes-new-chip-ex",
-      "title": "US Senate passes new chip export controls",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-ethereum-wallets-should-be-q",
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "id": "st-ethereum-plans-to-suspend-se",
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
       "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-here-s-what-happened-in-cryp",
+      "title": "Here’s what happened in crypto today",
+      "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-likely-to-remain-sub",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-us-senate-confirms-four-new",
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-nilay-patel-answers-your-que",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "category": "Regulation and policy",
+      "bucket": "ai",
       "score": 9,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
     },
     {
       "id": "st-aarp-new-jersey-applauds-pas",
@@ -69,8 +60,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-s-exposure-to-future",
-      "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+      "id": "st-bitcoin-developers-propose-n",
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -78,8 +69,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-adam-back-sparks-speculation",
-      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+      "id": "st-coinbase-ceo-says-crypto-s-s",
+      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-live-updates-bitcoin-is-head",
+      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-is-again-struggling",
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -87,29 +96,92 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-auditor-downgraded-pricing-f",
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-tops-47-000-after-6",
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-army-sergeant-who-won-400-00",
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "category": "Markets and business",
+      "id": "st-openai-pulls-plug-on-ai-expe",
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-binance-says-ukraine-is-a-ke",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-proton-takes-on-google-trans",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-earendil-releases-pi-roam-an",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-s-ai-agents-were-told",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-us-states-secure-59m-from-at",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ai-agent-instinct-now-lets-y",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-openai-thinks-perplexity-cou",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-gpt-ada-helps-physicists-mak",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-next-generation-of-game",
+      "title": "The next generation of game development",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -125,33 +197,6 @@
     {
       "id": "st-dune-director-says-there-s-n",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-timoth-e-chalamet-closes-snl",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-techcrunch-mobility-from-a-b",
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-a16z-s-martin-casado-has-bee",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -195,26 +240,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-qodo-reviews-code-1-5x-as-fa",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-from-better-models-to-faster",
-      "title": "From better models to faster inference with Etched",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-michael-saylor-sees-no-case",
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "id": "st-bitcoin-falls-toward-45k-as",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -222,8 +249,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-microsoft-ceo-warns-ai-risks",
-      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "id": "st-tac-bridge-suffers-3rd-secur",
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 7.5,
@@ -231,17 +258,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-hodler-s-digest-2026-ai-apoc",
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-the-fight-against-financ",
-      "title": "How the fight against financial crime is helping criminals",
+      "id": "st-aptos-community-approves-pos",
+      "title": "Aptos community approves post-quantum signatures with 100% support",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -249,8 +267,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-microsoft-accelerates-post-q",
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "id": "st-strategy-triples-bitcoin-buy",
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -258,8 +276,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-korean-crypto-investors-feel",
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "id": "st-hong-kong-tells-crypto-broke",
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -267,26 +285,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-binance-restricts-kucoin-tra",
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "category": "Products and applications",
+      "id": "st-coinbase-kakao-pay-partner-o",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-asian-equities-rise-amid-imp",
-      "title": "Asian Equities Rise Amid Improved AI Sentiment",
-      "category": "Products and applications",
+      "id": "st-the-kindle-paperwhite-is-sti",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "category": "Research and development",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-says-an-experimental",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "id": "st-coinbase-customers-identity",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 7,
@@ -294,8 +312,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-year-ai-got-better-and-t",
-      "title": "The year AI got better, and the backlash got worse",
+      "id": "st-ten-proposals-for-policymake",
+      "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -303,17 +321,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-claims-to-have-solved",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-these-are-our-favorite-on-sa",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "id": "st-the-airpods-max-2-are-still",
+      "title": "The AirPods Max 2 are still down to their lowest price",
       "category": "Markets and business",
       "bucket": "ai",
       "score": 7,
@@ -321,9 +330,63 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-sonos-original-ace-headphone",
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "id": "st-opinion-enough-with-the-arti",
+      "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
       "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-when-we-look-at-ai-all-we-se",
+      "title": "When we look at AI all we see is ourselves",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-instinct-is-the-first-ai-age",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-we-re-getting-a-halo-movie-a",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-at-b",
+      "title": "Artificial Intelligence at Bank of America – Two Use Cases",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-complying-with-irs-rules-on",
+      "title": "Complying with IRS Rules on Cryptocurrency Reporting",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-got-500-1-cryptocurrency-to",
+      "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
@@ -334,24 +397,6 @@
       "title": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-york-students-explore-readin",
-      "title": "York Students Explore Readiness for Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-georgetown-releases-new-prin",
-      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -424,15 +469,6 @@
       "title": "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
       "category": "Markets and business",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-virginia-state-police-warn-o",
-      "title": "Virginia State Police warn of cryptocurrency investigation phone scam",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
