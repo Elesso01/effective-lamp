@@ -1,10 +1,19 @@
 {
-  "generated_at": "2026-12-22T02:13:05.493Z",
+  "generated_at": "2026-12-22T11:47:43.518Z",
   "mix": {
-    "familiar": 8,
-    "discovery": 33
+    "familiar": 11,
+    "discovery": 37
   },
   "items": [
+    {
+      "id": "st-early-ethereum-buyer-turns-3",
+      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
     {
       "id": "st-prediction-markets-get-first",
       "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
@@ -24,20 +33,20 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-tom-lee-says-bitmine-is-done",
-      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "category": "Markets and business",
+      "id": "st-ether-etfs-notch-3-day-inflo",
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "category": "Regulation and policy",
       "bucket": "crypto",
-      "score": 10.5,
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-plans-to-suspend-se",
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 10.5,
+      "id": "st-ondo-founder-s-mother-plans",
+      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -51,8 +60,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-us-congress-passes-bill-to-b",
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "id": "st-bitgo-wins-100m-ruling-again",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 9.5,
@@ -78,8 +87,26 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-developers-propose-n",
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "id": "st-a-human-future-with-artifici",
+      "title": "A Human Future with Artificial Intelligence, Still Under Construction: A Human Rights Commentary on the House Democratic \"AI Bill of Rights\"",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-trump-made-a-fortune-in-cryp",
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-binance-responds-to-coinbase",
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -87,28 +114,37 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-coinbase-ceo-says-crypto-s-s",
-      "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-      "category": "Products and applications",
+      "id": "st-u-s-seizes-48-domains-tied-t",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-is-head",
-      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+      "id": "st-korea-s-bitmax-rode-the-bitc",
+      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-speculation-isn-t-dying-it-s",
+      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-stalls-near-45-500-a",
+      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-is-again-struggling",
-      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -222,6 +258,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-south-korea-s-top-bitcoin-tr",
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-eclipse-announces-wind-down",
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-rebounds-above-45k-a",
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-bitcoin-wallet-provider-casa",
       "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
       "category": "Security and privacy",
@@ -231,38 +294,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bank-cyber-incidents-double",
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
+      "id": "st-meta-muses-can-now-talk-to-e",
+      "title": "Meta Muses can now talk to each other",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ai-models-cast-doubt-on-agen",
-      "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+      "id": "st-uah-establishes-quantum-and",
+      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration",
       "category": "Research and development",
       "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-jpmorgan-extends-blockchain",
-      "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-blackrock-vaneck-funds-rank",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -303,10 +348,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-scam-center-strike-force-ann",
-      "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
+      "id": "st-ten-proposals-for-policymake",
+      "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
       "category": "Products and applications",
-      "bucket": "crypto",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-opinion-enough-with-the-arti",
+      "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -348,6 +402,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-ai-doomsday-fears-have-perme",
+      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-prediction-these-2-popular-c",
       "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
       "category": "Markets and business",
@@ -366,10 +429,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-breaking-bitcoin-why-the-ori",
-      "title": "Breaking bitcoin: Why the original cryptocurrency lost half its value in a year",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-artificial-intelligence-for",
+      "title": "Artificial intelligence for peer review",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
