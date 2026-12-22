@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-22T11:47:43.518Z",
+  "generated_at": "2026-12-22T19:27:51.367Z",
   "mix": {
     "familiar": 11,
-    "discovery": 37
+    "discovery": 34
   },
   "items": [
     {
-      "id": "st-early-ethereum-buyer-turns-3",
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+      "id": "st-cftc-sues-california-over-ka",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-kraken-parent-names-abra-vir",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-vaneck-targets-fintechs-stab",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 10.5,
@@ -15,17 +33,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-prediction-markets-get-first",
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-sec-scraps-20-year-old-wall",
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "id": "st-bitgo-wins-100-million-in-la",
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
@@ -33,19 +42,28 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ether-etfs-notch-3-day-inflo",
-      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "id": "st-ftc-sues-roblox-for-allegedl",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
       "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
+      "bucket": "ai",
+      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ondo-founder-s-mother-plans",
-      "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+      "id": "st-indian-nonprofit-asks-compet",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "category": "Regulation and policy",
       "bucket": "ai",
+      "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-holds-near-45k-as-ch",
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -60,35 +78,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitgo-wins-100m-ruling-again",
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "id": "st-russia-passes-bill-with-up-t",
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
       "category": "Regulation and policy",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-nvidia-scandal-propels-congr",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-congress-approves-warrantles",
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-a-human-future-with-artifici",
-      "title": "A Human Future with Artificial Intelligence, Still Under Construction: A Human Rights Commentary on the House Democratic \"AI Bill of Rights\"",
+      "id": "st-ftc-sues-roblox-for-allegedl",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 9,
@@ -103,6 +103,24 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-circle-bets-on-booming-crypt",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-live-updates-bitcoin-steady",
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-binance-responds-to-coinbase",
@@ -123,29 +141,47 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-korea-s-bitmax-rode-the-bitc",
-      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-the-new-chatgpt-for-financia",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-speculation-isn-t-dying-it-s",
-      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-cognition-brings-its-ai-codi",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-stalls-near-45-500-a",
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+      "id": "st-have-your-muse-talk-to-my-mu",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-are-we-in-the-middle-of-the",
+      "title": "Are we in the middle of the next crypto war?",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
-      "score": 8.5,
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-opening-an-openai-office-in",
+      "title": "Opening an OpenAI Office in Canada",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -153,51 +189,6 @@
       "id": "st-microsoft-ceo-blasts-ai-labs",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-less-diligence-smaller-stake",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-openai-is-loosening-restrict",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-google-blames-editorial-laps",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-anthropic-releases-new-sonne",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-another-ai-employee-leaves-g",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "category": "Research and development",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -240,26 +231,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-how-we-built-intelligent-ui",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-introducing-gpt-live-1-2-wit",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-south-korea-s-top-bitcoin-tr",
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "id": "st-vaneck-joins-race-for-stable",
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -267,8 +240,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-eclipse-announces-wind-down",
-      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "id": "st-usdc-issuer-circle-commits-3",
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-stacks-moves-up-post-quantum",
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
       "category": "Products and applications",
       "bucket": "crypto",
       "score": 7.5,
@@ -276,8 +258,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-rebounds-above-45k-a",
-      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "id": "st-bitcoin-s-quantum-dilemma-co",
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-banks-vs-crypto-who-is-more",
+      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 7.5,
@@ -285,35 +276,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-wallet-provider-casa",
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-meta-muses-can-now-talk-to-e",
-      "title": "Meta Muses can now talk to each other",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-uah-establishes-quantum-and",
-      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-linux-7-4-launches-with-hdmi",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "id": "st-google-admits-ai-search-is-m",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -321,28 +285,28 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-anthropic-debuts-new-models",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "category": "Research and development",
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-coinbase-customers-identity",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "category": "Security and privacy",
+      "id": "st-hyrule-comes-to-life-in-the",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-kindle-paperwhite-is-sti",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "category": "Research and development",
-      "bucket": "ai",
+      "id": "st-scam-center-strike-force-ann",
+      "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
+      "category": "Products and applications",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -393,6 +357,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-what-pilots-learned-from-aut",
+      "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-north-korean-hackers-stole-a",
       "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
       "category": "Security and privacy",
@@ -404,6 +377,15 @@
     {
       "id": "st-ai-doomsday-fears-have-perme",
       "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-driv",
+      "title": "Artificial intelligence drives divergent emission futures",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -424,15 +406,6 @@
       "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-for",
-      "title": "Artificial intelligence for peer review",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"

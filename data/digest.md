@@ -1,17 +1,17 @@
 # Weekly digest — week of 2026-12-22
 
-6 stories briefed · feed mix 11 familiar / 37 discovery.
+6 stories briefed · feed mix 11 familiar / 34 discovery.
 
 ## Top stories
-1. **Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology** (Markets and business · CoinDesk) — A top crypto development today
-2. **U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak** (Markets and business · CoinDesk) — A top crypto development today
-3. **Ondo founder’s mother plans to hire new CEO after court victory** (Regulation and policy · Cointelegraph) — A top AI development today
-4. **BitGo wins $100M ruling against Galaxy Digital over failed merger** (Regulation and policy · Cointelegraph) — A top AI development today
-5. **Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs** (Crypto and AI intersections · CoinDesk) — A major development affecting both AI and blockchain
-6. **Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
+1. **Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal** (Markets and business · CoinDesk) — A top crypto development today
+2. **Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform** (Regulation and policy · CoinDesk) — A top crypto development today
+3. **CFTC sues California over Kalshi legal action, adding to slate of states it's fighting** (Regulation and policy · CoinDesk) — A top AI development today
+4. **The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra** (Products and applications · OpenAI Blog) — A top AI development today
+5. **Live updates: Bitcoin steady near $45,000 as tech sector stumbles** (Crypto and AI intersections · CoinDesk) — A major development affecting both AI and blockchain
+6. **Cognition brings its AI coding agent Devin to iPhone and iPad** (Products and applications · TechCrunch) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC.
+- Discovery pick of the week: Cognition brings its AI coding agent Devin to iPhone and iPad.
 
 _News, not investment advice._
