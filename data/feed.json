@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T19:27:51.367Z",
+  "generated_at": "2026-12-23T00:34:26.138Z",
   "mix": {
     "familiar": 11,
-    "discovery": 34
+    "discovery": 21
   },
   "items": [
     {
@@ -51,11 +51,29 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-indian-nonprofit-asks-compet",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "id": "st-here-s-what-happened-in-cryp",
+      "title": "Here’s what happened in crypto today",
       "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-nomura-s-crypto-trading-free",
+      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-coindesk-sale-talk-surfaces",
+      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -69,20 +87,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-here-s-what-happened-in-cryp",
-      "title": "Here’s what happened in crypto today",
+      "id": "st-grammarly-settles-lawsuit-fr",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-russia-passes-bill-with-up-t",
-      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
+      "bucket": "ai",
+      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -96,13 +105,13 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-trump-made-a-fortune-in-cryp",
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "id": "st-bitcoin-jumps-to-48-000-as-a",
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-circle-bets-on-booming-crypt",
@@ -114,8 +123,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-live-updates-bitcoin-steady",
-      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "id": "st-live-updates-bitcoin-jolted",
+      "title": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 8.5,
@@ -132,11 +141,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-u-s-seizes-48-domains-tied-t",
-      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-friend-s-ai-pendant-now-does",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ai-agents-are-asking-questio",
+      "title": "AI agents are asking questions about their consciousness",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -177,8 +195,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-opening-an-openai-office-in",
-      "title": "Opening an OpenAI Office in Canada",
+      "id": "st-an-update-on-openai-s-approa",
+      "title": "An update on OpenAI’s approach to safety cases",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -186,8 +204,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-microsoft-ceo-blasts-ai-labs",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "id": "st-opening-an-openai-office-in",
+      "title": "Opening an OpenAI Office in Canada",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -222,11 +240,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-staying-in-the-loop-measurin",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 8,
+      "id": "st-crypto-exchange-paribu-halts",
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-gemini-expands-prediction-ma",
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -249,44 +276,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-stacks-moves-up-post-quantum",
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-s-quantum-dilemma-co",
-      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-banks-vs-crypto-who-is-more",
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-google-admits-ai-search-is-m",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "id": "st-mathematicians-challenge-ope",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -297,114 +288,6 @@
       "id": "st-hyrule-comes-to-life-in-the",
       "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
       "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-scam-center-strike-force-ann",
-      "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ten-proposals-for-policymake",
-      "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-opinion-enough-with-the-arti",
-      "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-complying-with-irs-rules-on",
-      "title": "Complying with IRS Rules on Cryptocurrency Reporting",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-this-cryptocurrency-is-the-m",
-      "title": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-crypto-thefts-soar-past-9bn",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-what-pilots-learned-from-aut",
-      "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-north-korean-hackers-stole-a",
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-doomsday-fears-have-perme",
-      "title": "AI doomsday fears have permeated Silicon Valley for years. In 2026, they went mainstream",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-driv",
-      "title": "Artificial intelligence drives divergent emission futures",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-prediction-these-2-popular-c",
-      "title": "Prediction: These 2 Popular Cryptocurrencies Will Plunge by 50% (or More) in 2027",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-opinion-bitcoin-s-plunge-sho",
-      "title": "Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd",
-      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
