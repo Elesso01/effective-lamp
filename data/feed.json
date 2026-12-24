@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T19:08:52.349Z",
+  "generated_at": "2026-12-24T00:30:06.853Z",
   "mix": {
-    "familiar": 5,
-    "discovery": 24
+    "familiar": 6,
+    "discovery": 38
   },
   "items": [
     {
@@ -33,6 +33,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-here-s-what-happened-in-cryp",
+      "title": "Here’s what happened in crypto today",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
       "id": "st-bitcoin-trades-near-47k-as-u",
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
       "category": "Regulation and policy",
@@ -51,8 +60,17 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-bitcoin-likely-to-remain-sub",
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 9,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-live-updates-bitcoin-slips-b",
-      "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -92,6 +110,15 @@
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-sam-altman-proposes-a-new-fe",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -195,6 +222,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-5-unsettling-ways-ai-could-c",
+      "title": "5 unsettling ways AI could change privacy forever",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-crypto-wallet-tracker-cielo",
       "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
       "category": "Markets and business",
@@ -222,20 +258,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-paribu-puts-hot-wallet-theft",
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "category": "Security and privacy",
+      "id": "st-spacex-says-it-deliberately",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "category": "Products and applications",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-how-to-survive-a-merry-littl",
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-2027-issue-preview-artificia",
+      "title": "2027 Issue Preview: Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -249,8 +285,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-friend-s-ai-pendant-is-now-9",
-      "title": "Friend’s AI pendant is now $999 per month",
+      "id": "st-claude-is-refusing-to-do-a-t",
+      "title": "Claude is refusing to do a ton of math now",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -258,8 +294,107 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-claude-is-refusing-to-do-a-t",
-      "title": "Claude is refusing to do a ton of math now",
+      "id": "st-co-denied-relief-after-mista",
+      "title": "Co. denied relief after ‘mistake’ costs it $1M in lost cryptocurrency",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-exclusive-emirati-royal-exit",
+      "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-trump-s-crypto-company-f",
+      "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-scam-center-strike-force-ann",
+      "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ten-proposals-for-policymake",
+      "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-opinion-enough-with-the-arti",
+      "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-complying-with-irs-rules-on",
+      "title": "Complying with IRS Rules on Cryptocurrency Reporting",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-got-500-1-cryptocurrency-to",
+      "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-the",
+      "title": "Artificial Intelligence: The New Frontier of US-China Interdependence - East-West Center",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-thefts-soar-past-9bn",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-what-pilots-learned-from-aut",
+      "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
