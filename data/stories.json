@@ -1,19 +1,67 @@
 [
   {
-    "id": "st-bitcoin-likely-to-remain-sub",
-    "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-    "source": "Reuters",
-    "sourceId": "rss-reuters",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-18T20:26:13.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+    "id": "st-bitcoin-coils-in-a-tight-tri",
+    "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-24T07:41:12.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5\"",
+    "summary": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin's next big move, with bears holding a slight edge.",
     "category": "Markets and business",
     "bucket": "crypto",
     "crossover": false,
-    "quality": 0.9,
-    "imported_at": "2026-12-24T00:30:06.288Z"
+    "quality": 0.85,
+    "imported_at": "2026-12-24T11:42:48.995Z"
+  },
+  {
+    "id": "st-experimental-crypto-projects",
+    "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-24T06:12:18.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+    "type": "News",
+    "summary": "Experimental projects on Bitcointalk, Shbeeb Coin and NeuralBlock, are using pure whole-number math to turn AI training into proof-of-work mining.",
+    "category": "Crypto and AI intersections",
+    "bucket": "crossover",
+    "crossover": true,
+    "quality": 0.85,
+    "imported_at": "2026-12-24T11:42:48.995Z"
+  },
+  {
+    "id": "st-a-proposed-bitcoin-quantum-f",
+    "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-24T05:59:43.000Z",
+    "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+    "type": "News",
+    "summary": "One proposed signing method would cost about $1.40 to spend each separate chunk of bitcoin under the analysis’s assumptions, disproportionately affecting smaller amounts.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-24T11:42:48.995Z"
+  },
+  {
+    "id": "st-sol-strategies-has-sold-35-o",
+    "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-24T05:28:15.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+    "type": "News",
+    "summary": "The Nasdaq-listed Solana treasury firm posted a C$102 million annual loss and said its working capital is not enough on its own. It now holds about 302,000 SOL, down from 464,635 at the end of September, and still owes a DeFi lender about $7.4 million against its tokens.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-24T11:42:48.995Z"
   },
   {
     "id": "st-live-updates-bitcoin-slips-b",
@@ -29,7 +77,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
+    "imported_at": "2026-12-24T11:42:48.996Z"
   },
   {
     "id": "st-xrp-falls-19-in-a-month-as-s",
@@ -45,7 +93,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
+    "imported_at": "2026-12-24T11:42:48.996Z"
   },
   {
     "id": "st-bitcoin-traders-cling-to-hed",
@@ -61,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
+    "imported_at": "2026-12-24T11:42:48.996Z"
   },
   {
     "id": "st-inside-claude-s-review-of-bi",
@@ -77,71 +125,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
-  },
-  {
-    "id": "st-ethereum-s-plan-to-survive-q",
-    "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-23T06:02:31.000Z",
-    "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-    "type": "News",
-    "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
-  },
-  {
-    "id": "st-zcash-outperformed-bitcoin-i",
-    "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-23T05:21:39.000Z",
-    "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-    "type": "News",
-    "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
-  },
-  {
-    "id": "st-bitcoin-jumps-to-48-000-as-a",
-    "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-22T22:04:29.000Z",
-    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-    "type": "News",
-    "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet.",
-    "category": "Crypto and AI intersections",
-    "bucket": "crossover",
-    "crossover": true,
-    "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
-  },
-  {
-    "id": "st-cftc-sues-california-over-ka",
-    "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-22T16:39:20.000Z",
-    "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-    "type": "News",
-    "summary": "The CFTC has sued numerous states for trying to force local gambling regulations onto prediction markets.",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-24T00:30:05.592Z"
+    "imported_at": "2026-12-24T11:42:48.996Z"
   },
   {
     "id": "st-sam-altman-proposes-a-new-fe",
@@ -157,7 +141,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.850Z"
+    "imported_at": "2026-12-24T11:42:49.231Z"
   },
   {
     "id": "st-inside-anthropic-ai-agents-r",
@@ -173,7 +157,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.850Z"
+    "imported_at": "2026-12-24T11:42:49.231Z"
   },
   {
     "id": "st-palo-alto-networks-to-acquir",
@@ -189,7 +173,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.850Z"
+    "imported_at": "2026-12-24T11:42:49.231Z"
   },
   {
     "id": "st-cloudflare-reports-3-000-jum",
@@ -205,7 +189,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.850Z"
+    "imported_at": "2026-12-24T11:42:49.231Z"
   },
   {
     "id": "st-friend-s-ai-pendant-now-does",
@@ -221,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.850Z"
+    "imported_at": "2026-12-24T11:42:49.232Z"
   },
   {
     "id": "st-ai-agents-are-asking-questio",
@@ -237,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.850Z"
+    "imported_at": "2026-12-24T11:42:49.232Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -253,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.755Z"
+    "imported_at": "2026-12-24T11:42:49.192Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -269,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.755Z"
+    "imported_at": "2026-12-24T11:42:49.192Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -285,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.755Z"
+    "imported_at": "2026-12-24T11:42:49.192Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -301,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.755Z"
+    "imported_at": "2026-12-24T11:42:49.192Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -317,23 +301,103 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.755Z"
+    "imported_at": "2026-12-24T11:42:49.192Z"
   },
   {
-    "id": "st-introducing-gpt-6-2-cyber-an",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "source": "OpenAI Blog",
-    "sourceId": "rss-openai-blog",
-    "author": "OpenAI Blog",
-    "published_at": "2026-12-21T00:00:00.000Z",
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "id": "st-us-treasury-finalizes-rules",
+    "title": "US Treasury finalizes rules for state oversight of stablecoins",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T10:56:22.000Z",
+    "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "type": "News",
-    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "summary": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T11:42:49.033Z"
+  },
+  {
+    "id": "st-bitcoin-asian-stocks-find-ch",
+    "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T09:08:08.000Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T11:42:49.033Z"
+  },
+  {
+    "id": "st-here-s-what-happened-in-cryp",
+    "title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T06:00:00.000Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T11:42:49.033Z"
+  },
+  {
+    "id": "st-over-70-of-surveyed-korean-b",
+    "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T04:27:05.000Z",
+    "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T11:42:49.033Z"
+  },
+  {
+    "id": "st-singapore-police-tether-reco",
+    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T02:53:07.000Z",
+    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T11:42:49.033Z"
+  },
+  {
+    "id": "st-evernode-to-shut-down-and-re",
+    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T01:28:26.000Z",
+    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
     "category": "Security and privacy",
     "bucket": "crypto",
     "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-24T00:30:05.755Z"
+    "quality": 0.75,
+    "imported_at": "2026-12-24T11:42:49.033Z"
   },
   {
     "id": "st-5-unsettling-ways-ai-could-c",
@@ -349,23 +413,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-24T00:30:05.646Z"
-  },
-  {
-    "id": "st-here-s-what-happened-in-cryp",
-    "title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T21:19:00.000Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T00:30:05.646Z"
+    "imported_at": "2026-12-24T11:42:49.033Z"
   },
   {
     "id": "st-crypto-wallet-tracker-cielo",
@@ -381,71 +429,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-24T00:30:05.646Z"
+    "imported_at": "2026-12-24T11:42:49.033Z"
   },
   {
-    "id": "st-zelenskyy-signs-law-regulati",
-    "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T18:08:28.000Z",
-    "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "st-openai-resumes-testing-model",
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-24T10:50:37.000Z",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
     "type": "News",
-    "summary": "The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T00:30:05.646Z"
-  },
-  {
-    "id": "st-bitcoin-trades-near-47k-as-u",
-    "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T17:40:18.000Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T00:30:05.646Z"
-  },
-  {
-    "id": "st-occ-weighs-easing-stablecoin",
-    "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T17:14:51.000Z",
-    "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "The OCC is reviewing financial backstop requirements for stablecoin issuers ahead of the GENIUS Act’s January implementation.",
+    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even nam",
     "category": "Products and applications",
-    "bucket": "crypto",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T00:30:05.646Z"
-  },
-  {
-    "id": "st-ethereum-devs-back-pq-orbit",
-    "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T12:30:44.000Z",
-    "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T00:30:05.646Z"
+    "quality": 0.7,
+    "imported_at": "2026-12-24T11:42:50.075Z"
   },
   {
     "id": "st-spacex-says-it-deliberately",
@@ -461,7 +461,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.790Z"
+    "imported_at": "2026-12-24T11:42:50.075Z"
+  },
+  {
+    "id": "st-new-york-enacts-laws-applica",
+    "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
+    "source": "Mayer Brown",
+    "sourceId": "rss-mayer-brown",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-23T19:44:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WEZDOXpITzR3MWN2WTRBaXlsZHJNdDhiS2tYSTlITlVncE0?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WE",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T11:42:50.046Z"
   },
   {
     "id": "st-2027-issue-preview-artificia",
@@ -477,7 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.773Z"
+    "imported_at": "2026-12-24T11:42:50.046Z"
   },
   {
     "id": "st-anthropic-s-ai-models-could",
@@ -493,23 +509,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.790Z"
-  },
-  {
-    "id": "st-claude-is-refusing-to-do-a-t",
-    "title": "Claude is refusing to do a ton of math now",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-23T15:30:08.000Z",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-    "type": "News",
-    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.790Z"
+    "imported_at": "2026-12-24T11:42:50.075Z"
   },
   {
     "id": "st-co-denied-relief-after-mista",
@@ -525,7 +525,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.288Z"
+    "imported_at": "2026-12-24T11:42:49.620Z"
   },
   {
     "id": "st-exclusive-emirati-royal-exit",
@@ -541,7 +541,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.288Z"
+    "imported_at": "2026-12-24T11:42:49.620Z"
   },
   {
     "id": "st-how-trump-s-crypto-company-f",
@@ -557,7 +557,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.288Z"
+    "imported_at": "2026-12-24T11:42:49.620Z"
+  },
+  {
+    "id": "st-north-korea-hacked-83-of-all",
+    "title": "North Korea hacked 83% of all cryptocurrency stolen in 2026 — How can it be stopped?",
+    "source": "DW.com",
+    "sourceId": "rss-dw-com",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-22T16:18:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbndQQVEzS1pzdEhLUm5wcGQxRGtKQjRSY2lkUmhteWM1NFpVN19MdHlPVDBSajRVc3JMSlFfOEtJa2pqRW9naHlMS05zT3NBemxWX2VUSDdYZkx3VFNyZTBHcE9oamhJRWNRX3Zpa2M4T0pObzY4UzFQa1A0RjRBeWo3dVQ4UEhvYWNldVFTd9IBjwFBVV95cUxORDYwa2Itd3I2SGgza1QxcFhrbFJRX2x2VHNPSWlQS0dJTUJrc3B3WDJIN2hpYUdRRlhqa3JKT0o2bnJYWUdZMVNSWVVJa1BtS0hScnZhemQ0UGh6R1hBSUhlVkxUbklWQTdwVzBQaHowQnNrQU04bmdRVVR4TWdndlJPMFRZYWxvVUdlZndQQQ?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNbndQQVEzS1pzdEhLUm5wcGQxRGtKQjRSY2lkUmhteWM1NFpVN19MdHlPVDBSajRVc3JMSlFfOEtJa2pqRW9naHlMS05zT3NBemxWX2VUSDdYZkx3VFNyZTBHcE9oamhJRWNRX3Zpa2M4T0pObzY4UzFQa1A0RjRBeWo3dVQ4UEhvYWNldVFTd9IBjwFBVV95cUxORDYwa2Itd3I2SGgza1QxcF",
+    "category": "Security and privacy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T11:42:49.620Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -573,7 +589,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.773Z"
+    "imported_at": "2026-12-24T11:42:50.045Z"
   },
   {
     "id": "st-scam-center-strike-force-ann",
@@ -589,23 +605,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.288Z"
-  },
-  {
-    "id": "st-ten-proposals-for-policymake",
-    "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
-    "source": "Families USA",
-    "sourceId": "rss-families-usa",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-21T16:09:51.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNmlodmo2eWJnT1E2emFobHlPZWNFWE1NaGVuOEphaEE5eWIwWkdYVDhFZjE2aEZaRVhZckI3QjFrN1Z5Z2kyanJMUFZaMU1uWWt1ZzhMZVBCdlh3bF9jYzBjUWRVQUl5OFNCTkQ4aXFVa1JEUzBVTS1JbzFsRVRlN0o4S2ZhMHotdWZsUjVNN19sVHdrX1lkQWdVVGVwWk1sWDA2Zldjb05GVDVhNkdQamV6V1Z5X3prXzRnU1BNalJfeWFwcVJ5UlpEYndkemp3MUJRWml3c0JiREZ5S0NDa09YMFE?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNmlodmo2eWJnT1E2emFobHlPZWNFWE1NaGVuOEphaEE5eWIwWkdYVDhFZjE2aEZaRVhZckI3QjFrN1Z5Z2kyanJMUFZaMU1uWWt1ZzhMZVBCdlh3bF9jYzBjUWRVQUl5OFNCTkQ4aXFVa1JEUzBVTS1JbzFsRVRlN0o4S2ZhMHotdWZsUjVNN19sVHdrX1lkQWdVVGVwWk1sWDA2Zldjb05GVD",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.773Z"
+    "imported_at": "2026-12-24T11:42:49.620Z"
   },
   {
     "id": "st-opinion-enough-with-the-arti",
@@ -621,7 +621,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.773Z"
+    "imported_at": "2026-12-24T11:42:50.045Z"
   },
   {
     "id": "st-complying-with-irs-rules-on",
@@ -637,7 +637,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.288Z"
+    "imported_at": "2026-12-24T11:42:49.620Z"
+  },
+  {
+    "id": "st-uah-establishes-quantum-and",
+    "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration",
+    "source": "The University of Alabama in Huntsville (UAH)",
+    "sourceId": "rss-the-university-of-alabama-in-huntsville-uah",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-21T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlduWGQxOEN0U3Rxd193c0k0SXN0VHNWRkNQeXEtUHhIb0tWc2ZGRmd5ejJSTUhRQW15aGY3bDY0bkpIWVZPTEktYVZadTA1TFpiQVllX0ZkMVdWRzdJTFRENGpUbFhLZWJqcWxZYVNGSGdVUE9UeWx6UHBzSkVNZ0h0bHVQaDBlMlpCSF9KRmpvRTNjZUVZU1BpS0Rhc2tGZkVqVWZRRm0wNjh2WkpGV0NHd3RqY1hDRXFHVjJTbw?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQSlduWGQxOEN0U3Rxd193c0k0SXN0VHNWRkNQeXEtUHhIb0tWc2ZGRmd5ejJSTUhRQW15aGY3bDY0bkpIWVZPTEktYVZadTA1TFpiQVllX0ZkMVdWRzdJTFRENGpUbFhLZWJqcWxZYVNGSGdVUE9UeWx6UHBzSkVNZ0h0bHVQaDBlMlpCSF9KRmpvRTNjZUVZU1BpS0Rhc2tGZkVqVWZRRm0wNj",
+    "category": "Research and development",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T11:42:50.046Z"
   },
   {
     "id": "st-got-500-1-cryptocurrency-to",
@@ -653,23 +669,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.288Z"
+    "imported_at": "2026-12-24T11:42:49.620Z"
   },
   {
-    "id": "st-artificial-intelligence-the",
-    "title": "Artificial Intelligence: The New Frontier of US-China Interdependence - East-West Center",
-    "source": "East-West Center",
-    "sourceId": "rss-east-west-center",
+    "id": "st-georgetown-releases-new-prin",
+    "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
+    "source": "Georgetown University",
+    "sourceId": "rss-georgetown-university",
     "author": "Google News (AI)",
-    "published_at": "2026-12-18T12:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnlEYWk1ZWZFSHRWY1Z5RHJCWWUtZ0g4Q1lRSkJLdkRGdGZwM2NWdDNmR3d6Z1djekxneVhmTFBNRmdRdUphYTByTWNISGphZ29XUE9LV2c2M2syQ3R4OGtWZGtMLWRSck03dkdRY0F3VFN2UUFWSS1jTmdZdUpOdFo0bmVtRnZrM21pMzcwMG9sQUZsUUVYdXNOXy05ZHhYeUpHdmNYTmpySzlkTHc?oc=5",
+    "published_at": "2026-12-18T16:32:19.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS1ZUE9mUXRsa0dfNG41UklZSnd1MXdlVnI1LTU0cHVZTFdsc1E?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnlEYWk1ZWZFSHRWY1Z5RHJCWWUtZ0g4Q1lRSkJLdkRGdGZwM2NWdDNmR3d6Z1djekxneVhmTFBNRmdRdUphYTByTWNISGphZ29XUE9LV2c2M2syQ3R4OGtWZGtMLWRSck03dkdRY0F3VFN2UUFWSS1jTmdZdUpOdFo0bmVtRnZrM21pMzcwMG9sQUZsUUVYdXNOXy05ZHhYeUpHdmNYTmpySz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS",
     "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.773Z"
+    "imported_at": "2026-12-24T11:42:50.046Z"
   },
   {
     "id": "st-crypto-thefts-soar-past-9bn",
@@ -685,7 +701,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.288Z"
+    "imported_at": "2026-12-24T11:42:49.620Z"
   },
   {
     "id": "st-what-pilots-learned-from-aut",
@@ -701,6 +717,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T00:30:06.773Z"
+    "imported_at": "2026-12-24T11:42:50.045Z"
   }
 ]

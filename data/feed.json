@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T00:30:06.853Z",
+  "generated_at": "2026-12-24T11:42:50.140Z",
   "mix": {
-    "familiar": 6,
-    "discovery": 38
+    "familiar": 4,
+    "discovery": 41
   },
   "items": [
     {
@@ -15,20 +15,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-s-plan-to-survive-q",
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-cftc-sues-california-over-ka",
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "id": "st-us-treasury-finalizes-rules",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
       "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10.5,
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -42,8 +33,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-trades-near-47k-as-u",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "id": "st-singapore-police-tether-reco",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -51,20 +42,38 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-devs-back-pq-orbit",
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "id": "st-bitcoin-coils-in-a-tight-tri",
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-likely-to-remain-sub",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "id": "st-experimental-crypto-projects",
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-a-proposed-bitcoin-quantum-f",
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 9,
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-sol-strategies-has-sold-35-o",
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -91,24 +100,6 @@
       "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
       "category": "Products and applications",
       "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-zcash-outperformed-bitcoin-i",
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-jumps-to-48-000-as-a",
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -213,11 +204,29 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-introducing-gpt-6-2-cyber-an",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "id": "st-bitcoin-asian-stocks-find-ch",
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-over-70-of-surveyed-korean-b",
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-evernode-to-shut-down-and-re",
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
       "category": "Security and privacy",
       "bucket": "crypto",
-      "score": 8,
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -240,20 +249,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-zelenskyy-signs-law-regulati",
-      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-occ-weighs-easing-stablecoin",
-      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "id": "st-openai-resumes-testing-model",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7.5,
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -262,6 +262,15 @@
       "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
       "category": "Products and applications",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-new-york-enacts-laws-applica",
+      "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -279,15 +288,6 @@
       "id": "st-anthropic-s-ai-models-could",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-claude-is-refusing-to-do-a-t",
-      "title": "Claude is refusing to do a ton of math now",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -321,6 +321,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-north-korea-hacked-83-of-all",
+      "title": "North Korea hacked 83% of all cryptocurrency stolen in 2026 — How can it be stopped?",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-artificial-intelligence-and",
       "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
       "category": "Products and applications",
@@ -334,15 +343,6 @@
       "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
       "category": "Products and applications",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ten-proposals-for-policymake",
-      "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -366,6 +366,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-uah-establishes-quantum-and",
+      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-got-500-1-cryptocurrency-to",
       "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
       "category": "Markets and business",
@@ -375,8 +384,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-the",
-      "title": "Artificial Intelligence: The New Frontier of US-China Interdependence - East-West Center",
+      "id": "st-georgetown-releases-new-prin",
+      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,

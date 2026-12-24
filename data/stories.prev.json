@@ -1,7 +1,23 @@
 [
   {
+    "id": "st-bitcoin-likely-to-remain-sub",
+    "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+    "source": "Reuters",
+    "sourceId": "rss-reuters",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-18T20:26:13.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5\"",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.9,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
     "id": "st-live-updates-bitcoin-slips-b",
-    "title": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+    "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
     "source": "CoinDesk",
     "sourceId": "rss-coindesk",
     "author": "CoinDesk",
@@ -13,7 +29,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
   },
   {
     "id": "st-xrp-falls-19-in-a-month-as-s",
@@ -29,7 +45,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
   },
   {
     "id": "st-bitcoin-traders-cling-to-hed",
@@ -45,7 +61,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
   },
   {
     "id": "st-inside-claude-s-review-of-bi",
@@ -61,7 +77,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
   },
   {
     "id": "st-ethereum-s-plan-to-survive-q",
@@ -77,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
   },
   {
     "id": "st-zcash-outperformed-bitcoin-i",
@@ -93,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
   },
   {
     "id": "st-bitcoin-jumps-to-48-000-as-a",
@@ -109,7 +125,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
   },
   {
     "id": "st-cftc-sues-california-over-ka",
@@ -125,7 +141,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-23T19:08:36.320Z"
+    "imported_at": "2026-12-24T00:30:05.592Z"
+  },
+  {
+    "id": "st-sam-altman-proposes-a-new-fe",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-23T22:19:38.000Z",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "type": "News",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-24T00:30:05.850Z"
   },
   {
     "id": "st-inside-anthropic-ai-agents-r",
@@ -136,12 +168,12 @@
     "published_at": "2026-12-23T18:51:10.000Z",
     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "type": "News",
-    "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
     "category": "Research and development",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.749Z"
+    "imported_at": "2026-12-24T00:30:05.850Z"
   },
   {
     "id": "st-palo-alto-networks-to-acquir",
@@ -157,7 +189,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.749Z"
+    "imported_at": "2026-12-24T00:30:05.850Z"
   },
   {
     "id": "st-cloudflare-reports-3-000-jum",
@@ -173,7 +205,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.749Z"
+    "imported_at": "2026-12-24T00:30:05.850Z"
   },
   {
     "id": "st-friend-s-ai-pendant-now-does",
@@ -189,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.749Z"
+    "imported_at": "2026-12-24T00:30:05.850Z"
   },
   {
     "id": "st-ai-agents-are-asking-questio",
@@ -205,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.749Z"
+    "imported_at": "2026-12-24T00:30:05.850Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -221,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.651Z"
+    "imported_at": "2026-12-24T00:30:05.755Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -237,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.651Z"
+    "imported_at": "2026-12-24T00:30:05.755Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -253,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.651Z"
+    "imported_at": "2026-12-24T00:30:05.755Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -269,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.651Z"
+    "imported_at": "2026-12-24T00:30:05.755Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -285,7 +317,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.651Z"
+    "imported_at": "2026-12-24T00:30:05.755Z"
   },
   {
     "id": "st-introducing-gpt-6-2-cyber-an",
@@ -301,7 +333,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-23T19:08:36.651Z"
+    "imported_at": "2026-12-24T00:30:05.755Z"
+  },
+  {
+    "id": "st-5-unsettling-ways-ai-could-c",
+    "title": "5 unsettling ways AI could change privacy forever",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T00:20:48.000Z",
+    "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T00:30:05.646Z"
+  },
+  {
+    "id": "st-here-s-what-happened-in-cryp",
+    "title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-23T21:19:00.000Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T00:30:05.646Z"
   },
   {
     "id": "st-crypto-wallet-tracker-cielo",
@@ -317,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-23T19:08:36.420Z"
+    "imported_at": "2026-12-24T00:30:05.646Z"
   },
   {
     "id": "st-zelenskyy-signs-law-regulati",
@@ -333,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-23T19:08:36.421Z"
+    "imported_at": "2026-12-24T00:30:05.646Z"
   },
   {
     "id": "st-bitcoin-trades-near-47k-as-u",
@@ -349,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-23T19:08:36.421Z"
+    "imported_at": "2026-12-24T00:30:05.646Z"
   },
   {
     "id": "st-occ-weighs-easing-stablecoin",
@@ -365,7 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-23T19:08:36.421Z"
+    "imported_at": "2026-12-24T00:30:05.646Z"
   },
   {
     "id": "st-ethereum-devs-back-pq-orbit",
@@ -381,39 +445,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-23T19:08:36.421Z"
+    "imported_at": "2026-12-24T00:30:05.646Z"
   },
   {
-    "id": "st-paribu-puts-hot-wallet-theft",
-    "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T11:46:08.000Z",
-    "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "st-spacex-says-it-deliberately",
+    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-23T21:40:44.000Z",
+    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
     "type": "News",
-    "summary": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests.",
-    "category": "Security and privacy",
+    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections ",
+    "category": "Products and applications",
     "bucket": "crypto",
     "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-23T19:08:36.421Z"
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.790Z"
   },
   {
-    "id": "st-how-to-survive-a-merry-littl",
-    "title": "How to survive a merry little crypto interrogation this Christmas",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T11:00:00.000Z",
-    "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "st-2027-issue-preview-artificia",
+    "title": "2027 Issue Preview: Artificial Intelligence",
+    "source": "Conduit Street Blog",
+    "sourceId": "rss-conduit-street-blog",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-23T17:37:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUw2VUZmSW14b19uTXl4X2VRZmtsUkJUcTNLWkd0YWduTzBVMTJEdDlSemU4cnZoWkNEUGJhU3NJVWdiZmRUUE8zRm9jdkFNLWV3VG1IejFUeU9KSWtTcTdNdzdKLXFsOFA1X2p5dUtvWnBtLVNVRnBqRmlNYjRCcGJUZlNCRFZYdTQ4TG5mTVh0UnhNblE?oc=5",
     "type": "News",
-    "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUw2VUZmSW14b19uTXl4X2VRZmtsUkJUcTNLWkd0YWduTzBVMTJEdDlSemU4cnZoWkNEUGJhU3NJVWdiZmRUUE8zRm9jdkFNLWV3VG1IejFUeU9KSWtTcTdNdzdKLXFsOFA1X2p5dUtvWnBtLVNVRnBqRmlNYjRCcGJUZlNCRFZYdTQ4TG5mTVh0UnhNblE?oc=5\" target=\"_blank\">2027",
+    "category": "Products and applications",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-23T19:08:36.421Z"
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.773Z"
   },
   {
     "id": "st-anthropic-s-ai-models-could",
@@ -429,23 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-23T19:08:52.286Z"
-  },
-  {
-    "id": "st-friend-s-ai-pendant-is-now-9",
-    "title": "Friend’s AI pendant is now $999 per month",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-23T15:45:35.000Z",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-    "type": "News",
-    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been red",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-23T19:08:52.286Z"
+    "imported_at": "2026-12-24T00:30:06.790Z"
   },
   {
     "id": "st-claude-is-refusing-to-do-a-t",
@@ -461,6 +509,198 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-23T19:08:52.286Z"
+    "imported_at": "2026-12-24T00:30:06.790Z"
+  },
+  {
+    "id": "st-co-denied-relief-after-mista",
+    "title": "Co. denied relief after ‘mistake’ costs it $1M in lost cryptocurrency",
+    "source": "Massachusetts Lawyers Weekly",
+    "sourceId": "rss-massachusetts-lawyers-weekly",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-23T13:52:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTW1rM192VEtLVzBMbUdRTFNZWnBGUFRQbE5OcE5maTFXRS1kSl9XRzNoejhETXJWWXNXaTJFa2tzS1RqM1VlLVJlbm5DWkwxT2hLN1pRa09fYUZPNU12QXJMTVFvY0swcTk1RUhaY051MUFvZEljbjJpbE02Vy00cmJWWTdKZnN5T0puZ0hodw?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNTW1rM192VEtLVzBMbUdRTFNZWnBGUFRQbE5OcE5maTFXRS1kSl9XRzNoejhETXJWWXNXaTJFa2tzS1RqM1VlLVJlbm5DWkwxT2hLN1pRa09fYUZPNU12QXJMTVFvY0swcTk1RUhaY051MUFvZEljbjJpbE02Vy00cmJWWTdKZnN5T0puZ0hodw?oc=5\" target=\"_blank\">Co. denied re",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
+    "id": "st-exclusive-emirati-royal-exit",
+    "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+    "source": "WSJ",
+    "sourceId": "rss-wsj",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-23T10:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLX",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
+    "id": "st-how-trump-s-crypto-company-f",
+    "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
+    "source": "ProPublica",
+    "sourceId": "rss-propublica",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-22T21:55:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5\" target=\"_blank\">How Trump’s Crypt",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
+    "id": "st-artificial-intelligence-and",
+    "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+    "source": "The Journalist's Resource",
+    "sourceId": "rss-the-journalist-s-resource",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-22T16:05:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5\" t",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.773Z"
+  },
+  {
+    "id": "st-scam-center-strike-force-ann",
+    "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
+    "source": "Department of Justice (.gov)",
+    "sourceId": "rss-department-of-justice-gov",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-21T17:04:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2pNd0V1N0VRT3FoU2FOQVhRMVRqai0zNFp0by1ReU83ZHVXRUxGZEQxZjZzZGVFMjFqODVPS2F4VTViR2VwdXR5dmtpUWszeVYwVkVLc0JScTRYZl9iSnN0SmphSTk2QklnN1dpd1VybmkwQ0E2YlNqb0lFM3MtZmdGZ3IzMVd1aTdERDZKRFlZNl9FazhfQWNkOFRHQmlLRUtuYVFjTUJMS1gtMGxOOWV4M0REWVNfQW1LWg?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2pNd0V1N0VRT3FoU2FOQVhRMVRqai0zNFp0by1ReU83ZHVXRUxGZEQxZjZzZGVFMjFqODVPS2F4VTViR2VwdXR5dmtpUWszeVYwVkVLc0JScTRYZl9iSnN0SmphSTk2QklnN1dpd1VybmkwQ0E2YlNqb0lFM3MtZmdGZ3IzMVd1aTdERDZKRFlZNl9FazhfQWNkOFRHQmlLRUtuYVFjTUJMS1",
+    "category": "Products and applications",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
+    "id": "st-ten-proposals-for-policymake",
+    "title": "Ten Proposals for Policymakers to Address Artificial Intelligence in Health Care, Both the Promise and the Peril",
+    "source": "Families USA",
+    "sourceId": "rss-families-usa",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-21T16:09:51.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNmlodmo2eWJnT1E2emFobHlPZWNFWE1NaGVuOEphaEE5eWIwWkdYVDhFZjE2aEZaRVhZckI3QjFrN1Z5Z2kyanJMUFZaMU1uWWt1ZzhMZVBCdlh3bF9jYzBjUWRVQUl5OFNCTkQ4aXFVa1JEUzBVTS1JbzFsRVRlN0o4S2ZhMHotdWZsUjVNN19sVHdrX1lkQWdVVGVwWk1sWDA2Zldjb05GVDVhNkdQamV6V1Z5X3prXzRnU1BNalJfeWFwcVJ5UlpEYndkemp3MUJRWml3c0JiREZ5S0NDa09YMFE?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNmlodmo2eWJnT1E2emFobHlPZWNFWE1NaGVuOEphaEE5eWIwWkdYVDhFZjE2aEZaRVhZckI3QjFrN1Z5Z2kyanJMUFZaMU1uWWt1ZzhMZVBCdlh3bF9jYzBjUWRVQUl5OFNCTkQ4aXFVa1JEUzBVTS1JbzFsRVRlN0o4S2ZhMHotdWZsUjVNN19sVHdrX1lkQWdVVGVwWk1sWDA2Zldjb05GVD",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.773Z"
+  },
+  {
+    "id": "st-opinion-enough-with-the-arti",
+    "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
+    "source": "WSJ",
+    "sourceId": "rss-wsj",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-21T14:19:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQZDFacWlYU2laNUlaREZMQ3lmcWRmZHlaYksxNi0zWUJKbURUTVBUMjRqdGlDM09kWUItc21ScGdhcW44M0RIUjBIbTV4b0J5aFZILWxWZ1U2eUxVY0RqeWszemxENGQ0bngtT3I5NmdyMW42cm93aG1ESDU3UDdXeXdzMlh2MS1COWlXTjhCWQ?oc=5\" target=\"_blank\">Opinion | Eno",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.773Z"
+  },
+  {
+    "id": "st-complying-with-irs-rules-on",
+    "title": "Complying with IRS Rules on Cryptocurrency Reporting",
+    "source": "The CPA Journal",
+    "sourceId": "rss-the-cpa-journal",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-21T11:03:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3c3dG1OaEJRckVEU0tLWkl3eDc0TDY0cmJEOGVrVkFHamF6WWowX1h0TXdvVUg5dUhFR05SZ1F5cEVNbVUyQnpWUzVVamlPZ19aWDZIZGJQSk1FRkQxRW1uME9oX0xjTDFRcWFzQkxOdkFVakJFeU1zQWJkN05DSmpfaEJIYmg3a0xvZW9EUWlKbF93OEE?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3c3dG1OaEJRckVEU0tLWkl3eDc0TDY0cmJEOGVrVkFHamF6WWowX1h0TXdvVUg5dUhFR05SZ1F5cEVNbVUyQnpWUzVVamlPZ19aWDZIZGJQSk1FRkQxRW1uME9oX0xjTDFRcWFzQkxOdkFVakJFeU1zQWJkN05DSmpfaEJIYmg3a0xvZW9EUWlKbF93OEE?oc=5\" target=\"_blank\">Comp",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
+    "id": "st-got-500-1-cryptocurrency-to",
+    "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
+    "source": "The Motley Fool",
+    "sourceId": "rss-the-motley-fool",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-20T10:00:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5\" targ",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
+    "id": "st-artificial-intelligence-the",
+    "title": "Artificial Intelligence: The New Frontier of US-China Interdependence - East-West Center",
+    "source": "East-West Center",
+    "sourceId": "rss-east-west-center",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-18T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnlEYWk1ZWZFSHRWY1Z5RHJCWWUtZ0g4Q1lRSkJLdkRGdGZwM2NWdDNmR3d6Z1djekxneVhmTFBNRmdRdUphYTByTWNISGphZ29XUE9LV2c2M2syQ3R4OGtWZGtMLWRSck03dkdRY0F3VFN2UUFWSS1jTmdZdUpOdFo0bmVtRnZrM21pMzcwMG9sQUZsUUVYdXNOXy05ZHhYeUpHdmNYTmpySzlkTHc?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnlEYWk1ZWZFSHRWY1Z5RHJCWWUtZ0g4Q1lRSkJLdkRGdGZwM2NWdDNmR3d6Z1djekxneVhmTFBNRmdRdUphYTByTWNISGphZ29XUE9LV2c2M2syQ3R4OGtWZGtMLWRSck03dkdRY0F3VFN2UUFWSS1jTmdZdUpOdFo0bmVtRnZrM21pMzcwMG9sQUZsUUVYdXNOXy05ZHhYeUpHdmNYTmpySz",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.773Z"
+  },
+  {
+    "id": "st-crypto-thefts-soar-past-9bn",
+    "title": "Crypto thefts soar past $9bn to new high, researchers say",
+    "source": "BBC",
+    "sourceId": "rss-bbc",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-18T02:13:28.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5\" target=\"_blank\">Crypto thefts soar past $9bn to new high, researchers say</a>&nbsp;&nbsp;<font color",
+    "category": "Research and development",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.288Z"
+  },
+  {
+    "id": "st-what-pilots-learned-from-aut",
+    "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
+    "source": "Harvard Medical School",
+    "sourceId": "rss-harvard-medical-school",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-17T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncW",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T00:30:06.773Z"
   }
 ]
