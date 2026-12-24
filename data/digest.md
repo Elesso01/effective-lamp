@@ -1,17 +1,17 @@
 # Weekly digest — week of 2026-12-24
 
-6 stories briefed · feed mix 4 familiar / 41 discovery.
+6 stories briefed · feed mix 10 familiar / 38 discovery.
 
 ## Top stories
-1. **Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next** (Markets and business · CoinDesk) — A top crypto development today
-2. **A proposed bitcoin quantum fix could take more than 1% of small balances in fees** (Markets and business · CoinDesk) — A top crypto development today
-3. **OpenAI resumes testing model that wrote poetry and held a wedding** (Products and applications · The Verge) — A top AI development today
-4. **Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’** (Products and applications · TechCrunch) — A top AI development today
+1. **Live updates: Bitcoin makes Christmas push for $50,000** (Regulation and policy · CoinDesk) — A top crypto development today
+2. **Butter Network urges users to revoke token approvals as exploit losses top $3 million** (Security and privacy · Cointelegraph) — A top crypto development today
+3. **Maven Pet tracks your dog’s vitals so you can chew them over with AI** (Products and applications · TechCrunch) — A top AI development today
+4. **Why tech made us feel insane this year** (Products and applications · TechCrunch) — A top AI development today
 5. **Experimental crypto projects are ditching decimals to let miners train AI** (Crypto and AI intersections · CoinDesk) — A major development affecting both AI and blockchain
-6. **SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
+6. **Roblox to pay $75M to settle Texas child safety lawsuit** (Regulation and policy · TechCrunch) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid.
+- Discovery pick of the week: Roblox to pay $75M to settle Texas child safety lawsuit.
 
 _News, not investment advice._
