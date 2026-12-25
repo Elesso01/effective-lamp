@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:22:11.412Z",
+  "generated_at": "2026-12-25T06:35:47.655Z",
   "mix": {
     "familiar": 10,
     "discovery": 38
@@ -8,15 +8,6 @@
     {
       "id": "st-live-updates-bitcoin-fails-t",
       "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-bitcoin-traders-cling-to-hed",
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
@@ -44,6 +35,15 @@
     {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-6-of-the-biggest-crypto-secu",
+      "title": "6 of the biggest crypto security questions this year",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -103,6 +103,15 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-climbs-toward-50-000",
+      "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-coils-in-a-tight-tri",
@@ -294,15 +303,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-over-70-of-surveyed-korean-b",
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-rabbit-r1-gets-a-rebirth-wit",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "category": "Products and applications",
@@ -357,8 +357,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial intelligence and immigration law – it’s going to be wild",
+      "id": "st-dune-is-a-warning-about-the",
+      "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -411,10 +411,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-uah-establishes-quantum-and",
-      "title": "UAH establishes Quantum and Artificial Intelligence Hub to expand research and collaboration",
-      "category": "Research and development",
-      "bucket": "ai",
+      "id": "st-complying-with-irs-rules-on",
+      "title": "Complying with IRS Rules on Cryptocurrency Reporting",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -429,9 +429,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-crypto-thefts-soar-past-9bn",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "category": "Research and development",
+      "id": "st-georgetown-releases-new-prin",
+      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
