@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T18:57:03.075Z",
+  "generated_at": "2026-12-25T00:22:11.412Z",
   "mix": {
     "familiar": 10,
     "discovery": 38
   },
   "items": [
     {
-      "id": "st-live-updates-bitcoin-makes-c",
-      "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+      "id": "st-live-updates-bitcoin-fails-t",
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
@@ -34,7 +34,7 @@
     },
     {
       "id": "st-dutch-court-bans-sale-of-met",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
@@ -58,6 +58,15 @@
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-likely-to-remain-sub",
+      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 9,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-aqara-s-feature-rich-smart-t",
@@ -150,6 +159,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-in-defense-of-openai-s-anti",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-maven-pet-tracks-your-dog-s",
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "category": "Products and applications",
@@ -180,15 +198,6 @@
       "id": "st-sam-altman-proposes-a-new-fe",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-inside-anthropic-ai-agents-r",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "category": "Research and development",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -330,17 +339,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-co-denied-relief-after-mista",
-      "title": "Co. denied relief after ‘mistake’ costs it $1M in lost cryptocurrency",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-exclusive-emirati-royal-exit",
-      "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "id": "st-why-cryptocurrency-merits-ne",
+      "title": "Why cryptocurrency merits new attention",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,

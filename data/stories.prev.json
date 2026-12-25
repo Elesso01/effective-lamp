@@ -1,5 +1,21 @@
 [
   {
+    "id": "st-live-updates-bitcoin-makes-c",
+    "title": "Live updates: Bitcoin makes Christmas push for $50,000",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-24T13:17:43.000Z",
+    "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+    "type": "News",
+    "summary": "Bitmine Chairman Tom Lee got grilled over his $188 million pay package after his company has, to date, lost about $11 billion on its ether bet.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-24T18:57:01.552Z"
+  },
+  {
     "id": "st-bitcoin-coils-in-a-tight-tri",
     "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
     "source": "CoinDesk",
@@ -13,7 +29,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.995Z"
+    "imported_at": "2026-12-24T18:57:01.552Z"
   },
   {
     "id": "st-experimental-crypto-projects",
@@ -29,7 +45,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.995Z"
+    "imported_at": "2026-12-24T18:57:01.552Z"
   },
   {
     "id": "st-a-proposed-bitcoin-quantum-f",
@@ -45,7 +61,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.995Z"
+    "imported_at": "2026-12-24T18:57:01.552Z"
   },
   {
     "id": "st-sol-strategies-has-sold-35-o",
@@ -61,7 +77,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.995Z"
+    "imported_at": "2026-12-24T18:57:01.552Z"
   },
   {
     "id": "st-live-updates-bitcoin-slips-b",
@@ -77,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.996Z"
+    "imported_at": "2026-12-24T18:57:01.552Z"
   },
   {
     "id": "st-xrp-falls-19-in-a-month-as-s",
@@ -93,7 +109,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.996Z"
+    "imported_at": "2026-12-24T18:57:01.552Z"
   },
   {
     "id": "st-bitcoin-traders-cling-to-hed",
@@ -109,23 +125,87 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.996Z"
+    "imported_at": "2026-12-24T18:57:01.552Z"
   },
   {
-    "id": "st-inside-claude-s-review-of-bi",
-    "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-23T06:43:02.000Z",
-    "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+    "id": "st-maven-pet-tracks-your-dog-s",
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-24T16:38:02.000Z",
+    "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
     "type": "News",
-    "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check.",
+    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
     "category": "Products and applications",
-    "bucket": "crypto",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-24T11:42:48.996Z"
+    "quality": 0.8,
+    "imported_at": "2026-12-24T18:57:02.002Z"
+  },
+  {
+    "id": "st-why-tech-made-us-feel-insane",
+    "title": "Why tech made us feel insane this year",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-24T16:01:28.000Z",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "type": "News",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-24T18:57:02.002Z"
+  },
+  {
+    "id": "st-roblox-to-pay-75m-to-settle",
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-24T15:40:17.000Z",
+    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    "type": "News",
+    "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-24T18:57:02.003Z"
+  },
+  {
+    "id": "st-popular-to-do-app-things-now",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-24T15:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "type": "News",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-24T18:57:02.003Z"
+  },
+  {
+    "id": "st-dutch-court-bans-sale-of-met",
+    "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-24T13:45:26.000Z",
+    "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "type": "News",
+    "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-24T18:57:02.003Z"
   },
   {
     "id": "st-sam-altman-proposes-a-new-fe",
@@ -141,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.231Z"
+    "imported_at": "2026-12-24T18:57:02.003Z"
   },
   {
     "id": "st-inside-anthropic-ai-agents-r",
@@ -157,71 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.231Z"
-  },
-  {
-    "id": "st-palo-alto-networks-to-acquir",
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-23T18:12:10.000Z",
-    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "type": "News",
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "category": "Security and privacy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.231Z"
-  },
-  {
-    "id": "st-cloudflare-reports-3-000-jum",
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-23T16:43:29.000Z",
-    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "type": "News",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "category": "Security and privacy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.231Z"
-  },
-  {
-    "id": "st-friend-s-ai-pendant-now-does",
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-22T21:13:30.000Z",
-    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "type": "News",
-    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "category": "Startups and companies",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.232Z"
-  },
-  {
-    "id": "st-ai-agents-are-asking-questio",
-    "title": "AI agents are asking questions about their consciousness",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-22T20:43:51.000Z",
-    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "type": "News",
-    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.232Z"
+    "imported_at": "2026-12-24T18:57:02.003Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -237,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.192Z"
+    "imported_at": "2026-12-24T18:57:01.928Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -253,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.192Z"
+    "imported_at": "2026-12-24T18:57:01.928Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -269,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.192Z"
+    "imported_at": "2026-12-24T18:57:01.928Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -285,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.192Z"
+    "imported_at": "2026-12-24T18:57:01.928Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -301,7 +317,87 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-24T11:42:49.192Z"
+    "imported_at": "2026-12-24T18:57:01.928Z"
+  },
+  {
+    "id": "st-ai-advances-put-banks-quantu",
+    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T18:00:00.000Z",
+    "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T18:57:01.704Z"
+  },
+  {
+    "id": "st-butter-network-urges-users-t",
+    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T17:31:54.000Z",
+    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
+    "category": "Security and privacy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T18:57:01.704Z"
+  },
+  {
+    "id": "st-bitcoin-nears-50k-as-global",
+    "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T16:26:00.000Z",
+    "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T18:57:01.704Z"
+  },
+  {
+    "id": "st-here-s-what-happened-in-cryp",
+    "title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T13:25:01.000Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T18:57:01.704Z"
+  },
+  {
+    "id": "st-russia-s-largest-bank-sberba",
+    "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-24T12:24:16.000Z",
+    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+    "category": "Products and applications",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-24T18:57:01.704Z"
   },
   {
     "id": "st-us-treasury-finalizes-rules",
@@ -317,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
+    "imported_at": "2026-12-24T18:57:01.704Z"
   },
   {
     "id": "st-bitcoin-asian-stocks-find-ch",
@@ -333,23 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
-  },
-  {
-    "id": "st-here-s-what-happened-in-cryp",
-    "title": "Here’s what happened in crypto today",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-24T06:00:00.000Z",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
+    "imported_at": "2026-12-24T18:57:01.704Z"
   },
   {
     "id": "st-over-70-of-surveyed-korean-b",
@@ -365,71 +445,71 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
+    "imported_at": "2026-12-24T18:57:01.704Z"
   },
   {
-    "id": "st-singapore-police-tether-reco",
-    "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-24T02:53:07.000Z",
-    "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "st-rabbit-r1-gets-a-rebirth-wit",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-24T16:13:17.000Z",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
     "type": "News",
-    "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
-  },
-  {
-    "id": "st-evernode-to-shut-down-and-re",
-    "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-24T01:28:26.000Z",
-    "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
-    "category": "Security and privacy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
-  },
-  {
-    "id": "st-5-unsettling-ways-ai-could-c",
-    "title": "5 unsettling ways AI could change privacy forever",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-24T00:20:48.000Z",
-    "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Remember when privacy on the internet was using an alias and slapping a sticker on your laptop camera? Those days might be over.",
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, a",
     "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
+    "quality": 0.7,
+    "imported_at": "2026-12-24T18:57:02.996Z"
   },
   {
-    "id": "st-crypto-wallet-tracker-cielo",
-    "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-23T19:00:13.000Z",
-    "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "st-aqara-s-feature-rich-smart-t",
+    "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-24T15:07:42.000Z",
+    "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
     "type": "News",
-    "summary": "The platform, which reported more than 750,000 users, gave customers until Jan. 20 to withdraw funds and export their data.",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s ",
+    "category": "Regulation and policy",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-24T11:42:49.033Z"
+    "quality": 0.7,
+    "imported_at": "2026-12-24T18:57:02.996Z"
+  },
+  {
+    "id": "st-meta-employees-knew-ai-answe",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-24T13:08:03.000Z",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "type": "News",
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T18:57:02.996Z"
+  },
+  {
+    "id": "st-meta-ordered-to-stop-selling",
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-24T12:34:55.000Z",
+    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "type": "News",
+    "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the camera",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T18:57:02.996Z"
   },
   {
     "id": "st-openai-resumes-testing-model",
@@ -445,23 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.075Z"
-  },
-  {
-    "id": "st-spacex-says-it-deliberately",
-    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-23T21:40:44.000Z",
-    "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-    "type": "News",
-    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections ",
-    "category": "Products and applications",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.075Z"
+    "imported_at": "2026-12-24T18:57:02.996Z"
   },
   {
     "id": "st-new-york-enacts-laws-applica",
@@ -477,7 +541,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.046Z"
+    "imported_at": "2026-12-24T18:57:02.887Z"
   },
   {
     "id": "st-2027-issue-preview-artificia",
@@ -493,23 +557,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.046Z"
-  },
-  {
-    "id": "st-anthropic-s-ai-models-could",
-    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-23T16:24:01.000Z",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-    "type": "News",
-    "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal model",
-    "category": "Research and development",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.075Z"
+    "imported_at": "2026-12-24T18:57:02.887Z"
   },
   {
     "id": "st-co-denied-relief-after-mista",
@@ -525,7 +573,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
+    "imported_at": "2026-12-24T18:57:02.487Z"
   },
   {
     "id": "st-exclusive-emirati-royal-exit",
@@ -541,7 +589,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
+    "imported_at": "2026-12-24T18:57:02.487Z"
   },
   {
     "id": "st-how-trump-s-crypto-company-f",
@@ -557,7 +605,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
+    "imported_at": "2026-12-24T18:57:02.487Z"
+  },
+  {
+    "id": "st-artificial-intelligence-and",
+    "title": "Artificial intelligence and immigration law – it’s going to be wild",
+    "source": "ARLnow",
+    "sourceId": "rss-arlnow",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-22T17:45:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVJfVDU4LTUtTXdHTVVOS21uX0QyellEcGNFcXlDSkhFRVNXdk1zRHk5RTJwVnFjYzJnRjdEcWludXNQRk1IYlpRemNieWY0Z3prbE5mSU1yX2ZTLXMzcVpQQnQ4VEN2ZXNudnM1Qkc4UmtqWXEzQ0VRdUstdjc3SktEdzQxOVpOekVGV29EdURmSGVmRHRoVDctNFFGb1I3c1ZlVi1Wcw?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVJfVDU4LTUtTXdHTVVOS21uX0QyellEcGNFcXlDSkhFRVNXdk1zRHk5RTJwVnFjYzJnRjdEcWludXNQRk1IYlpRemNieWY0Z3prbE5mSU1yX2ZTLXMzcVpQQnQ4VEN2ZXNudnM1Qkc4UmtqWXEzQ0VRdUstdjc3SktEdzQxOVpOekVGV29EdURmSGVmRHRoVDctNFFGb1I3c1ZlVi1Wcw?oc=",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T18:57:02.887Z"
   },
   {
     "id": "st-north-korea-hacked-83-of-all",
@@ -573,7 +637,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
+    "imported_at": "2026-12-24T18:57:02.487Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -589,7 +653,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.045Z"
+    "imported_at": "2026-12-24T18:57:02.887Z"
+  },
+  {
+    "id": "st-ohio-attorney-general-urges",
+    "title": "Ohio Attorney General Urges Ban On Cryptocurrency Kiosks",
+    "source": "JD Supra",
+    "sourceId": "rss-jd-supra",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-21T19:28:04.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmxyM21COW9nV1dmZTRIaUtwRFZMYzN5ckV6RGVNcDZNdWVtdnEyMzdoVkJ6dy1MNGhHNjItZWt3RDhyc1RpSUFCMW5JcFNYM0JwaWh2V0ZCNDRHWUZRR0hZZDRjWmpJNTRxWk0tbEY2eDBmZGEtQTJxMFBUSnE3VGFjRQ?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmxyM21COW9nV1dmZTRIaUtwRFZMYzN5ckV6RGVNcDZNdWVtdnEyMzdoVkJ6dy1MNGhHNjItZWt3RDhyc1RpSUFCMW5JcFNYM0JwaWh2V0ZCNDRHWUZRR0hZZDRjWmpJNTRxWk0tbEY2eDBmZGEtQTJxMFBUSnE3VGFjRQ?oc=5\" target=\"_blank\">Ohio Attorney General Urges B",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-24T18:57:02.487Z"
   },
   {
     "id": "st-scam-center-strike-force-ann",
@@ -605,7 +685,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
+    "imported_at": "2026-12-24T18:57:02.487Z"
   },
   {
     "id": "st-opinion-enough-with-the-arti",
@@ -621,23 +701,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.045Z"
+    "imported_at": "2026-12-24T18:57:02.887Z"
   },
   {
-    "id": "st-complying-with-irs-rules-on",
-    "title": "Complying with IRS Rules on Cryptocurrency Reporting",
-    "source": "The CPA Journal",
-    "sourceId": "rss-the-cpa-journal",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-21T11:03:35.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3c3dG1OaEJRckVEU0tLWkl3eDc0TDY0cmJEOGVrVkFHamF6WWowX1h0TXdvVUg5dUhFR05SZ1F5cEVNbVUyQnpWUzVVamlPZ19aWDZIZGJQSk1FRkQxRW1uME9oX0xjTDFRcWFzQkxOdkFVakJFeU1zQWJkN05DSmpfaEJIYmg3a0xvZW9EUWlKbF93OEE?oc=5",
+    "id": "st-a-human-future-with-artifici",
+    "title": "A Human Future with Artificial Intelligence, Still Under Construction: A Human Rights Commentary on the House Democratic \"AI Bill of Rights\"",
+    "source": "Harvard Kennedy School",
+    "sourceId": "rss-harvard-kennedy-school",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-21T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3dlWlhMUDFKYlBRZEl6RDQ4SUtxUmFfWWE1dHhxVDhKWDVKNEhfY1NmaVBiV09PelVNSy1TRm1hclJlVkFpSjhFNVk4ZVctNUpWZlZDRGZWeENZYnB0OVMtaDVad3RxS0pLUG5pQ3pXdGd1SU9kaEEwbWpycm41U0Y1bHdQWVFPbXVmZVh0RDc0d1ZMQ3BReW5xZWkwNW5xekpTR1RTeUtqdDdMTnFvQ25xRjAzWjc5WjVJU1dIZlRUdw?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3c3dG1OaEJRckVEU0tLWkl3eDc0TDY0cmJEOGVrVkFHamF6WWowX1h0TXdvVUg5dUhFR05SZ1F5cEVNbVUyQnpWUzVVamlPZ19aWDZIZGJQSk1FRkQxRW1uME9oX0xjTDFRcWFzQkxOdkFVakJFeU1zQWJkN05DSmpfaEJIYmg3a0xvZW9EUWlKbF93OEE?oc=5\" target=\"_blank\">Comp",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ3dlWlhMUDFKYlBRZEl6RDQ4SUtxUmFfWWE1dHhxVDhKWDVKNEhfY1NmaVBiV09PelVNSy1TRm1hclJlVkFpSjhFNVk4ZVctNUpWZlZDRGZWeENZYnB0OVMtaDVad3RxS0pLUG5pQ3pXdGd1SU9kaEEwbWpycm41U0Y1bHdQWVFPbXVmZVh0RDc0d1ZMQ3BReW5xZWkwNW5xekpTR1RTeUtqdD",
+    "category": "Regulation and policy",
+    "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
+    "imported_at": "2026-12-24T18:57:02.887Z"
   },
   {
     "id": "st-uah-establishes-quantum-and",
@@ -653,7 +733,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.046Z"
+    "imported_at": "2026-12-24T18:57:02.887Z"
   },
   {
     "id": "st-got-500-1-cryptocurrency-to",
@@ -669,23 +749,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
-  },
-  {
-    "id": "st-georgetown-releases-new-prin",
-    "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
-    "source": "Georgetown University",
-    "sourceId": "rss-georgetown-university",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-18T16:32:19.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS1ZUE9mUXRsa0dfNG41UklZSnd1MXdlVnI1LTU0cHVZTFdsc1E?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlE0M2ZnWno0SzExRk1HOURxVTNvaDhLWW5CNzdZaWdZSjhFZDkzczZuZGVZNURoNTZsS0V0UkNJdFF1RXhKblQ2Ull5WS0yQThkTlJTM0d3UDU1YnJBbllyRjlBRndrT2d0ai1CeFZIUTRsWFdReGtjaUx6RHM4NnJ2dVViSTB6cTd2Mzl4cWZFS0xfTGNoN2VRYk5kSzJRWXE2bnB5Q0cxSS",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.046Z"
+    "imported_at": "2026-12-24T18:57:02.487Z"
   },
   {
     "id": "st-crypto-thefts-soar-past-9bn",
@@ -701,22 +765,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:49.620Z"
-  },
-  {
-    "id": "st-what-pilots-learned-from-aut",
-    "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence",
-    "source": "Harvard Medical School",
-    "sourceId": "rss-harvard-medical-school",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-17T12:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncW",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-24T11:42:50.045Z"
+    "imported_at": "2026-12-24T18:57:02.487Z"
   }
 ]
