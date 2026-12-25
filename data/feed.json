@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T06:35:47.655Z",
+  "generated_at": "2026-12-25T15:49:42.574Z",
   "mix": {
-    "familiar": 10,
-    "discovery": 38
+    "familiar": 9,
+    "discovery": 36
   },
   "items": [
     {
-      "id": "st-live-updates-bitcoin-fails-t",
-      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
+      "id": "st-the-sec-is-breaking-down-the",
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
@@ -51,15 +51,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-us-treasury-finalizes-rules",
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-bitcoin-likely-to-remain-sub",
       "title": "Bitcoin likely to remain subdued next year after a painful 2026",
       "category": "Markets and business",
@@ -96,8 +87,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-a-human-future-with-artifici",
-      "title": "A Human Future with Artificial Intelligence, Still Under Construction: A Human Rights Commentary on the House Democratic \"AI Bill of Rights\"",
+      "id": "st-volkswagen-is-the-canary-in",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 9,
@@ -105,8 +96,8 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-climbs-toward-50-000",
-      "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+      "id": "st-it-s-time-to-update-the-stor",
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
       "score": 8.5,
@@ -114,8 +105,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-coils-in-a-tight-tri",
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "id": "st-coinbase-exploited-for-more",
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-sanctioned-russian-banking-g",
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-china-moves-to-ban-building",
+      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -123,46 +132,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-experimental-crypto-projects",
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-a-proposed-bitcoin-quantum-f",
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "id": "st-bitcoin-jumps-above-50-000-i",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-sol-strategies-has-sold-35-o",
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-live-updates-bitcoin-slips-b",
-      "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-xrp-falls-19-in-a-month-as-s",
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "category": "Markets and business",
-      "bucket": "ai",
       "score": 8.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -258,6 +231,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-coinbase-confirms-exploit-on",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-taps-50k-for-first-t",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-etfs-draw-282m-on-ch",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-ai-advances-put-banks-quantu",
       "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
       "category": "Products and applications",
@@ -285,26 +285,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-russia-s-largest-bank-sberba",
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-asian-stocks-find-ch",
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-rabbit-r1-gets-a-rebirth-wit",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "id": "st-body-soul-and-artificial-int",
+      "title": "Body, Soul, and … Artificial Intelligence?",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -312,8 +294,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-openai-resumes-testing-model",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-house-financial-services-com",
+      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-rabbit-r1-gets-a-rebirth-wit",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -330,17 +330,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-2027-issue-preview-artificia",
-      "title": "2027 Issue Preview: Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-why-cryptocurrency-merits-ne",
-      "title": "Why cryptocurrency merits new attention",
+      "id": "st-exclusive-emirati-royal-exit",
+      "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -357,15 +348,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-dune-is-a-warning-about-the",
-      "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-north-korea-hacked-83-of-all",
       "title": "North Korea hacked 83% of all cryptocurrency stolen in 2026 — How can it be stopped?",
       "category": "Security and privacy",
@@ -375,19 +357,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "id": "st-how-can-anybody-be-against-a",
+      "title": "How Can Anybody Be Against Artificial Intelligence When it Brings Us Gems Like \"Wawa Stadium at Temple University\"?",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ohio-attorney-general-urges",
-      "title": "Ohio Attorney General Urges Ban On Cryptocurrency Kiosks",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
