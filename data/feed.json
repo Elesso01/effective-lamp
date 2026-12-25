@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:49:42.574Z",
+  "generated_at": "2026-12-25T21:22:58.607Z",
   "mix": {
     "familiar": 9,
     "discovery": 36
@@ -51,15 +51,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-likely-to-remain-sub",
-      "title": "Bitcoin likely to remain subdued next year after a painful 2026",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 9,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-aqara-s-feature-rich-smart-t",
       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "category": "Regulation and policy",
@@ -96,6 +87,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-inside-venice-bitcoin-pionee",
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-it-s-time-to-update-the-stor",
       "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
       "category": "Crypto and AI intersections",
@@ -125,15 +125,6 @@
     {
       "id": "st-china-moves-to-ban-building",
       "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-jumps-above-50-000-i",
-      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -231,6 +222,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-bitcoin-went-mainstream-but",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "category": "Startups and companies",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-taps-50k-but-glassno",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-coinbase-confirms-exploit-on",
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
       "category": "Security and privacy",
@@ -267,20 +276,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-butter-network-urges-users-t",
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-nears-50k-as-global",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-amblin-man-a-i-artificial-in",
+      "title": "Amblin’ Man: A.I.: Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -303,15 +303,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-house-financial-services-com",
-      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-rabbit-r1-gets-a-rebirth-wit",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "category": "Products and applications",
@@ -321,8 +312,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-uae-investors-yank-stake-in",
+      "title": "UAE investors yank stake in Trump family cryptocurrency company World Liberty Financial",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-new-york-enacts-laws-applica",
       "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-2027-issue-preview-artificia",
+      "title": "2027 Issue Preview: Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -357,8 +366,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-how-can-anybody-be-against-a",
-      "title": "How Can Anybody Be Against Artificial Intelligence When it Brings Us Gems Like \"Wawa Stadium at Temple University\"?",
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -397,15 +406,6 @@
       "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-georgetown-releases-new-prin",
-      "title": "Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
