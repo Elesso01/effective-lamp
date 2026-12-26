@@ -1,5 +1,21 @@
 [
   {
+    "id": "st-ai-models-built-to-catch-bit",
+    "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-26T12:30:00.000Z",
+    "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+    "type": "News",
+    "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model's score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats it.",
+    "category": "Crypto and AI intersections",
+    "bucket": "crossover",
+    "crossover": true,
+    "quality": 0.85,
+    "imported_at": "2026-12-26T14:58:46.291Z"
+  },
+  {
     "id": "st-japan-s-biggest-power-compan",
     "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
     "source": "CoinDesk",
@@ -13,7 +29,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T06:14:24.540Z"
+    "imported_at": "2026-12-26T14:58:46.291Z"
   },
   {
     "id": "st-inside-venice-bitcoin-pionee",
@@ -29,7 +45,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T06:14:24.541Z"
+    "imported_at": "2026-12-26T14:58:46.291Z"
   },
   {
     "id": "st-it-s-time-to-update-the-stor",
@@ -45,7 +61,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T06:14:24.541Z"
+    "imported_at": "2026-12-26T14:58:46.291Z"
   },
   {
     "id": "st-coinbase-exploited-for-more",
@@ -61,7 +77,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T06:14:24.541Z"
+    "imported_at": "2026-12-26T14:58:46.291Z"
   },
   {
     "id": "st-the-sec-is-breaking-down-the",
@@ -77,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T06:14:24.541Z"
+    "imported_at": "2026-12-26T14:58:46.291Z"
   },
   {
     "id": "st-sanctioned-russian-banking-g",
@@ -93,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T06:14:24.541Z"
+    "imported_at": "2026-12-26T14:58:46.291Z"
   },
   {
     "id": "st-2026-was-the-year-ai-pace-qu",
@@ -109,7 +125,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.980Z"
+    "imported_at": "2026-12-26T14:58:46.609Z"
   },
   {
     "id": "st-in-defense-of-openai-s-anti",
@@ -125,7 +141,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.980Z"
+    "imported_at": "2026-12-26T14:58:46.609Z"
   },
   {
     "id": "st-maven-pet-tracks-your-dog-s",
@@ -141,7 +157,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.980Z"
+    "imported_at": "2026-12-26T14:58:46.609Z"
   },
   {
     "id": "st-why-tech-made-us-feel-insane",
@@ -157,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.980Z"
+    "imported_at": "2026-12-26T14:58:46.609Z"
   },
   {
     "id": "st-roblox-to-pay-75m-to-settle",
@@ -173,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.980Z"
+    "imported_at": "2026-12-26T14:58:46.609Z"
   },
   {
     "id": "st-popular-to-do-app-things-now",
@@ -189,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.980Z"
+    "imported_at": "2026-12-26T14:58:46.609Z"
   },
   {
     "id": "st-dutch-court-bans-sale-of-met",
@@ -205,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.980Z"
+    "imported_at": "2026-12-26T14:58:46.609Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -221,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.863Z"
+    "imported_at": "2026-12-26T14:58:46.547Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -237,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.864Z"
+    "imported_at": "2026-12-26T14:58:46.547Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -253,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.864Z"
+    "imported_at": "2026-12-26T14:58:46.547Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -269,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.864Z"
+    "imported_at": "2026-12-26T14:58:46.547Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -285,7 +301,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T06:14:24.864Z"
+    "imported_at": "2026-12-26T14:58:46.547Z"
+  },
+  {
+    "id": "st-eu-s-mica-crypto-register-sh",
+    "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-26T12:00:00.000Z",
+    "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-lido-operator-launchnodes-to",
@@ -301,7 +333,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.660Z"
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-bitcoin-went-mainstream-but",
@@ -317,7 +349,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.660Z"
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-bitcoin-taps-50k-but-glassno",
@@ -333,7 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.661Z"
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -349,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.661Z"
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-coinbase-confirms-exploit-on",
@@ -365,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.661Z"
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-bitcoin-taps-50k-for-first-t",
@@ -381,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.661Z"
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-bitcoin-etfs-draw-282m-on-ch",
@@ -397,23 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.661Z"
-  },
-  {
-    "id": "st-6-of-the-biggest-crypto-secu",
-    "title": "6 of the biggest crypto security questions this year",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-25T01:49:00.000Z",
-    "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "With over $9 billion in crypto stolen this year, we ask security experts the burning questions on holders’ minds heading into 2027.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-26T06:14:24.661Z"
+    "imported_at": "2026-12-26T14:58:46.375Z"
   },
   {
     "id": "st-amblin-man-a-i-artificial-in",
@@ -429,7 +445,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
+    "imported_at": "2026-12-26T14:58:47.541Z"
   },
   {
     "id": "st-body-soul-and-artificial-int",
@@ -445,7 +461,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
+    "imported_at": "2026-12-26T14:58:47.541Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -461,7 +477,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
+    "imported_at": "2026-12-26T14:58:47.541Z"
+  },
+  {
+    "id": "st-meet-the-artificial-intellig",
+    "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street",
+    "source": "The Motley Fool",
+    "sourceId": "rss-the-motley-fool",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-25T09:10:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWs4T1R0OElMNXBDVXhhRWlZand4b1hEVWFIWkxBSXBmbjNTZzR3V3h3SjJaRWh4aUdWWV8wT2R5anlkSExGTVFlOTdRbTVSRzh3R1g0aU1iU1NsU09iaFRtMW9GX0dqYUNjazJWVlhkNEdreXZLZzdKYUgxMkZWdGIxbUpuWXRLM3hFZm9KTml3WVBaMjVMVThyWllBV0V1RlVLYTRjNjVyWXlrOHpOUWhmMG1oa010NmUzaDJNUlZQU2lzb2JGMUY5NTNJLWJB?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWs4T1R0OElMNXBDVXhhRWlZand4b1hEVWFIWkxBSXBmbjNTZzR3V3h3SjJaRWh4aUdWWV8wT2R5anlkSExGTVFlOTdRbTVSRzh3R1g0aU1iU1NsU09iaFRtMW9GX0dqYUNjazJWVlhkNEdreXZLZzdKYUgxMkZWdGIxbUpuWXRLM3hFZm9KTml3WVBaMjVMVThyWllBV0V1RlVLYTRjNjVyWX",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-26T14:58:47.541Z"
   },
   {
     "id": "st-1-top-cryptocurrency-to-buy",
@@ -477,7 +509,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.458Z"
+    "imported_at": "2026-12-26T14:58:47.074Z"
   },
   {
     "id": "st-rabbit-r1-gets-a-rebirth-wit",
@@ -493,7 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:26.047Z"
+    "imported_at": "2026-12-26T14:58:47.688Z"
   },
   {
     "id": "st-aqara-s-feature-rich-smart-t",
@@ -509,7 +541,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:26.047Z"
+    "imported_at": "2026-12-26T14:58:47.688Z"
   },
   {
     "id": "st-meta-employees-knew-ai-answe",
@@ -525,23 +557,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:26.047Z"
-  },
-  {
-    "id": "st-meta-ordered-to-stop-selling",
-    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-24T12:34:55.000Z",
-    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-    "type": "News",
-    "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the camera",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:26.047Z"
+    "imported_at": "2026-12-26T14:58:47.688Z"
   },
   {
     "id": "st-pope-leo-on-war-and-peace-an",
@@ -557,23 +573,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
-  },
-  {
-    "id": "st-new-york-enacts-laws-applica",
-    "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
-    "source": "Mayer Brown",
-    "sourceId": "rss-mayer-brown",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-23T19:44:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WEZDOXpITzR3MWN2WTRBaXlsZHJNdDhiS2tYSTlITlVncE0?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WE",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
+    "imported_at": "2026-12-26T14:58:47.541Z"
   },
   {
     "id": "st-2027-issue-preview-artificia",
@@ -589,7 +589,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
+    "imported_at": "2026-12-26T14:58:47.541Z"
+  },
+  {
+    "id": "st-europe-finally-builds-world",
+    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-23T13:10:28.000Z",
+    "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "type": "News",
+    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" E",
+    "category": "Markets and business",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-26T14:58:47.688Z"
   },
   {
     "id": "st-exclusive-emirati-royal-exit",
@@ -605,7 +621,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.458Z"
+    "imported_at": "2026-12-26T14:58:47.074Z"
   },
   {
     "id": "st-how-trump-s-crypto-company-f",
@@ -621,7 +637,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.458Z"
+    "imported_at": "2026-12-26T14:58:47.074Z"
   },
   {
     "id": "st-north-korea-hacked-83-of-all",
@@ -637,7 +653,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.458Z"
+    "imported_at": "2026-12-26T14:58:47.074Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -653,7 +669,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
+    "imported_at": "2026-12-26T14:58:47.541Z"
   },
   {
     "id": "st-scam-center-strike-force-ann",
@@ -669,7 +685,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.458Z"
+    "imported_at": "2026-12-26T14:58:47.074Z"
   },
   {
     "id": "st-volkswagen-is-the-canary-in",
@@ -685,7 +701,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:26.047Z"
+    "imported_at": "2026-12-26T14:58:47.688Z"
   },
   {
     "id": "st-opinion-enough-with-the-arti",
@@ -701,7 +717,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.899Z"
+    "imported_at": "2026-12-26T14:58:47.541Z"
   },
   {
     "id": "st-complying-with-irs-rules-on",
@@ -717,7 +733,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.457Z"
+    "imported_at": "2026-12-26T14:58:47.073Z"
   },
   {
     "id": "st-got-500-1-cryptocurrency-to",
@@ -733,6 +749,6 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T06:14:25.458Z"
+    "imported_at": "2026-12-26T14:58:47.074Z"
   }
 ]

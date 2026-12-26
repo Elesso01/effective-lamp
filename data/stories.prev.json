@@ -1,5 +1,21 @@
 [
   {
+    "id": "st-japan-s-biggest-power-compan",
+    "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-26T02:00:00.000Z",
+    "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+    "type": "News",
+    "summary": "Tokyo Electric Power's grid arm quietly handed Agile Energy X to a company owned by the subsidiary's president. Its next mine is meant to run on natural gas that bubbles up at Toyotomi Onsen, a hot-spring resort in northern Hokkaido.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-26T06:14:24.540Z"
+  },
+  {
     "id": "st-inside-venice-bitcoin-pionee",
     "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
     "source": "CoinDesk",
@@ -13,7 +29,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-25T21:22:57.438Z"
+    "imported_at": "2026-12-26T06:14:24.541Z"
   },
   {
     "id": "st-it-s-time-to-update-the-stor",
@@ -29,7 +45,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-25T21:22:57.438Z"
+    "imported_at": "2026-12-26T06:14:24.541Z"
   },
   {
     "id": "st-coinbase-exploited-for-more",
@@ -45,7 +61,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-25T21:22:57.438Z"
+    "imported_at": "2026-12-26T06:14:24.541Z"
   },
   {
     "id": "st-the-sec-is-breaking-down-the",
@@ -61,7 +77,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-25T21:22:57.438Z"
+    "imported_at": "2026-12-26T06:14:24.541Z"
   },
   {
     "id": "st-sanctioned-russian-banking-g",
@@ -77,23 +93,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-25T21:22:57.438Z"
+    "imported_at": "2026-12-26T06:14:24.541Z"
   },
   {
-    "id": "st-china-moves-to-ban-building",
-    "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-25T06:45:19.000Z",
-    "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+    "id": "st-2026-was-the-year-ai-pace-qu",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-25T23:25:29.000Z",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "type": "News",
-    "summary": "Draft rules would classify manufacturing, storing and repairing mining machines as mining itself, raising questions for Chinese suppliers whose customers span the globe.",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "category": "Regulation and policy",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-25T21:22:57.438Z"
+    "quality": 0.8,
+    "imported_at": "2026-12-26T06:14:24.980Z"
   },
   {
     "id": "st-in-defense-of-openai-s-anti",
@@ -109,7 +125,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.609Z"
+    "imported_at": "2026-12-26T06:14:24.980Z"
   },
   {
     "id": "st-maven-pet-tracks-your-dog-s",
@@ -125,7 +141,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.609Z"
+    "imported_at": "2026-12-26T06:14:24.980Z"
   },
   {
     "id": "st-why-tech-made-us-feel-insane",
@@ -141,7 +157,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.609Z"
+    "imported_at": "2026-12-26T06:14:24.980Z"
   },
   {
     "id": "st-roblox-to-pay-75m-to-settle",
@@ -157,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.609Z"
+    "imported_at": "2026-12-26T06:14:24.980Z"
   },
   {
     "id": "st-popular-to-do-app-things-now",
@@ -173,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.609Z"
+    "imported_at": "2026-12-26T06:14:24.980Z"
   },
   {
     "id": "st-dutch-court-bans-sale-of-met",
@@ -189,23 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.609Z"
-  },
-  {
-    "id": "st-sam-altman-proposes-a-new-fe",
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-23T22:19:38.000Z",
-    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "type": "News",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.609Z"
+    "imported_at": "2026-12-26T06:14:24.980Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -221,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.570Z"
+    "imported_at": "2026-12-26T06:14:24.863Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -237,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.570Z"
+    "imported_at": "2026-12-26T06:14:24.864Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -253,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.570Z"
+    "imported_at": "2026-12-26T06:14:24.864Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -269,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.570Z"
+    "imported_at": "2026-12-26T06:14:24.864Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -285,7 +285,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-25T21:22:57.570Z"
+    "imported_at": "2026-12-26T06:14:24.864Z"
+  },
+  {
+    "id": "st-lido-operator-launchnodes-to",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-25T21:50:46.000Z",
+    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+    "category": "Security and privacy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-26T06:14:24.660Z"
   },
   {
     "id": "st-bitcoin-went-mainstream-but",
@@ -301,7 +317,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
+    "imported_at": "2026-12-26T06:14:24.660Z"
   },
   {
     "id": "st-bitcoin-taps-50k-but-glassno",
@@ -317,7 +333,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
+    "imported_at": "2026-12-26T06:14:24.661Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -333,7 +349,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
+    "imported_at": "2026-12-26T06:14:24.661Z"
   },
   {
     "id": "st-coinbase-confirms-exploit-on",
@@ -349,7 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
+    "imported_at": "2026-12-26T06:14:24.661Z"
   },
   {
     "id": "st-bitcoin-taps-50k-for-first-t",
@@ -365,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
+    "imported_at": "2026-12-26T06:14:24.661Z"
   },
   {
     "id": "st-bitcoin-etfs-draw-282m-on-ch",
@@ -381,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
+    "imported_at": "2026-12-26T06:14:24.661Z"
   },
   {
     "id": "st-6-of-the-biggest-crypto-secu",
@@ -397,23 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
-  },
-  {
-    "id": "st-ai-advances-put-banks-quantu",
-    "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-24T18:00:00.000Z",
-    "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-25T21:22:57.477Z"
+    "imported_at": "2026-12-26T06:14:24.661Z"
   },
   {
     "id": "st-amblin-man-a-i-artificial-in",
@@ -429,7 +429,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.530Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
   },
   {
     "id": "st-body-soul-and-artificial-int",
@@ -445,7 +445,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.530Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -461,7 +461,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.530Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
+  },
+  {
+    "id": "st-1-top-cryptocurrency-to-buy",
+    "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+    "source": "Yahoo Finance",
+    "sourceId": "rss-yahoo-finance",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-25T04:50:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnBHUFR6aENvUVVoMWlQX2RpQUdpRGtzZ0EwSXFxbHROWExFblpCeHZVbUcySDM3UUU0WWRTaWRWcU1DMm1QN0QzMlZQalNScXBpYzZFQlFjWjhPZGQ0a2dvN2NPM2FTVVFIV1l4TVJBQm5NTE02c0xZNjFXRnh1eXA4dlFuZ0RoeTN0YllZamRCZlBQQlczZnFxZFRlQQ?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQWnBHUFR6aENvUVVoMWlQX2RpQUdpRGtzZ0EwSXFxbHROWExFblpCeHZVbUcySDM3UUU0WWRTaWRWcU1DMm1QN0QzMlZQalNScXBpYzZFQlFjWjhPZGQ0a2dvN2NPM2FTVVFIV1l4TVJBQm5NTE02c0xZNjFXRnh1eXA4dlFuZ0RoeTN0YllZamRCZlBQQlczZnFxZFRlQQ?oc=5\" target=\"_",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-26T06:14:25.458Z"
   },
   {
     "id": "st-rabbit-r1-gets-a-rebirth-wit",
@@ -477,7 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.544Z"
+    "imported_at": "2026-12-26T06:14:26.047Z"
   },
   {
     "id": "st-aqara-s-feature-rich-smart-t",
@@ -493,7 +509,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.544Z"
+    "imported_at": "2026-12-26T06:14:26.047Z"
   },
   {
     "id": "st-meta-employees-knew-ai-answe",
@@ -509,7 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.544Z"
+    "imported_at": "2026-12-26T06:14:26.047Z"
   },
   {
     "id": "st-meta-ordered-to-stop-selling",
@@ -525,23 +541,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.544Z"
+    "imported_at": "2026-12-26T06:14:26.047Z"
   },
   {
-    "id": "st-uae-investors-yank-stake-in",
-    "title": "UAE investors yank stake in Trump family cryptocurrency company World Liberty Financial",
-    "source": "CBS News",
-    "sourceId": "rss-cbs-news",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-23T19:49:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZkFBaFVLeFhFMjNMa3pSUXQ5TjJHcVpvZU9VR3F3WDJKNU9rdjAzWnlZSi1fbDBTZlAtMk9LSWYtc2F1NGZOSFAtQ1BOTDJ6UDhVNFk0UU5qTTloclVVdWdEbGQ3cktrb0c0WU5HU29OZnoyWjRYMDFyYkxrSlNPTHNzT3c?oc=5",
+    "id": "st-pope-leo-on-war-and-peace-an",
+    "title": "Pope Leo on War and Peace, and Artificial Intelligence",
+    "source": "Providence Magazine",
+    "sourceId": "rss-providence-magazine",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-23T20:58:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhWbEI2RzU3V211T2Z6aWdPOGF5QUFfcklqTWk5MFUzc0lkRm1GeDU5QnlOYkRSUno0VGV5bHZuSEJ2a2ZqNXY2bGNVODFqZng5MnluZlhKUzB3dTd0NFFPRl9HZXhGVkFoMV94cWY2Z2ZtNXRtOGpvSW4tWGoyUzJfaHFBWks3TmtDMElGNTdmZw?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOZkFBaFVLeFhFMjNMa3pSUXQ5TjJHcVpvZU9VR3F3WDJKNU9rdjAzWnlZSi1fbDBTZlAtMk9LSWYtc2F1NGZOSFAtQ1BOTDJ6UDhVNFk0UU5qTTloclVVdWdEbGQ3cktrb0c0WU5HU29OZnoyWjRYMDFyYkxrSlNPTHNzT3c?oc=5\" target=\"_blank\">UAE investors yank stake in ",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhWbEI2RzU3V211T2Z6aWdPOGF5QUFfcklqTWk5MFUzc0lkRm1GeDU5QnlOYkRSUno0VGV5bHZuSEJ2a2ZqNXY2bGNVODFqZng5MnluZlhKUzB3dTd0NFFPRl9HZXhGVkFoMV94cWY2Z2ZtNXRtOGpvSW4tWGoyUzJfaHFBWks3TmtDMElGNTdmZw?oc=5\" target=\"_blank\">Pope Leo ",
+    "category": "Products and applications",
+    "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.048Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
   },
   {
     "id": "st-new-york-enacts-laws-applica",
@@ -557,7 +573,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.530Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
   },
   {
     "id": "st-2027-issue-preview-artificia",
@@ -573,7 +589,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.530Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
   },
   {
     "id": "st-exclusive-emirati-royal-exit",
@@ -589,7 +605,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.047Z"
+    "imported_at": "2026-12-26T06:14:25.458Z"
   },
   {
     "id": "st-how-trump-s-crypto-company-f",
@@ -605,7 +621,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.047Z"
+    "imported_at": "2026-12-26T06:14:25.458Z"
   },
   {
     "id": "st-north-korea-hacked-83-of-all",
@@ -621,7 +637,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.047Z"
+    "imported_at": "2026-12-26T06:14:25.458Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -637,7 +653,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.530Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
   },
   {
     "id": "st-scam-center-strike-force-ann",
@@ -653,7 +669,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.047Z"
+    "imported_at": "2026-12-26T06:14:25.458Z"
   },
   {
     "id": "st-volkswagen-is-the-canary-in",
@@ -669,7 +685,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.544Z"
+    "imported_at": "2026-12-26T06:14:26.047Z"
   },
   {
     "id": "st-opinion-enough-with-the-arti",
@@ -685,7 +701,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.530Z"
+    "imported_at": "2026-12-26T06:14:25.899Z"
   },
   {
     "id": "st-complying-with-irs-rules-on",
@@ -701,7 +717,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.047Z"
+    "imported_at": "2026-12-26T06:14:25.457Z"
   },
   {
     "id": "st-got-500-1-cryptocurrency-to",
@@ -717,6 +733,6 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-25T21:22:58.047Z"
+    "imported_at": "2026-12-26T06:14:25.458Z"
   }
 ]

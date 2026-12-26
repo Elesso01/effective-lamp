@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T06:14:26.116Z",
+  "generated_at": "2026-12-26T14:58:47.767Z",
   "mix": {
-    "familiar": 11,
-    "discovery": 35
+    "familiar": 10,
+    "discovery": 37
   },
   "items": [
     {
@@ -42,6 +42,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-eu-s-mica-crypto-register-sh",
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
       "id": "st-lido-operator-launchnodes-to",
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
       "category": "Security and privacy",
@@ -53,15 +62,6 @@
     {
       "id": "st-here-s-what-happened-in-cryp",
       "title": "Here’s what happened in crypto today",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-6-of-the-biggest-crypto-secu",
-      "title": "6 of the biggest crypto security questions this year",
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
@@ -87,15 +87,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-meta-ordered-to-stop-selling",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-volkswagen-is-the-canary-in",
       "title": "Volkswagen is the canary in China’s automotive coal mine",
       "category": "Regulation and policy",
@@ -103,6 +94,15 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-ai-models-built-to-catch-bit",
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-japan-s-biggest-power-compan",
@@ -303,6 +303,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-meet-the-artificial-intellig",
+      "title": "Meet the Artificial Intelligence (AI) Stock That Could Double in 2027, According to Wall Street",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-1-top-cryptocurrency-to-buy",
       "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
       "category": "Markets and business",
@@ -330,8 +339,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-new-york-enacts-laws-applica",
-      "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence",
+      "id": "st-2027-issue-preview-artificia",
+      "title": "2027 Issue Preview: Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -339,9 +348,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-2027-issue-preview-artificia",
-      "title": "2027 Issue Preview: Artificial Intelligence",
-      "category": "Products and applications",
+      "id": "st-europe-finally-builds-world",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "category": "Markets and business",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
