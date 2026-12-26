@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T14:58:47.767Z",
+  "generated_at": "2026-12-26T20:12:00.503Z",
   "mix": {
-    "familiar": 10,
-    "discovery": 37
+    "familiar": 9,
+    "discovery": 38
   },
   "items": [
     {
@@ -24,20 +24,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-roblox-to-pay-75m-to-settle",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "id": "st-us-crypto-regulation-the-yea",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-dutch-court-bans-sale-of-met",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -96,6 +87,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-bitcoin-s-santa-rally-reputa",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-ai-models-built-to-catch-bit",
       "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
       "category": "Crypto and AI intersections",
@@ -150,6 +150,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-study-finds-ai-chatbots-aban",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-17-top-automotive-transp",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-18-top-ag-food-energy-an",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-in-defense-of-openai-s-anti",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "category": "Products and applications",
@@ -170,15 +197,6 @@
     {
       "id": "st-why-tech-made-us-feel-insane",
       "title": "Why tech made us feel insane this year",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-popular-to-do-app-things-now",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -267,15 +285,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-etfs-draw-282m-on-ch",
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-amblin-man-a-i-artificial-in",
       "title": "Amblin’ Man: A.I.: Artificial Intelligence",
       "category": "Products and applications",
@@ -330,8 +339,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-pope-leo-on-war-and-peace-an",
-      "title": "Pope Leo on War and Peace, and Artificial Intelligence",
+      "id": "st-new-york-enacts-laws-applica",
+      "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence | Insights",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -357,8 +366,26 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial intelligence and the value of thinking for oneself",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-exclusive-emirati-royal-exit",
       "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-why-cryptocurrency-merits-ne",
+      "title": "Why cryptocurrency merits new attention",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -384,15 +411,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-scam-center-strike-force-ann",
       "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
       "category": "Products and applications",
@@ -406,24 +424,6 @@
       "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-complying-with-irs-rules-on",
-      "title": "Complying with IRS Rules on Cryptocurrency Reporting",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-got-500-1-cryptocurrency-to",
-      "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
