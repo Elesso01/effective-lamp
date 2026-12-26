@@ -1,5 +1,21 @@
 [
   {
+    "id": "st-bitcoin-s-santa-rally-reputa",
+    "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-26T17:30:00.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+    "type": "News",
+    "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price.",
+    "category": "Products and applications",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-26T20:11:59.097Z"
+  },
+  {
     "id": "st-ai-models-built-to-catch-bit",
     "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
     "source": "CoinDesk",
@@ -13,7 +29,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T14:58:46.291Z"
+    "imported_at": "2026-12-26T20:11:59.097Z"
   },
   {
     "id": "st-japan-s-biggest-power-compan",
@@ -29,7 +45,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T14:58:46.291Z"
+    "imported_at": "2026-12-26T20:11:59.097Z"
   },
   {
     "id": "st-inside-venice-bitcoin-pionee",
@@ -45,7 +61,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T14:58:46.291Z"
+    "imported_at": "2026-12-26T20:11:59.097Z"
   },
   {
     "id": "st-it-s-time-to-update-the-stor",
@@ -61,7 +77,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T14:58:46.291Z"
+    "imported_at": "2026-12-26T20:11:59.097Z"
   },
   {
     "id": "st-coinbase-exploited-for-more",
@@ -77,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T14:58:46.291Z"
+    "imported_at": "2026-12-26T20:11:59.097Z"
   },
   {
     "id": "st-the-sec-is-breaking-down-the",
@@ -93,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T14:58:46.291Z"
+    "imported_at": "2026-12-26T20:11:59.097Z"
   },
   {
     "id": "st-sanctioned-russian-banking-g",
@@ -109,7 +125,55 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T14:58:46.291Z"
+    "imported_at": "2026-12-26T20:11:59.097Z"
+  },
+  {
+    "id": "st-study-finds-ai-chatbots-aban",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-26T18:25:12.000Z",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "type": "News",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "category": "Research and development",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-26T20:11:59.472Z"
+  },
+  {
+    "id": "st-the-17-top-automotive-transp",
+    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-26T16:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "type": "News",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "category": "Startups and companies",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-26T20:11:59.472Z"
+  },
+  {
+    "id": "st-the-18-top-ag-food-energy-an",
+    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-26T15:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+    "type": "News",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+    "category": "Startups and companies",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-26T20:11:59.472Z"
   },
   {
     "id": "st-2026-was-the-year-ai-pace-qu",
@@ -125,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.609Z"
+    "imported_at": "2026-12-26T20:11:59.472Z"
   },
   {
     "id": "st-in-defense-of-openai-s-anti",
@@ -141,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.609Z"
+    "imported_at": "2026-12-26T20:11:59.472Z"
   },
   {
     "id": "st-maven-pet-tracks-your-dog-s",
@@ -157,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.609Z"
+    "imported_at": "2026-12-26T20:11:59.472Z"
   },
   {
     "id": "st-why-tech-made-us-feel-insane",
@@ -173,55 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.609Z"
-  },
-  {
-    "id": "st-roblox-to-pay-75m-to-settle",
-    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-24T15:40:17.000Z",
-    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-    "type": "News",
-    "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.609Z"
-  },
-  {
-    "id": "st-popular-to-do-app-things-now",
-    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-24T15:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-    "type": "News",
-    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.609Z"
-  },
-  {
-    "id": "st-dutch-court-bans-sale-of-met",
-    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-24T13:45:26.000Z",
-    "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-    "type": "News",
-    "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.609Z"
+    "imported_at": "2026-12-26T20:11:59.472Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -237,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.547Z"
+    "imported_at": "2026-12-26T20:11:59.438Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -253,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.547Z"
+    "imported_at": "2026-12-26T20:11:59.438Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -269,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.547Z"
+    "imported_at": "2026-12-26T20:11:59.438Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -285,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.547Z"
+    "imported_at": "2026-12-26T20:11:59.438Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -301,7 +317,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T14:58:46.547Z"
+    "imported_at": "2026-12-26T20:11:59.438Z"
+  },
+  {
+    "id": "st-us-crypto-regulation-the-yea",
+    "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-26T18:00:00.000Z",
+    "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-26T20:11:59.142Z"
   },
   {
     "id": "st-eu-s-mica-crypto-register-sh",
@@ -317,7 +349,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
+    "imported_at": "2026-12-26T20:11:59.142Z"
   },
   {
     "id": "st-lido-operator-launchnodes-to",
@@ -333,7 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
+    "imported_at": "2026-12-26T20:11:59.142Z"
   },
   {
     "id": "st-bitcoin-went-mainstream-but",
@@ -349,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
+    "imported_at": "2026-12-26T20:11:59.142Z"
   },
   {
     "id": "st-bitcoin-taps-50k-but-glassno",
@@ -365,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
+    "imported_at": "2026-12-26T20:11:59.142Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -381,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
+    "imported_at": "2026-12-26T20:11:59.142Z"
   },
   {
     "id": "st-coinbase-confirms-exploit-on",
@@ -397,7 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
+    "imported_at": "2026-12-26T20:11:59.142Z"
   },
   {
     "id": "st-bitcoin-taps-50k-for-first-t",
@@ -413,23 +445,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
-  },
-  {
-    "id": "st-bitcoin-etfs-draw-282m-on-ch",
-    "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-25T08:44:07.000Z",
-    "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-26T14:58:46.375Z"
+    "imported_at": "2026-12-26T20:11:59.143Z"
   },
   {
     "id": "st-amblin-man-a-i-artificial-in",
@@ -445,7 +461,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
+    "imported_at": "2026-12-26T20:12:00.357Z"
   },
   {
     "id": "st-body-soul-and-artificial-int",
@@ -461,7 +477,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
+    "imported_at": "2026-12-26T20:12:00.356Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -477,7 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
+    "imported_at": "2026-12-26T20:12:00.356Z"
   },
   {
     "id": "st-meet-the-artificial-intellig",
@@ -493,7 +509,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
+    "imported_at": "2026-12-26T20:12:00.356Z"
   },
   {
     "id": "st-1-top-cryptocurrency-to-buy",
@@ -509,7 +525,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.074Z"
+    "imported_at": "2026-12-26T20:11:59.917Z"
   },
   {
     "id": "st-rabbit-r1-gets-a-rebirth-wit",
@@ -525,7 +541,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.688Z"
+    "imported_at": "2026-12-26T20:12:00.413Z"
   },
   {
     "id": "st-aqara-s-feature-rich-smart-t",
@@ -541,7 +557,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.688Z"
+    "imported_at": "2026-12-26T20:12:00.413Z"
   },
   {
     "id": "st-meta-employees-knew-ai-answe",
@@ -557,23 +573,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.688Z"
+    "imported_at": "2026-12-26T20:12:00.413Z"
   },
   {
-    "id": "st-pope-leo-on-war-and-peace-an",
-    "title": "Pope Leo on War and Peace, and Artificial Intelligence",
-    "source": "Providence Magazine",
-    "sourceId": "rss-providence-magazine",
+    "id": "st-new-york-enacts-laws-applica",
+    "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence | Insights",
+    "source": "Mayer Brown",
+    "sourceId": "rss-mayer-brown",
     "author": "Google News (AI)",
-    "published_at": "2026-12-23T20:58:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhWbEI2RzU3V211T2Z6aWdPOGF5QUFfcklqTWk5MFUzc0lkRm1GeDU5QnlOYkRSUno0VGV5bHZuSEJ2a2ZqNXY2bGNVODFqZng5MnluZlhKUzB3dTd0NFFPRl9HZXhGVkFoMV94cWY2Z2ZtNXRtOGpvSW4tWGoyUzJfaHFBWks3TmtDMElGNTdmZw?oc=5",
+    "published_at": "2026-12-23T19:44:31.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WEZDOXpITzR3MWN2WTRBaXlsZHJNdDhiS2tYSTlITlVncE0?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOOGhWbEI2RzU3V211T2Z6aWdPOGF5QUFfcklqTWk5MFUzc0lkRm1GeDU5QnlOYkRSUno0VGV5bHZuSEJ2a2ZqNXY2bGNVODFqZng5MnluZlhKUzB3dTd0NFFPRl9HZXhGVkFoMV94cWY2Z2ZtNXRtOGpvSW4tWGoyUzJfaHFBWks3TmtDMElGNTdmZw?oc=5\" target=\"_blank\">Pope Leo ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxPMnVhX3RvSUpoUHdXM0JBYjIxcW5LT19Jdnk5Wm42WFBPaXBWc3NrZnlCQm1WbUR1YlBNdFMzV2RLWEFEY2ljY3o4UVpHWXlEM2g1c3dXdnZYUDIwNlR5RFVnMWZoTGtOX1N6LVRLRGlIVlIxbGQwdkhqbl9vZXQzWVhiYmtlbkpDRGJCd0JxTnJNXzBkOGxCTUhCTU9YN3JURGhuWFdhcl96WE",
     "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
+    "imported_at": "2026-12-26T20:12:00.356Z"
   },
   {
     "id": "st-2027-issue-preview-artificia",
@@ -589,7 +605,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
+    "imported_at": "2026-12-26T20:12:00.356Z"
   },
   {
     "id": "st-europe-finally-builds-world",
@@ -605,7 +621,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.688Z"
+    "imported_at": "2026-12-26T20:12:00.413Z"
+  },
+  {
+    "id": "st-artificial-intelligence-and",
+    "title": "Artificial intelligence and the value of thinking for oneself",
+    "source": "Latinoamérica 21",
+    "sourceId": "rss-latinoam-rica-21",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-23T12:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTndYZEFXUzExN3liQlhkaG53bFdUOEVnSmlfREpmWDBSUzM2ZDc4S3hLd256RE5XM21iajMyQjNpRmFYLVQtYjBLbUdKM1FTM3N1VVFGUzA0V2EwR2gxNFBQbUdkRXhwcmxDRjJxRUhSbWdzaTVySEo5UE5NaHdWMXlzcGFjc1dEWWQ4VjZqOWI0VEpnbVVtdg?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNTndYZEFXUzExN3liQlhkaG53bFdUOEVnSmlfREpmWDBSUzM2ZDc4S3hLd256RE5XM21iajMyQjNpRmFYLVQtYjBLbUdKM1FTM3N1VVFGUzA0V2EwR2gxNFBQbUdkRXhwcmxDRjJxRUhSbWdzaTVySEo5UE5NaHdWMXlzcGFjc1dEWWQ4VjZqOWI0VEpnbVVtdg?oc=5\" target=\"_blank\">A",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-26T20:12:00.357Z"
   },
   {
     "id": "st-exclusive-emirati-royal-exit",
@@ -621,7 +653,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.074Z"
+    "imported_at": "2026-12-26T20:11:59.917Z"
+  },
+  {
+    "id": "st-why-cryptocurrency-merits-ne",
+    "title": "Why cryptocurrency merits new attention",
+    "source": "The Christian Science Monitor",
+    "sourceId": "rss-the-christian-science-monitor",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-23T05:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEEyZ3RtUHNfUU9ETkszS1F2cElJUkEzSHVFcG9UUDNNaFlsdXJJdGRqajNxd3QxN1FEMEg4WTF4WXJBOUhQWVpvdHJaVnpwVTd3YThiYWVsQzA3WDFhellIT0FTNFdLb0JjRm5kVlhZRHZpRzF2bjJmVXNWY0ZSMmZQX25ldGNKeU91YU1B?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNMEEyZ3RtUHNfUU9ETkszS1F2cElJUkEzSHVFcG9UUDNNaFlsdXJJdGRqajNxd3QxN1FEMEg4WTF4WXJBOUhQWVpvdHJaVnpwVTd3YThiYWVsQzA3WDFhellIT0FTNFdLb0JjRm5kVlhZRHZpRzF2bjJmVXNWY0ZSMmZQX25ldGNKeU91YU1B?oc=5\" target=\"_blank\">Why cryptocurre",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-26T20:11:59.917Z"
   },
   {
     "id": "st-how-trump-s-crypto-company-f",
@@ -637,7 +685,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.074Z"
+    "imported_at": "2026-12-26T20:11:59.917Z"
   },
   {
     "id": "st-north-korea-hacked-83-of-all",
@@ -653,23 +701,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.074Z"
-  },
-  {
-    "id": "st-artificial-intelligence-and",
-    "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
-    "source": "The Journalist's Resource",
-    "sourceId": "rss-the-journalist-s-resource",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-22T16:05:31.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDMxa1BVVF9jdnZTa3NfejRzZUNPNHRqQVk4UVVkay1HNGFHaEVOY0NzQUxVZTBHeDdYYzhsYkF2OEVBaDZlcTRxUHpydUNiMU1EUWpjWmNTRTRpQmZmVlBUV0J2cTZLLU5jVUpZQ1pDdEJMR2dNcGx0UktUX0thYmM4SG1xVjVoQUxKTUg4NTJIVTBRY0pudkhEamVVLXpzLXo4Vg?oc=5\" t",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
+    "imported_at": "2026-12-26T20:11:59.917Z"
   },
   {
     "id": "st-scam-center-strike-force-ann",
@@ -685,7 +717,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.074Z"
+    "imported_at": "2026-12-26T20:11:59.917Z"
   },
   {
     "id": "st-volkswagen-is-the-canary-in",
@@ -701,7 +733,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.688Z"
+    "imported_at": "2026-12-26T20:12:00.413Z"
   },
   {
     "id": "st-opinion-enough-with-the-arti",
@@ -717,38 +749,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.541Z"
-  },
-  {
-    "id": "st-complying-with-irs-rules-on",
-    "title": "Complying with IRS Rules on Cryptocurrency Reporting",
-    "source": "The CPA Journal",
-    "sourceId": "rss-the-cpa-journal",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-21T11:03:35.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3c3dG1OaEJRckVEU0tLWkl3eDc0TDY0cmJEOGVrVkFHamF6WWowX1h0TXdvVUg5dUhFR05SZ1F5cEVNbVUyQnpWUzVVamlPZ19aWDZIZGJQSk1FRkQxRW1uME9oX0xjTDFRcWFzQkxOdkFVakJFeU1zQWJkN05DSmpfaEJIYmg3a0xvZW9EUWlKbF93OEE?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3c3dG1OaEJRckVEU0tLWkl3eDc0TDY0cmJEOGVrVkFHamF6WWowX1h0TXdvVUg5dUhFR05SZ1F5cEVNbVUyQnpWUzVVamlPZ19aWDZIZGJQSk1FRkQxRW1uME9oX0xjTDFRcWFzQkxOdkFVakJFeU1zQWJkN05DSmpfaEJIYmg3a0xvZW9EUWlKbF93OEE?oc=5\" target=\"_blank\">Comp",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.073Z"
-  },
-  {
-    "id": "st-got-500-1-cryptocurrency-to",
-    "title": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027.",
-    "source": "The Motley Fool",
-    "sourceId": "rss-the-motley-fool",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-20T10:00:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5\" targ",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-26T14:58:47.074Z"
+    "imported_at": "2026-12-26T20:12:00.356Z"
   }
 ]

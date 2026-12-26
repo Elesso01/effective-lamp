@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T20:12:00.503Z",
+  "generated_at": "2026-12-26T23:46:16.072Z",
   "mix": {
     "familiar": 9,
-    "discovery": 38
+    "discovery": 37
   },
   "items": [
     {
@@ -150,6 +150,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-north-korean-crypto-hacks-ar",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-study-finds-ai-chatbots-aban",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "category": "Research and development",
@@ -179,24 +188,6 @@
     {
       "id": "st-in-defense-of-openai-s-anti",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-maven-pet-tracks-your-dog-s",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-why-tech-made-us-feel-insane",
-      "title": "Why tech made us feel insane this year",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -330,6 +321,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-house-financial-services-com",
+      "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-rabbit-r1-gets-a-rebirth-wit",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "category": "Products and applications",
@@ -348,27 +348,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-2027-issue-preview-artificia",
-      "title": "2027 Issue Preview: Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-europe-finally-builds-world",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial intelligence and the value of thinking for oneself",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -397,6 +379,15 @@
       "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
       "category": "Markets and business",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-dune-is-a-warning-about-the",
+      "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
