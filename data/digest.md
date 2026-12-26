@@ -1,12 +1,12 @@
-# Weekly digest — week of 2026-12-25
+# Weekly digest — week of 2026-12-26
 
-6 stories briefed · feed mix 9 familiar / 36 discovery.
+6 stories briefed · feed mix 11 familiar / 35 discovery.
 
 ## Top stories
-1. **Coinbase exploited for more than $80 million through deposit-processing bug** (Security and privacy · CoinDesk) — A top crypto development today
-2. **The SEC is breaking down the barriers between Wall Street and crypto** (Regulation and policy · CoinDesk) — A top crypto development today
-3. **Amblin’ Man: A.I.: Artificial Intelligence** (Products and applications · Midwest Film Journal) — A top AI development today
-4. **Body, Soul, and … Artificial Intelligence?** (Products and applications · The Banner) — A top AI development today
+1. **Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.** (Markets and business · CoinDesk) — A top crypto development today
+2. **Lido operator Launchnodes to exit Ethereum validators following security breach** (Security and privacy · Cointelegraph) — A top crypto development today
+3. **2026 was the year AI pace-quitting became a thing** (Regulation and policy · TechCrunch) — A top AI development today
+4. **In defense of OpenAI’s anti-capitalist poet AI agents** (Products and applications · TechCrunch) — A top AI development today
 5. **Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company** (Crypto and AI intersections · CoinDesk) — A major development affecting both AI and blockchain
 6. **It’s time to update the store-of-value definition in the age of AI and hacking** (Crypto and AI intersections · CoinDesk) — Outside your usual reads — worth a skim
 

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T21:22:58.607Z",
+  "generated_at": "2026-12-26T06:14:26.116Z",
   "mix": {
-    "familiar": 9,
-    "discovery": 36
+    "familiar": 11,
+    "discovery": 35
   },
   "items": [
     {
@@ -11,6 +11,15 @@
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-2026-was-the-year-ai-pace-qu",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -29,6 +38,15 @@
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-lido-operator-launchnodes-to",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -87,6 +105,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-japan-s-biggest-power-compan",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-inside-venice-bitcoin-pionee",
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
       "category": "Crypto and AI intersections",
@@ -123,15 +150,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-china-moves-to-ban-building",
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-in-defense-of-openai-s-anti",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "category": "Products and applications",
@@ -161,15 +179,6 @@
     {
       "id": "st-popular-to-do-app-things-now",
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-sam-altman-proposes-a-new-fe",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -267,15 +276,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ai-advances-put-banks-quantu",
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-amblin-man-a-i-artificial-in",
       "title": "Amblin’ Man: A.I.: Artificial Intelligence",
       "category": "Products and applications",
@@ -303,6 +303,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-1-top-cryptocurrency-to-buy",
+      "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-rabbit-r1-gets-a-rebirth-wit",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "category": "Products and applications",
@@ -312,10 +321,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-uae-investors-yank-stake-in",
-      "title": "UAE investors yank stake in Trump family cryptocurrency company World Liberty Financial",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-pope-leo-on-war-and-peace-an",
+      "title": "Pope Leo on War and Peace, and Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
