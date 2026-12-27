@@ -13,7 +13,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
   },
   {
     "id": "st-ai-models-built-to-catch-bit",
@@ -29,7 +29,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
   },
   {
     "id": "st-japan-s-biggest-power-compan",
@@ -45,7 +45,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
   },
   {
     "id": "st-inside-venice-bitcoin-pionee",
@@ -61,7 +61,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
   },
   {
     "id": "st-it-s-time-to-update-the-stor",
@@ -77,7 +77,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
   },
   {
     "id": "st-coinbase-exploited-for-more",
@@ -93,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
   },
   {
     "id": "st-the-sec-is-breaking-down-the",
@@ -109,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
   },
   {
     "id": "st-sanctioned-russian-banking-g",
@@ -125,7 +125,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-27T06:01:03.359Z"
+    "imported_at": "2026-12-27T15:27:47.388Z"
+  },
+  {
+    "id": "st-the-38-top-biotech-pharma-he",
+    "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-27T15:00:00.000Z",
+    "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+    "type": "News",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "category": "Startups and companies",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.8,
+    "imported_at": "2026-12-27T15:27:47.752Z"
   },
   {
     "id": "st-north-korean-crypto-hacks-ar",
@@ -141,7 +157,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.715Z"
+    "imported_at": "2026-12-27T15:27:47.752Z"
   },
   {
     "id": "st-study-finds-ai-chatbots-aban",
@@ -157,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.715Z"
+    "imported_at": "2026-12-27T15:27:47.752Z"
   },
   {
     "id": "st-the-17-top-automotive-transp",
@@ -173,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.715Z"
+    "imported_at": "2026-12-27T15:27:47.752Z"
   },
   {
     "id": "st-the-18-top-ag-food-energy-an",
@@ -189,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.715Z"
+    "imported_at": "2026-12-27T15:27:47.752Z"
   },
   {
     "id": "st-2026-was-the-year-ai-pace-qu",
@@ -205,23 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.715Z"
-  },
-  {
-    "id": "st-in-defense-of-openai-s-anti",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-24T22:32:42.000Z",
-    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "type": "News",
-    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.715Z"
+    "imported_at": "2026-12-27T15:27:47.752Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -237,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.614Z"
+    "imported_at": "2026-12-27T15:27:47.681Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -253,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.614Z"
+    "imported_at": "2026-12-27T15:27:47.681Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -269,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.614Z"
+    "imported_at": "2026-12-27T15:27:47.681Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -285,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.614Z"
+    "imported_at": "2026-12-27T15:27:47.681Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -301,7 +301,39 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-27T06:01:03.614Z"
+    "imported_at": "2026-12-27T15:27:47.681Z"
+  },
+  {
+    "id": "st-the-west-is-building-walls-b",
+    "title": "The West is building walls. Build your plan B first",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-27T14:00:00.000Z",
+    "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-27T15:27:47.463Z"
+  },
+  {
+    "id": "st-bitcoin-s-government-adoptio",
+    "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-27T12:00:00.000Z",
+    "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-27T15:27:47.463Z"
   },
   {
     "id": "st-us-crypto-regulation-the-yea",
@@ -317,7 +349,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
+    "imported_at": "2026-12-27T15:27:47.463Z"
   },
   {
     "id": "st-eu-s-mica-crypto-register-sh",
@@ -333,7 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
+    "imported_at": "2026-12-27T15:27:47.463Z"
   },
   {
     "id": "st-lido-operator-launchnodes-to",
@@ -349,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
+    "imported_at": "2026-12-27T15:27:47.463Z"
   },
   {
     "id": "st-bitcoin-went-mainstream-but",
@@ -365,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
+    "imported_at": "2026-12-27T15:27:47.463Z"
   },
   {
     "id": "st-bitcoin-taps-50k-but-glassno",
@@ -381,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
+    "imported_at": "2026-12-27T15:27:47.463Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -397,39 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
-  },
-  {
-    "id": "st-coinbase-confirms-exploit-on",
-    "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-25T13:31:41.000Z",
-    "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-    "category": "Security and privacy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
-  },
-  {
-    "id": "st-bitcoin-taps-50k-for-first-t",
-    "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-25T09:42:25.000Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-27T06:01:03.461Z"
+    "imported_at": "2026-12-27T15:27:47.463Z"
   },
   {
     "id": "st-pope-leo-sounds-alarm-on-art",
@@ -445,7 +445,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
   },
   {
     "id": "st-amblin-man-a-i-artificial-in",
@@ -461,7 +461,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
   },
   {
     "id": "st-body-soul-and-artificial-int",
@@ -477,7 +477,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -493,7 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
   },
   {
     "id": "st-meet-the-artificial-intellig",
@@ -509,7 +509,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
   },
   {
     "id": "st-house-financial-services-com",
@@ -525,7 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
   },
   {
     "id": "st-rabbit-r1-gets-a-rebirth-wit",
@@ -541,39 +541,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.711Z"
-  },
-  {
-    "id": "st-aqara-s-feature-rich-smart-t",
-    "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-24T15:07:42.000Z",
-    "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-    "type": "News",
-    "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s ",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.711Z"
-  },
-  {
-    "id": "st-meta-employees-knew-ai-answe",
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-24T13:08:03.000Z",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "type": "News",
-    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.711Z"
+    "imported_at": "2026-12-27T15:27:48.742Z"
   },
   {
     "id": "st-new-york-enacts-laws-applica",
@@ -589,7 +557,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
+  },
+  {
+    "id": "st-co-denied-relief-after-mista",
+    "title": "Co. denied relief after ‘mistake’ costs it $1M in lost cryptocurrency",
+    "source": "Massachusetts Lawyers Weekly",
+    "sourceId": "rss-massachusetts-lawyers-weekly",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-23T13:52:20.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTW1rM192VEtLVzBMbUdRTFNZWnBGUFRQbE5OcE5maTFXRS1kSl9XRzNoejhETXJWWXNXaTJFa2tzS1RqM1VlLVJlbm5DWkwxT2hLN1pRa09fYUZPNU12QXJMTVFvY0swcTk1RUhaY051MUFvZEljbjJpbE02Vy00cmJWWTdKZnN5T0puZ0hodw?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNTW1rM192VEtLVzBMbUdRTFNZWnBGUFRQbE5OcE5maTFXRS1kSl9XRzNoejhETXJWWXNXaTJFa2tzS1RqM1VlLVJlbm5DWkwxT2hLN1pRa09fYUZPNU12QXJMTVFvY0swcTk1RUhaY051MUFvZEljbjJpbE02Vy00cmJWWTdKZnN5T0puZ0hodw?oc=5\" target=\"_blank\">Co. denied re",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-27T15:27:48.230Z"
   },
   {
     "id": "st-europe-finally-builds-world",
@@ -605,7 +589,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.711Z"
+    "imported_at": "2026-12-27T15:27:48.742Z"
   },
   {
     "id": "st-exclusive-emirati-royal-exit",
@@ -621,7 +605,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.167Z"
+    "imported_at": "2026-12-27T15:27:48.230Z"
   },
   {
     "id": "st-why-cryptocurrency-merits-ne",
@@ -637,7 +621,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.167Z"
+    "imported_at": "2026-12-27T15:27:48.230Z"
+  },
+  {
+    "id": "st-the-latest-yoto-mini-is-my-k",
+    "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-22T22:47:27.000Z",
+    "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+    "type": "News",
+    "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+    "category": "Products and applications",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-27T15:27:48.742Z"
   },
   {
     "id": "st-how-trump-s-crypto-company-f",
@@ -653,7 +653,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.166Z"
+    "imported_at": "2026-12-27T15:27:48.230Z"
   },
   {
     "id": "st-north-korea-hacked-83-of-all",
@@ -669,7 +669,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.166Z"
+    "imported_at": "2026-12-27T15:27:48.230Z"
+  },
+  {
+    "id": "st-how-china-s-evs-became-an-ex",
+    "title": "How China’s EVs became an existential threat to the US",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-22T14:57:20.000Z",
+    "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "type": "News",
+    "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the lan",
+    "category": "Research and development",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-27T15:27:48.742Z"
   },
   {
     "id": "st-scam-center-strike-force-ann",
@@ -685,7 +701,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.166Z"
+    "imported_at": "2026-12-27T15:27:48.230Z"
   },
   {
     "id": "st-volkswagen-is-the-canary-in",
@@ -701,7 +717,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.711Z"
+    "imported_at": "2026-12-27T15:27:48.742Z"
   },
   {
     "id": "st-opinion-enough-with-the-arti",
@@ -717,6 +733,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-27T06:01:04.622Z"
+    "imported_at": "2026-12-27T15:27:48.681Z"
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T06:01:04.794Z",
+  "generated_at": "2026-12-27T15:27:48.813Z",
   "mix": {
-    "familiar": 9,
-    "discovery": 36
+    "familiar": 7,
+    "discovery": 39
   },
   "items": [
     {
@@ -56,24 +56,6 @@
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-aqara-s-feature-rich-smart-t",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-meta-employees-knew-ai-answe",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -150,6 +132,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-the-38-top-biotech-pharma-he",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-north-korean-crypto-hacks-ar",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "category": "Crypto and AI intersections",
@@ -180,15 +171,6 @@
       "id": "st-the-18-top-ag-food-energy-an",
       "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
       "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-in-defense-of-openai-s-anti",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -240,6 +222,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-the-west-is-building-walls-b",
+      "title": "The West is building walls. Build your plan B first",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-s-government-adoptio",
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-bitcoin-went-mainstream-but",
       "title": "Bitcoin went mainstream, but can it stay revolutionary?",
       "category": "Startups and companies",
@@ -251,24 +251,6 @@
     {
       "id": "st-bitcoin-taps-50k-but-glassno",
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-coinbase-confirms-exploit-on",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-taps-50k-for-first-t",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -348,6 +330,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-co-denied-relief-after-mista",
+      "title": "Co. denied relief after ‘mistake’ costs it $1M in lost cryptocurrency",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-europe-finally-builds-world",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "category": "Markets and business",
@@ -375,6 +366,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-the-latest-yoto-mini-is-my-k",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-how-trump-s-crypto-company-f",
       "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
       "category": "Markets and business",
@@ -388,6 +388,15 @@
       "title": "North Korea hacked 83% of all cryptocurrency stolen in 2026 — How can it be stopped?",
       "category": "Security and privacy",
       "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-china-s-evs-became-an-ex",
+      "title": "How China’s EVs became an existential threat to the US",
+      "category": "Research and development",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
