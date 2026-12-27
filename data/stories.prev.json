@@ -13,7 +13,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.480Z"
   },
   {
     "id": "st-ai-models-built-to-catch-bit",
@@ -29,7 +29,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.480Z"
   },
   {
     "id": "st-japan-s-biggest-power-compan",
@@ -45,7 +45,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.481Z"
   },
   {
     "id": "st-inside-venice-bitcoin-pionee",
@@ -61,7 +61,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.481Z"
   },
   {
     "id": "st-it-s-time-to-update-the-stor",
@@ -77,7 +77,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.481Z"
   },
   {
     "id": "st-coinbase-exploited-for-more",
@@ -93,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.481Z"
   },
   {
     "id": "st-the-sec-is-breaking-down-the",
@@ -109,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.481Z"
   },
   {
     "id": "st-sanctioned-russian-banking-g",
@@ -125,7 +125,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-26T20:11:59.097Z"
+    "imported_at": "2026-12-26T23:46:14.481Z"
+  },
+  {
+    "id": "st-north-korean-crypto-hacks-ar",
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-26T21:30:32.000Z",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "type": "News",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "category": "Crypto and AI intersections",
+    "bucket": "crossover",
+    "crossover": true,
+    "quality": 0.8,
+    "imported_at": "2026-12-26T23:46:14.850Z"
   },
   {
     "id": "st-study-finds-ai-chatbots-aban",
@@ -141,7 +157,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.472Z"
+    "imported_at": "2026-12-26T23:46:14.850Z"
   },
   {
     "id": "st-the-17-top-automotive-transp",
@@ -157,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.472Z"
+    "imported_at": "2026-12-26T23:46:14.850Z"
   },
   {
     "id": "st-the-18-top-ag-food-energy-an",
@@ -173,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.472Z"
+    "imported_at": "2026-12-26T23:46:14.850Z"
   },
   {
     "id": "st-2026-was-the-year-ai-pace-qu",
@@ -189,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.472Z"
+    "imported_at": "2026-12-26T23:46:14.850Z"
   },
   {
     "id": "st-in-defense-of-openai-s-anti",
@@ -205,39 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.472Z"
-  },
-  {
-    "id": "st-maven-pet-tracks-your-dog-s",
-    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-24T16:38:02.000Z",
-    "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-    "type": "News",
-    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.472Z"
-  },
-  {
-    "id": "st-why-tech-made-us-feel-insane",
-    "title": "Why tech made us feel insane this year",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-24T16:01:28.000Z",
-    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-    "type": "News",
-    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.472Z"
+    "imported_at": "2026-12-26T23:46:14.850Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -253,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.438Z"
+    "imported_at": "2026-12-26T23:46:14.780Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -269,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.438Z"
+    "imported_at": "2026-12-26T23:46:14.780Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -285,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.438Z"
+    "imported_at": "2026-12-26T23:46:14.780Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -301,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.438Z"
+    "imported_at": "2026-12-26T23:46:14.780Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -317,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-26T20:11:59.438Z"
+    "imported_at": "2026-12-26T23:46:14.780Z"
   },
   {
     "id": "st-us-crypto-regulation-the-yea",
@@ -333,7 +317,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.142Z"
+    "imported_at": "2026-12-26T23:46:14.603Z"
   },
   {
     "id": "st-eu-s-mica-crypto-register-sh",
@@ -349,7 +333,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.142Z"
+    "imported_at": "2026-12-26T23:46:14.603Z"
   },
   {
     "id": "st-lido-operator-launchnodes-to",
@@ -365,7 +349,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.142Z"
+    "imported_at": "2026-12-26T23:46:14.604Z"
   },
   {
     "id": "st-bitcoin-went-mainstream-but",
@@ -381,7 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.142Z"
+    "imported_at": "2026-12-26T23:46:14.604Z"
   },
   {
     "id": "st-bitcoin-taps-50k-but-glassno",
@@ -397,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.142Z"
+    "imported_at": "2026-12-26T23:46:14.604Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -413,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.142Z"
+    "imported_at": "2026-12-26T23:46:14.604Z"
   },
   {
     "id": "st-coinbase-confirms-exploit-on",
@@ -429,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.142Z"
+    "imported_at": "2026-12-26T23:46:14.604Z"
   },
   {
     "id": "st-bitcoin-taps-50k-for-first-t",
@@ -445,7 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-26T20:11:59.143Z"
+    "imported_at": "2026-12-26T23:46:14.604Z"
   },
   {
     "id": "st-amblin-man-a-i-artificial-in",
@@ -461,7 +445,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.357Z"
+    "imported_at": "2026-12-26T23:46:15.719Z"
   },
   {
     "id": "st-body-soul-and-artificial-int",
@@ -477,7 +461,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.356Z"
+    "imported_at": "2026-12-26T23:46:15.719Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -493,7 +477,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.356Z"
+    "imported_at": "2026-12-26T23:46:15.719Z"
   },
   {
     "id": "st-meet-the-artificial-intellig",
@@ -509,7 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.356Z"
+    "imported_at": "2026-12-26T23:46:15.719Z"
   },
   {
     "id": "st-1-top-cryptocurrency-to-buy",
@@ -525,7 +509,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:11:59.917Z"
+    "imported_at": "2026-12-26T23:46:15.299Z"
+  },
+  {
+    "id": "st-house-financial-services-com",
+    "title": "House Financial Services Committee Examines the Future of Financial Services: Innovation, Artificial Intelligence, Payments, and Consumer Protection",
+    "source": "Consumer Finance Monitor",
+    "sourceId": "rss-consumer-finance-monitor",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-24T19:14:46.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVGg1XzdZZ0VraWo2NWNFcjh0bmc0VktBVlozWXZYOHJCOXRZdlBwSklCRXp6d04xQ2tiTHhtTmI3eDhuODQ2VXIwQjdzVUF3YWsxNzNqYlRCLVRzaE1XQ0w4UjFxRlZqRnBFSEk2bHlJRzNxZ2tBbGNuUzc3N3Q?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAJBVV95cUxPcFRRSWRxSkN3eDhZZnNQUGo0RmpfbUtNQmU3SC1ZZkM1UDhtZmJhd0g1ekROZHJnNUpyeDg4V2ZWeEFna0x6V0lCU1JNOEFDODZHRGFPak56ckdtQ0kwUjM0YXZESlZ6cjdidUhkLVRZc1FrZ01oQ0FRWlhFSzZCSzZocTByX2VHNDAwRGVVcXZjeVFZazB6aVZlcUgzeV82TWtrT0NFTnNHVG",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-26T23:46:15.719Z"
   },
   {
     "id": "st-rabbit-r1-gets-a-rebirth-wit",
@@ -541,7 +541,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.413Z"
+    "imported_at": "2026-12-26T23:46:15.852Z"
   },
   {
     "id": "st-aqara-s-feature-rich-smart-t",
@@ -557,7 +557,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.413Z"
+    "imported_at": "2026-12-26T23:46:15.852Z"
   },
   {
     "id": "st-meta-employees-knew-ai-answe",
@@ -573,7 +573,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.413Z"
+    "imported_at": "2026-12-26T23:46:15.852Z"
   },
   {
     "id": "st-new-york-enacts-laws-applica",
@@ -589,23 +589,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.356Z"
-  },
-  {
-    "id": "st-2027-issue-preview-artificia",
-    "title": "2027 Issue Preview: Artificial Intelligence",
-    "source": "Conduit Street Blog",
-    "sourceId": "rss-conduit-street-blog",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-23T17:37:48.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUw2VUZmSW14b19uTXl4X2VRZmtsUkJUcTNLWkd0YWduTzBVMTJEdDlSemU4cnZoWkNEUGJhU3NJVWdiZmRUUE8zRm9jdkFNLWV3VG1IejFUeU9KSWtTcTdNdzdKLXFsOFA1X2p5dUtvWnBtLVNVRnBqRmlNYjRCcGJUZlNCRFZYdTQ4TG5mTVh0UnhNblE?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUw2VUZmSW14b19uTXl4X2VRZmtsUkJUcTNLWkd0YWduTzBVMTJEdDlSemU4cnZoWkNEUGJhU3NJVWdiZmRUUE8zRm9jdkFNLWV3VG1IejFUeU9KSWtTcTdNdzdKLXFsOFA1X2p5dUtvWnBtLVNVRnBqRmlNYjRCcGJUZlNCRFZYdTQ4TG5mTVh0UnhNblE?oc=5\" target=\"_blank\">2027",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.356Z"
+    "imported_at": "2026-12-26T23:46:15.719Z"
   },
   {
     "id": "st-europe-finally-builds-world",
@@ -621,23 +605,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.413Z"
-  },
-  {
-    "id": "st-artificial-intelligence-and",
-    "title": "Artificial intelligence and the value of thinking for oneself",
-    "source": "Latinoamérica 21",
-    "sourceId": "rss-latinoam-rica-21",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-23T12:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTndYZEFXUzExN3liQlhkaG53bFdUOEVnSmlfREpmWDBSUzM2ZDc4S3hLd256RE5XM21iajMyQjNpRmFYLVQtYjBLbUdKM1FTM3N1VVFGUzA0V2EwR2gxNFBQbUdkRXhwcmxDRjJxRUhSbWdzaTVySEo5UE5NaHdWMXlzcGFjc1dEWWQ4VjZqOWI0VEpnbVVtdg?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNTndYZEFXUzExN3liQlhkaG53bFdUOEVnSmlfREpmWDBSUzM2ZDc4S3hLd256RE5XM21iajMyQjNpRmFYLVQtYjBLbUdKM1FTM3N1VVFGUzA0V2EwR2gxNFBQbUdkRXhwcmxDRjJxRUhSbWdzaTVySEo5UE5NaHdWMXlzcGFjc1dEWWQ4VjZqOWI0VEpnbVVtdg?oc=5\" target=\"_blank\">A",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.357Z"
+    "imported_at": "2026-12-26T23:46:15.851Z"
   },
   {
     "id": "st-exclusive-emirati-royal-exit",
@@ -653,7 +621,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:11:59.917Z"
+    "imported_at": "2026-12-26T23:46:15.299Z"
   },
   {
     "id": "st-why-cryptocurrency-merits-ne",
@@ -669,7 +637,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:11:59.917Z"
+    "imported_at": "2026-12-26T23:46:15.299Z"
   },
   {
     "id": "st-how-trump-s-crypto-company-f",
@@ -685,7 +653,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:11:59.917Z"
+    "imported_at": "2026-12-26T23:46:15.299Z"
+  },
+  {
+    "id": "st-dune-is-a-warning-about-the",
+    "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+    "source": "The Guardian",
+    "sourceId": "rss-the-guardian",
+    "author": "Google News (AI)",
+    "published_at": "2026-12-22T16:37:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQX0RsU2kxUHVvaFlzbmRDdG14Z0FmMjZYM1hodUhTRllWRF9oT252ZFo1amJULVhJSVppSTRIZHNMdzdJdGxjOElNTDVNemFDSG1YREFtQmw3THowMW11R1UyYlZzenBxUW9ubmVRQVM1QUYwU2pvaGVZYjZLb2RqMl9kQlhPVjBiWi0tNzEwLUxxczBpaV9LTk14WFBVUVF4VXhiRkt3?oc=5\"",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2026-12-26T23:46:15.719Z"
   },
   {
     "id": "st-north-korea-hacked-83-of-all",
@@ -701,7 +685,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:11:59.917Z"
+    "imported_at": "2026-12-26T23:46:15.299Z"
   },
   {
     "id": "st-scam-center-strike-force-ann",
@@ -717,7 +701,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:11:59.917Z"
+    "imported_at": "2026-12-26T23:46:15.299Z"
   },
   {
     "id": "st-volkswagen-is-the-canary-in",
@@ -733,7 +717,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.413Z"
+    "imported_at": "2026-12-26T23:46:15.851Z"
   },
   {
     "id": "st-opinion-enough-with-the-arti",
@@ -749,6 +733,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-26T20:12:00.356Z"
+    "imported_at": "2026-12-26T23:46:15.719Z"
   }
 ]
