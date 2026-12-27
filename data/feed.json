@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T15:27:48.813Z",
+  "generated_at": "2026-12-27T20:47:26.317Z",
   "mix": {
-    "familiar": 7,
-    "discovery": 39
+    "familiar": 5,
+    "discovery": 40
   },
   "items": [
     {
@@ -11,15 +11,6 @@
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 10.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-2026-was-the-year-ai-pace-qu",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -51,15 +42,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-here-s-what-happened-in-cryp",
-      "title": "Here’s what happened in crypto today",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-volkswagen-is-the-canary-in",
       "title": "Volkswagen is the canary in China’s automotive coal mine",
       "category": "Regulation and policy",
@@ -67,6 +49,15 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-how-to-talk-to-journalists-s",
+      "title": "How to talk to journalists: State of Crypto",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-s-santa-rally-reputa",
@@ -123,11 +114,29 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-sanctioned-russian-banking-g",
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "category": "Products and applications",
+      "id": "st-google-says-it-s-adding-guar",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-asia-pacific-ends-2026-on-hi",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "category": "Security and privacy",
       "bucket": "crypto",
-      "score": 8.5,
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-21-top-consumer-edtech-a",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -145,33 +154,6 @@
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-study-finds-ai-chatbots-aban",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-17-top-automotive-transp",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-18-top-ag-food-energy-an",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "category": "Startups and companies",
-      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -218,6 +200,15 @@
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-10b-question-where-is-cr",
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -321,15 +312,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-new-york-enacts-laws-applica",
-      "title": "New York Enacts Laws Applicable to Developers of Artificial Intelligence | Insights",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-co-denied-relief-after-mista",
       "title": "Co. denied relief after ‘mistake’ costs it $1M in lost cryptocurrency",
       "category": "Markets and business",
@@ -396,6 +378,15 @@
       "id": "st-how-china-s-evs-became-an-ex",
       "title": "How China’s EVs became an existential threat to the US",
       "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-can-anybody-be-against-a",
+      "title": "How Can Anybody Be Against Artificial Intelligence When it Brings Us Gems Like \"Wawa Stadium at Temple University\"?",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
