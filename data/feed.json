@@ -1,10 +1,37 @@
 {
-  "generated_at": "2026-12-28T06:57:33.571Z",
+  "generated_at": "2026-12-28T19:14:18.580Z",
   "mix": {
-    "familiar": 5,
+    "familiar": 6,
     "discovery": 40
   },
   "items": [
+    {
+      "id": "st-defunct-exchange-mt-gox-move",
+      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-how-hinge-is-courting-an-ai",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-the-20-top-cybersecurity-gov",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 10,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
     {
       "id": "st-trump-warns-republicans-that",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -24,31 +51,40 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-coinbase-s-christmas-exploit",
-      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-us-crypto-regulation-the-yea",
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-volkswagen-is-the-canary-in",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "id": "st-trump-refuses-to-sign-toughe",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-lido-moves-400-million-in-et",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-u-s-launches-military-strike",
+      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-trump-names-america-s-most-d",
+      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-it-s-almost-2027-and-xrp-bul",
@@ -87,38 +123,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-s-santa-rally-reputa",
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-models-built-to-catch-bit",
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-japan-s-biggest-power-compan",
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-inside-venice-bitcoin-pionee",
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
+      "id": "st-the-16-top-e-commerce-retail",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -127,33 +136,6 @@
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "category": "Crypto and AI intersections",
       "bucket": "crossover",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-asia-pacific-ends-2026-on-hi",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-21-top-consumer-edtech-a",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-38-top-biotech-pharma-he",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "category": "Startups and companies",
-      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -204,8 +186,44 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-no-merry-christmas-for-crypt",
-      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "id": "st-bitcoin-holds-near-48-5k-as",
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-strategy-pauses-bitcoin-purc",
+      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-vietnam-grants-first-crypto",
+      "title": "Vietnam grants first crypto exchange license to SCEX",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-south-korea-plans-quantum-ri",
+      "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ecash-warns-cashtab-breach-m",
+      "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 7.5,
@@ -213,8 +231,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-slips-to-48-5k-as-ch",
-      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "id": "st-can-crypto-self-custody-surv",
+      "title": "Can crypto self-custody survive the next decade?",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -222,17 +240,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-10b-question-where-is-cr",
-      "title": "The $10B question: Where is crypto safe after 2026?",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-west-is-building-walls-b",
-      "title": "The West is building walls. Build your plan B first",
+      "id": "st-uk-clarifies-when-0-5-transf",
+      "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -240,11 +249,47 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-s-government-adoptio",
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "id": "st-when-artificial-intelligence",
+      "title": "When Artificial Intelligence Meets Cancer: What It Means for Survivors",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-apple-watch-series-12-is",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-pixel-tag-is-almost-the",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-i-m-ready-to-hand-my-inbox-o",
+      "title": "I’m ready to hand my inbox over to AI",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-new-nc-law-restricts-cryptoc",
+      "title": "New NC law restricts cryptocurrency ATMs to cut down on scams",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -267,8 +312,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-if-ai-is-so-good-why-is-no-o",
-      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+      "id": "st-ai-is-everywhere-why-aren-t",
+      "title": "AI is everywhere. Why aren’t more businesses embracing it?",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -276,17 +321,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-amblin-man-a-i-artificial-in",
-      "title": "Amblin’ Man: A.I.: Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-body-soul-and-artificial-int",
-      "title": "Body, Soul, and … Artificial Intelligence?",
+      "id": "st-a-good-and-merciful-god-who",
+      "title": "A Good and Merciful God, Who Goes Beyond Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -312,17 +348,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-rabbit-r1-gets-a-rebirth-wit",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-co-denied-relief-after-mista",
-      "title": "Co. denied relief after ‘mistake’ costs it $1M in lost cryptocurrency",
+      "id": "st-why-more-people-are-opting-t",
+      "title": "Why More People Are Opting to Use Cryptocurrency as a Form of Payment",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -330,9 +357,27 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-europe-finally-builds-world",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "category": "Markets and business",
+      "id": "st-russia-s-largest-bank-sber-l",
+      "title": "Russia’s largest bank Sber launches cryptocurrency trading",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-year-ai-broke-our-faith",
+      "title": "The year AI broke our faith in the written world",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-cny-business-leaders-on-arti",
+      "title": "CNY business leaders on artificial intelligence: ‘It’s going to change everything’",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -342,15 +387,6 @@
       "id": "st-why-cryptocurrency-merits-ne",
       "title": "Why cryptocurrency merits new attention",
       "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-latest-yoto-mini-is-my-k",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "category": "Products and applications",
       "bucket": "crypto",
       "score": 7,
       "familiar": false,
@@ -375,35 +411,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-how-china-s-evs-became-an-ex",
-      "title": "How China’s EVs became an existential threat to the US",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-can-anybody-be-against-a",
-      "title": "How Can Anybody Be Against Artificial Intelligence When it Brings Us Gems Like \"Wawa Stadium at Temple University\"?",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-scam-center-strike-force-ann",
-      "title": "Scam Center Strike Force Announces Seizure of 48 Web Domains Used for Ponzi Scheme Targeting Americans Through Cryptocurrency Investment Fraud Scams",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-opinion-enough-with-the-arti",
-      "title": "Opinion | Enough With the Artificial Intelligence Doomerism",
+      "id": "st-11-ways-to-use-artificial-in",
+      "title": "11 ways to use artificial intelligence on the farm",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,

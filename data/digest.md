@@ -1,17 +1,17 @@
 # Weekly digest — week of 2026-12-28
 
-6 stories briefed · feed mix 5 familiar / 40 discovery.
+6 stories briefed · feed mix 6 familiar / 40 discovery.
 
 ## Top stories
-1. **Bitcoin mining difficulty heads for its first annual decline since its 2009 launch** (Products and applications · CoinDesk) — A top crypto development today
-2. **Bitcoin slips under $48,500 as Trump clears way for China chip curbs** (Markets and business · CoinDesk) — A top crypto development today
-3. **It's almost 2027, and XRP bulls still haven't solved the 2017 problem** (Markets and business · CoinDesk) — A top AI development today
-4. **Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’** (Regulation and policy · TechCrunch) — A top AI development today
+1. **Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks** (Markets and business · Cointelegraph) — A top crypto development today
+2. **Lido moves $400 million in ether after contractor breach cuts staking returns** (Security and privacy · CoinDesk) — A top crypto development today
+3. **How Hinge is courting an AI-wary Gen Z** (Regulation and policy · TechCrunch) — A top AI development today
+4. **The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield** (Startups and companies · TechCrunch) — A top AI development today
 5. **Google says it’s adding guardrails to prevent Gemini from weakening cryptography** (Crypto and AI intersections · TechCrunch) — A major development affecting both AI and blockchain
-6. **Here’s what happened in crypto today** (Regulation and policy · Cointelegraph) — Outside your usual reads — worth a skim
+6. **The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield** (Regulation and policy · TechCrunch) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: Here’s what happened in crypto today.
+- Discovery pick of the week: The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield.
 
 _News, not investment advice._
