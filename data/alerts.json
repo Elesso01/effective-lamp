@@ -1,22 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:47:26.343Z",
-  "count": 2,
-  "alerts": [
-    {
-      "id": "st-coinbase-exploited-for-more",
-      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "category": "Security and privacy",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T14:24:30.000Z",
-      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
-    },
-    {
-      "id": "st-the-sec-is-breaking-down-the",
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "category": "Regulation and policy",
-      "source": "CoinDesk",
-      "published_at": "2026-12-25T13:00:00.000Z",
-      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
-    }
-  ]
+  "generated_at": "2026-12-28T06:57:33.597Z",
+  "count": 0,
+  "alerts": []
 }
