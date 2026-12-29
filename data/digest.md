@@ -1,17 +1,17 @@
-# Weekly digest — week of 2026-12-28
+# Weekly digest — week of 2026-12-29
 
-6 stories briefed · feed mix 6 familiar / 40 discovery.
+6 stories briefed · feed mix 9 familiar / 24 discovery.
 
 ## Top stories
-1. **Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks** (Markets and business · Cointelegraph) — A top crypto development today
-2. **Lido moves $400 million in ether after contractor breach cuts staking returns** (Security and privacy · CoinDesk) — A top crypto development today
-3. **How Hinge is courting an AI-wary Gen Z** (Regulation and policy · TechCrunch) — A top AI development today
-4. **The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield** (Startups and companies · TechCrunch) — A top AI development today
-5. **Google says it’s adding guardrails to prevent Gemini from weakening cryptography** (Crypto and AI intersections · TechCrunch) — A major development affecting both AI and blockchain
-6. **The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield** (Regulation and policy · TechCrunch) — Outside your usual reads — worth a skim
+1. **Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal** (Regulation and policy · CoinDesk) — A top crypto development today
+2. **Aave proposal seeks to accelerate $477M leveraged ETH unwind** (Security and privacy · Cointelegraph) — A top crypto development today
+3. **AI’s gift to workers in 2027 could be more security holes to patch** (Products and applications · TechCrunch) — A top AI development today
+4. **Can a word-guessing game keep AI under control?** (Products and applications · TechCrunch) — A top AI development today
+5. **Bitget Wallet denies breach after discovery of fake AI agent tools** (Crypto and AI intersections · Cointelegraph) — A major development affecting both AI and blockchain
+6. **Megaspeed now faces criminal charges in Singapore** (Regulation and policy · TechCrunch) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield.
+- Discovery pick of the week: Megaspeed now faces criminal charges in Singapore.
 
 _News, not investment advice._
