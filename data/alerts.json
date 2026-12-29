@@ -1,22 +1,14 @@
 {
-  "generated_at": "2026-12-29T12:48:04.968Z",
-  "count": 2,
+  "generated_at": "2026-12-29T22:15:53.828Z",
+  "count": 1,
   "alerts": [
     {
-      "id": "st-crypto-tokenized-assets-coul",
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "id": "st-judge-blocks-u-s-approval-of",
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
       "category": "Regulation and policy",
       "source": "CoinDesk",
-      "published_at": "2026-12-28T20:34:24.000Z",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
-    },
-    {
-      "id": "st-lido-moves-400-million-in-et",
-      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-      "category": "Security and privacy",
-      "source": "CoinDesk",
-      "published_at": "2026-12-28T10:20:49.000Z",
-      "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+      "published_at": "2026-12-29T19:11:41.000Z",
+      "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial"
     }
   ]
 }

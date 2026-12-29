@@ -1,17 +1,17 @@
 # Weekly digest — week of 2026-12-29
 
-6 stories briefed · feed mix 7 familiar / 38 discovery.
+6 stories briefed · feed mix 7 familiar / 40 discovery.
 
 ## Top stories
-1. **USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin** (Markets and business · CoinDesk) — A top crypto development today
-2. **Kazakhstan adds mined Bitcoin to crypto reserve, minister says** (Markets and business · Cointelegraph) — A top crypto development today
-3. **Anthropic removes Claude feature that silently scanned your devices** (Products and applications · The Verge) — A top AI development today
-4. **AI’s gift to workers in 2027 could be more security holes to patch** (Products and applications · TechCrunch) — A top AI development today
-5. **Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins** (Crypto and AI intersections · CoinDesk) — A major development affecting both AI and blockchain
-6. **Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
+1. **Polygon’s $1T stablecoin year follows shift toward payments** (Regulation and policy · Cointelegraph) — A top crypto development today
+2. **Solana lender Save to shut down after exploit, citing AI security risks** (Security and privacy · Cointelegraph) — A top crypto development today
+3. **Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial** (Regulation and policy · CoinDesk) — A top AI development today
+4. **Why nuclear startups are supersizing their small modular reactors** (Startups and companies · TechCrunch) — A top AI development today
+5. **Ethereum to pause attester slashing amid AI security concerns** (Crypto and AI intersections · Cointelegraph) — A major development affecting both AI and blockchain
+6. **Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks.
+- Discovery pick of the week: Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers.
 
 _News, not investment advice._

@@ -1,52 +1,61 @@
 {
-  "generated_at": "2026-12-29T12:48:04.941Z",
+  "generated_at": "2026-12-29T22:15:53.786Z",
   "mix": {
     "familiar": 7,
-    "discovery": 38
+    "discovery": 40
   },
   "items": [
     {
-      "id": "st-crypto-tokenized-assets-coul",
-      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "id": "st-judge-blocks-u-s-approval-of",
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
       "category": "Regulation and policy",
-      "bucket": "crypto",
+      "bucket": "ai",
       "score": 10.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-defunct-exchange-mt-gox-move",
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+      "id": "st-polygon-s-1t-stablecoin-year",
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
       "category": "Regulation and policy",
       "bucket": "crypto",
-      "score": 10.5,
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-megaspeed-now-faces-criminal",
-      "title": "Megaspeed now faces criminal charges in Singapore",
+      "id": "st-bitmart-liquidators-founder",
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
       "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-how-hinge-is-courting-an-ai",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 10,
+      "id": "st-ethereum-to-pause-attester-s",
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-the-20-top-cybersecurity-gov",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "id": "st-crypto-exchange-brasil-bitco",
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-a-guide-to-congress-big-plan",
+      "title": "A guide to Congress’ big plans for Big Tech",
       "category": "Regulation and policy",
       "bucket": "ai",
-      "score": 10,
+      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -60,13 +69,22 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-trump-refuses-to-sign-toughe",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
+      "id": "st-zcash-unveils-hinoki-upgrade",
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-kazakhstan-starts-adding-loc",
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-usdt-s-share-of-the-crypto-m",
@@ -105,11 +123,47 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-lido-moves-400-million-in-et",
-      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-why-nuclear-startups-are-sup",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-nvidia-s-biggest-startup-bet",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-18-top-logistics-and-ind",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ai-will-get-cheaper-to-use-a",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-31-top-enterprise-human",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -117,33 +171,6 @@
       "id": "st-ai-s-gift-to-workers-in-2027",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-can-a-word-guessing-game-kee",
-      "title": "Can a word-guessing game keep AI under control?",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-when-openai-ships-your-roadm",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-16-top-e-commerce-retail",
-      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-      "category": "Startups and companies",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -195,53 +222,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-kazakhstan-adds-mined-bitcoi",
-      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-capital-outflows-hit",
-      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-crypto-s-biggest-market-winn",
-      "title": "Crypto’s biggest market winners and losers of 2026",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-putin-signs-law-requiring-cr",
-      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-etfs-extend-christma",
-      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-coinbase-hacker-began-preppi",
-      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "id": "st-solana-lender-save-to-shut-d",
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
       "category": "Security and privacy",
       "bucket": "crypto",
       "score": 7.5,
@@ -249,19 +231,91 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-aave-proposal-seeks-to-accel",
-      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "category": "Security and privacy",
+      "id": "st-argentina-rules-out-crypto-p",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-anthropic-removes-claude-fea",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "id": "st-bitcoin-faces-45k-downside-r",
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-stablecoins-are-changing-wal",
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-beats-powerbeats-pro-2-a",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-wooting-s-100he-is-its-next",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-a-new-app-tries-to-redefine",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-playstation-has-been-trainin",
+      "title": "PlayStation has been training AI on your personal data for months",
       "category": "Products and applications",
       "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-in-p",
+      "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-opinion-trump-inadvertently",
+      "title": "Opinion | Trump inadvertently makes a case against crypto",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-what-consumers-should-know-a",
+      "title": "What Consumers Should Know About Paying With Cryptocurrency",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -303,26 +357,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-apple-watch-series-12-is",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-i-m-ready-to-hand-my-inbox-o",
-      "title": "I’m ready to hand my inbox over to AI",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-new-nc-law-restricts-cryptoc",
       "title": "New NC law restricts cryptocurrency ATMs to cut down on scams",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-cryptocurrency-wallet-se",
+      "title": "How Cryptocurrency Wallet Security Differs From Banking Security",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -348,8 +393,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-a-good-and-merciful-god-who",
-      "title": "A Good and Merciful God, Who Goes Beyond Artificial Intelligence",
+      "id": "st-ai-is-everywhere-why-aren-t",
+      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -366,8 +411,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-why-more-people-are-opting-t",
-      "title": "Why More People Are Opting to Use Cryptocurrency as a Form of Payment",
+      "id": "st-exclusive-emirati-royal-exit",
+      "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -375,37 +420,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-the-year-ai-broke-our-faith",
-      "title": "The year AI broke our faith in the written world",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-trump-s-crypto-company-f",
-      "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-north-korea-hacked-83-of-all",
-      "title": "North Korea hacked 83% of all cryptocurrency stolen in 2026 — How can it be stopped?",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "id": "st-the-aeon-pro-is-an-elite-con",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
       "category": "Products and applications",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
