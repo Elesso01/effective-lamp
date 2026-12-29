@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T03:03:36.614Z",
+  "generated_at": "2026-12-29T12:48:04.941Z",
   "mix": {
-    "familiar": 9,
-    "discovery": 24
+    "familiar": 7,
+    "discovery": 38
   },
   "items": [
     {
@@ -51,29 +51,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-here-s-what-happened-in-cryp",
-      "title": "Here’s what happened in crypto today",
+      "id": "st-congressional-research-servi",
+      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
       "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-aave-approves-up-to-63m-to-s",
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-ethereum-l2-hpp-to-shut-down",
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 9.5,
+      "bucket": "ai",
+      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -87,54 +69,45 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-usdt-s-share-of-the-crypto-m",
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-mining-campaign-that",
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-zcash-jumps-5-as-bitcoin-eth",
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-s-quantum-upgrade-ne",
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-lido-moves-400-million-in-et",
       "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
       "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-u-s-launches-military-strike",
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-trump-names-america-s-most-d",
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-it-s-almost-2027-and-xrp-bul",
-      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-mining-difficulty-he",
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-slips-under-48-500-a",
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
       "familiar": false,
@@ -222,6 +195,60 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-kazakhstan-adds-mined-bitcoi",
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-capital-outflows-hit",
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-s-biggest-market-winn",
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-putin-signs-law-requiring-cr",
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-etfs-extend-christma",
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-coinbase-hacker-began-preppi",
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-aave-proposal-seeks-to-accel",
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "category": "Security and privacy",
@@ -231,38 +258,47 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitget-wallet-denies-breach",
-      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 7.5,
+      "id": "st-anthropic-removes-claude-fea",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-gold-faces-worst-year-since",
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "id": "st-irs-highlights-20m-cryptocur",
+      "title": "IRS highlights $20M cryptocurrency fraud scheme that targeted Mokena, Hinsdale, North Aurora, Villa Park investors",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-holds-near-48-5k-as",
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-new-elon-journal-issue-explo",
+      "title": "New Elon Journal issue explores political communication and artificial intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-strategy-pauses-bitcoin-purc",
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-when-artificial-intelligence",
+      "title": "When Artificial Intelligence Meets Cancer: What It Means for Survivors",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-meeting-the-moment-building",
+      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -271,15 +307,6 @@
       "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
       "category": "Markets and business",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-pixel-tag-is-almost-the",
-      "title": "The Pixel Tag is almost the best Android tracker around",
-      "category": "Products and applications",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -294,9 +321,90 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-new-nc-law-restricts-cryptoc",
+      "title": "New NC law restricts cryptocurrency ATMs to cut down on scams",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-chatgpt-identifies-the-crypt",
+      "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-1-artificial-intelligence-ai",
+      "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-a-good-and-merciful-god-who",
+      "title": "A Good and Merciful God, Who Goes Beyond Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-why-more-people-are-opting-t",
+      "title": "Why More People Are Opting to Use Cryptocurrency as a Form of Payment",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-the-year-ai-broke-our-faith",
       "title": "The year AI broke our faith in the written world",
       "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-how-trump-s-crypto-company-f",
+      "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-north-korea-hacked-83-of-all",
+      "title": "North Korea hacked 83% of all cryptocurrency stolen in 2026 — How can it be stopped?",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial intelligence and the restructuring of news: JR in conversation with Gina Chua",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
