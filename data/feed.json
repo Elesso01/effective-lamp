@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T17:35:02.646Z",
+  "generated_at": "2026-12-30T22:13:39.395Z",
   "mix": {
-    "familiar": 4,
+    "familiar": 5,
     "discovery": 40
   },
   "items": [
@@ -24,10 +24,19 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-here-s-what-happened-in-cryp",
-      "title": "Here’s what happened in crypto today",
+      "id": "st-new-york-overhauls-stablecoi",
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "category": "Regulation and policy",
       "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-ethereum-researcher-claims-a",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -40,6 +49,24 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-rough-consensus-in-sight-as",
+      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-fomc-minutes-show-fed-going",
+      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-new-york-says-new-stablecoin",
@@ -81,24 +108,6 @@
       "id": "st-crypto-exchanges-warn-europe",
       "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
       "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-venice-s-ai-token-vvv-extend",
-      "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-github-user-asks-xrp-ledger",
-      "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-      "category": "Products and applications",
       "bucket": "crypto",
       "score": 8.5,
       "familiar": false,
@@ -195,6 +204,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-fed-officials-float-larger-r",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-zcash-nears-1k-heads-for-bac",
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bittensor-co-founder-pledges",
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-why-coinbase-may-need-a-new",
       "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
       "category": "Markets and business",
@@ -222,29 +258,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-would-bitcoin-survive-a-zomb",
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "category": "Products and applications",
+      "id": "st-over-2-26-million-in-physica",
+      "title": "Over $2.26 Million in Physical Bitcoin and Cryptocurrency sold by Stack's Bowers Galleries in 2026",
+      "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-coinbase-exec-links-another",
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "id": "st-trump-signs-ban-on-predictio",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
       "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-three-ways-crypto-could-deep",
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -267,28 +294,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-jim-cramer-just-called-these",
+      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-vietnam-opens-crypto-market",
       "title": "Vietnam Opens Crypto Market After Tough Year for Digital Assets",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-north-korea-stole-record-7bn",
-      "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-meta-s-ai-chief-called-human",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "category": "Research and development",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -339,15 +357,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-beyond-the-hype-what-artific",
-      "title": "Beyond the Hype: What Artificial Intelligence Actually Delivered for Supply Chains in 2026",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-meeting-the-moment-building",
       "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
       "category": "Products and applications",
@@ -384,8 +393,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-ai-is-everywhere-why-aren-t",
-      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
+      "id": "st-artificial-intelligence-and",
+      "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
