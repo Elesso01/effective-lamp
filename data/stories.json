@@ -1,5 +1,85 @@
 [
   {
+    "id": "st-north-korea-stole-virtual-as",
+    "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+    "source": "Reuters",
+    "sourceId": "rss-reuters",
+    "author": "Google News (crypto)",
+    "published_at": "2026-12-29T19:27:18.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTj",
+    "category": "Regulation and policy",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.9,
+    "imported_at": "2026-12-30T06:50:33.183Z"
+  },
+  {
+    "id": "st-india-names-coinswitch-in-5",
+    "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-30T06:01:00.000Z",
+    "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
+    "type": "News",
+    "summary": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-30T06:50:32.402Z"
+  },
+  {
+    "id": "st-here-s-how-bitcoin-and-xrp-b",
+    "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-30T05:47:16.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
+    "type": "News",
+    "summary": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto's parabolic era may be over.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-30T06:50:32.402Z"
+  },
+  {
+    "id": "st-21shares-shuts-dogecoin-ethe",
+    "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-30T05:04:37.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
+    "type": "News",
+    "summary": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-30T06:50:32.402Z"
+  },
+  {
+    "id": "st-bitcoin-and-gold-slide-as-cu",
+    "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2026-12-30T04:50:01.000Z",
+    "url": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
+    "type": "News",
+    "summary": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped more than 5%.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2026-12-30T06:50:32.403Z"
+  },
+  {
     "id": "st-judge-blocks-u-s-approval-of",
     "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
     "source": "CoinDesk",
@@ -13,7 +93,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-29T22:15:52.208Z"
+    "imported_at": "2026-12-30T06:50:32.403Z"
   },
   {
     "id": "st-zcash-unveils-hinoki-upgrade",
@@ -29,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-29T22:15:52.208Z"
+    "imported_at": "2026-12-30T06:50:32.403Z"
   },
   {
     "id": "st-kazakhstan-starts-adding-loc",
@@ -45,7 +125,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-29T22:15:52.208Z"
+    "imported_at": "2026-12-30T06:50:32.403Z"
   },
   {
     "id": "st-usdt-s-share-of-the-crypto-m",
@@ -61,55 +141,39 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2026-12-29T22:15:52.208Z"
+    "imported_at": "2026-12-30T06:50:32.403Z"
   },
   {
-    "id": "st-crypto-mining-campaign-that",
-    "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-29T07:05:23.000Z",
-    "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+    "id": "st-meta-has-been-selling-a-sunn",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-30T00:02:26.000Z",
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "type": "News",
-    "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor.",
-    "category": "Crypto and AI intersections",
-    "bucket": "crossover",
-    "crossover": true,
-    "quality": 0.85,
-    "imported_at": "2026-12-29T22:15:52.208Z"
-  },
-  {
-    "id": "st-zcash-jumps-5-as-bitcoin-eth",
-    "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-29T05:10:02.000Z",
-    "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-    "type": "News",
-    "summary": "Zcash's ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday's U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%.",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "category": "Products and applications",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-29T22:15:52.208Z"
+    "quality": 0.8,
+    "imported_at": "2026-12-30T06:50:32.680Z"
   },
   {
-    "id": "st-bitcoin-s-quantum-upgrade-ne",
-    "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-29T04:52:00.000Z",
-    "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+    "id": "st-we-dug-we-pestered-we-publis",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "source": "TechCrunch",
+    "sourceId": "rss-techcrunch",
+    "author": "TechCrunch",
+    "published_at": "2026-12-29T23:23:56.000Z",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "type": "News",
-    "summary": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions.",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "category": "Products and applications",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2026-12-29T22:15:52.208Z"
+    "quality": 0.8,
+    "imported_at": "2026-12-30T06:50:32.680Z"
   },
   {
     "id": "st-why-nuclear-startups-are-sup",
@@ -125,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.637Z"
+    "imported_at": "2026-12-30T06:50:32.680Z"
   },
   {
     "id": "st-nvidia-s-biggest-startup-bet",
@@ -141,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.637Z"
+    "imported_at": "2026-12-30T06:50:32.680Z"
   },
   {
     "id": "st-the-18-top-logistics-and-ind",
@@ -157,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.637Z"
+    "imported_at": "2026-12-30T06:50:32.680Z"
   },
   {
     "id": "st-ai-will-get-cheaper-to-use-a",
@@ -173,39 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.637Z"
-  },
-  {
-    "id": "st-the-31-top-enterprise-human",
-    "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-29T15:00:00.000Z",
-    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-    "type": "News",
-    "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-    "category": "Startups and companies",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.637Z"
-  },
-  {
-    "id": "st-ai-s-gift-to-workers-in-2027",
-    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "source": "TechCrunch",
-    "sourceId": "rss-techcrunch",
-    "author": "TechCrunch",
-    "published_at": "2026-12-28T22:30:28.000Z",
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "type": "News",
-    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.637Z"
+    "imported_at": "2026-12-30T06:50:32.680Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -221,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.542Z"
+    "imported_at": "2026-12-30T06:50:32.631Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -237,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.542Z"
+    "imported_at": "2026-12-30T06:50:32.631Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -253,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.542Z"
+    "imported_at": "2026-12-30T06:50:32.631Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -269,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.542Z"
+    "imported_at": "2026-12-30T06:50:32.631Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -285,7 +317,87 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2026-12-29T22:15:52.542Z"
+    "imported_at": "2026-12-30T06:50:32.631Z"
+  },
+  {
+    "id": "st-here-s-what-happened-in-cryp",
+    "title": "Here’s what happened in crypto today",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-30T06:00:00.000Z",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-30T06:50:32.479Z"
+  },
+  {
+    "id": "st-coinbase-confirms-87-5m-loss",
+    "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-30T03:58:16.000Z",
+    "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+    "category": "Security and privacy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-30T06:50:32.479Z"
+  },
+  {
+    "id": "st-microsoft-ai-ceo-calls-for-o",
+    "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-30T01:54:18.000Z",
+    "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-30T06:50:32.479Z"
+  },
+  {
+    "id": "st-21shares-to-shutter-9-us-cry",
+    "title": "21Shares to shutter 9 US crypto ETFs in January",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-29T23:02:40.000Z",
+    "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+    "category": "Products and applications",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-30T06:50:32.479Z"
+  },
+  {
+    "id": "st-strategy-adds-2-500-btc-but",
+    "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+    "source": "Cointelegraph",
+    "sourceId": "rss-cointelegraph",
+    "author": "Cointelegraph",
+    "published_at": "2026-12-29T22:12:43.000Z",
+    "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "type": "News",
+    "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+    "category": "Regulation and policy",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.75,
+    "imported_at": "2026-12-30T06:50:32.479Z"
   },
   {
     "id": "st-polygon-s-1t-stablecoin-year",
@@ -301,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
+    "imported_at": "2026-12-30T06:50:32.479Z"
   },
   {
     "id": "st-solana-lender-save-to-shut-d",
@@ -317,7 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
+    "imported_at": "2026-12-30T06:50:32.479Z"
   },
   {
     "id": "st-bitmart-liquidators-founder",
@@ -333,87 +445,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
+    "imported_at": "2026-12-30T06:50:32.479Z"
   },
   {
-    "id": "st-ethereum-to-pause-attester-s",
-    "title": "Ethereum to pause attester slashing amid AI security concerns",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-29T20:35:54.000Z",
-    "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "st-meta-s-ai-chief-called-human",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "source": "The Verge",
+    "sourceId": "rss-the-verge",
+    "author": "The Verge",
+    "published_at": "2026-12-29T23:02:50.000Z",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
     "type": "News",
-    "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
-    "category": "Crypto and AI intersections",
-    "bucket": "crossover",
-    "crossover": true,
-    "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
-  },
-  {
-    "id": "st-argentina-rules-out-crypto-p",
-    "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-29T19:07:10.000Z",
-    "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
-    "category": "Markets and business",
-    "bucket": "crypto",
+    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, ",
+    "category": "Research and development",
+    "bucket": "ai",
     "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
-  },
-  {
-    "id": "st-crypto-exchange-brasil-bitco",
-    "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-29T17:41:49.000Z",
-    "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
-    "category": "Regulation and policy",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
-  },
-  {
-    "id": "st-bitcoin-faces-45k-downside-r",
-    "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-29T16:52:31.000Z",
-    "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
-  },
-  {
-    "id": "st-stablecoins-are-changing-wal",
-    "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-    "source": "Cointelegraph",
-    "sourceId": "rss-cointelegraph",
-    "author": "Cointelegraph",
-    "published_at": "2026-12-29T15:00:00.000Z",
-    "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "type": "News",
-    "summary": "A decade ago, Wall Street banks sought to replicate blockchain technology on private networks while stripping away one of its defining features.",
-    "category": "Products and applications",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.75,
-    "imported_at": "2026-12-29T22:15:52.346Z"
+    "quality": 0.7,
+    "imported_at": "2026-12-30T06:50:33.701Z"
   },
   {
     "id": "st-the-beats-powerbeats-pro-2-a",
@@ -429,7 +477,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.696Z"
+    "imported_at": "2026-12-30T06:50:33.701Z"
   },
   {
     "id": "st-wooting-s-100he-is-its-next",
@@ -445,7 +493,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.696Z"
+    "imported_at": "2026-12-30T06:50:33.701Z"
   },
   {
     "id": "st-a-new-app-tries-to-redefine",
@@ -461,23 +509,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.696Z"
-  },
-  {
-    "id": "st-a-guide-to-congress-big-plan",
-    "title": "A guide to Congress’ big plans for Big Tech",
-    "source": "The Verge",
-    "sourceId": "rss-the-verge",
-    "author": "The Verge",
-    "published_at": "2026-12-29T14:17:59.000Z",
-    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-    "type": "News",
-    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears ",
-    "category": "Regulation and policy",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.696Z"
+    "imported_at": "2026-12-30T06:50:33.702Z"
   },
   {
     "id": "st-playstation-has-been-trainin",
@@ -493,23 +525,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.696Z"
-  },
-  {
-    "id": "st-artificial-intelligence-in-p",
-    "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
-    "source": "Fierce Pharma",
-    "sourceId": "rss-fierce-pharma",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-29T13:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3",
-    "category": "Markets and business",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
+    "imported_at": "2026-12-30T06:50:33.702Z"
   },
   {
     "id": "st-opinion-trump-inadvertently",
@@ -525,7 +541,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.128Z"
+    "imported_at": "2026-12-30T06:50:33.183Z"
   },
   {
     "id": "st-what-consumers-should-know-a",
@@ -541,7 +557,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.128Z"
+    "imported_at": "2026-12-30T06:50:33.183Z"
   },
   {
     "id": "st-irs-highlights-20m-cryptocur",
@@ -557,7 +573,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.128Z"
+    "imported_at": "2026-12-30T06:50:33.183Z"
   },
   {
     "id": "st-new-elon-journal-issue-explo",
@@ -573,7 +589,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
+    "imported_at": "2026-12-30T06:50:33.644Z"
   },
   {
     "id": "st-congressional-research-servi",
@@ -589,7 +605,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
+    "imported_at": "2026-12-30T06:50:33.644Z"
   },
   {
     "id": "st-when-artificial-intelligence",
@@ -605,7 +621,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
+    "imported_at": "2026-12-30T06:50:33.644Z"
   },
   {
     "id": "st-meeting-the-moment-building",
@@ -621,7 +637,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
+    "imported_at": "2026-12-30T06:50:33.644Z"
   },
   {
     "id": "st-new-nc-law-restricts-cryptoc",
@@ -637,7 +653,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.128Z"
+    "imported_at": "2026-12-30T06:50:33.183Z"
   },
   {
     "id": "st-how-cryptocurrency-wallet-se",
@@ -653,7 +669,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.128Z"
+    "imported_at": "2026-12-30T06:50:33.183Z"
   },
   {
     "id": "st-chatgpt-identifies-the-crypt",
@@ -669,7 +685,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.128Z"
+    "imported_at": "2026-12-30T06:50:33.183Z"
   },
   {
     "id": "st-1-artificial-intelligence-ai",
@@ -685,7 +701,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
+    "imported_at": "2026-12-30T06:50:33.644Z"
   },
   {
     "id": "st-ai-is-everywhere-why-aren-t",
@@ -701,7 +717,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
+    "imported_at": "2026-12-30T06:50:33.644Z"
   },
   {
     "id": "st-artificial-intelligence-and",
@@ -717,23 +733,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.585Z"
-  },
-  {
-    "id": "st-exclusive-emirati-royal-exit",
-    "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-    "source": "WSJ",
-    "sourceId": "rss-wsj",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-23T10:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLXlmVDY1STNEaXNCcWtVblNEZA?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOaURvZFc3b1FCcmNib0JqTTBnZmw2V29sdU9fZ1l4a0V5cDViSDE4TFZLVFh5eW84c2RxYmd3U2hFbjJfQUJTcnVScEZWcGwwc29WSFMySExGY1FrY2szbHctOXh2NWdqUmdQT3ZpdHlpUUpyeFR2ZGRxaVpjOWlQa3dSeV9ZclYxY0l6U1NrcDhLTW9BakFMSXhsSW1wdlYwWS1nSVA2N0NyLX",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.128Z"
+    "imported_at": "2026-12-30T06:50:33.644Z"
   },
   {
     "id": "st-the-aeon-pro-is-an-elite-con",
@@ -749,6 +749,6 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2026-12-29T22:15:53.696Z"
+    "imported_at": "2026-12-30T06:50:33.701Z"
   }
 ]

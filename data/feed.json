@@ -1,16 +1,70 @@
 {
-  "generated_at": "2026-12-29T22:15:53.786Z",
+  "generated_at": "2026-12-30T06:50:33.788Z",
   "mix": {
-    "familiar": 7,
-    "discovery": 40
+    "familiar": 10,
+    "discovery": 37
   },
   "items": [
+    {
+      "id": "st-north-korea-stole-virtual-as",
+      "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+      "category": "Regulation and policy",
+      "bucket": "ai",
+      "score": 11,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-india-names-coinswitch-in-5",
+      "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-21shares-shuts-dogecoin-ethe",
+      "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
     {
       "id": "st-judge-blocks-u-s-approval-of",
       "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
       "category": "Regulation and policy",
       "bucket": "ai",
       "score": 10.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-here-s-what-happened-in-cryp",
+      "title": "Here’s what happened in crypto today",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-21shares-to-shutter-9-us-cry",
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-strategy-adds-2-500-btc-but",
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -33,33 +87,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-to-pause-attester-s",
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-crypto-exchange-brasil-bitco",
-      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-a-guide-to-congress-big-plan",
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-congressional-research-servi",
       "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
       "category": "Regulation and policy",
@@ -67,6 +94,24 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-here-s-how-bitcoin-and-xrp-b",
+      "title": "Here's how bitcoin and XRP bear markets keep getting deeper",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-and-gold-slide-as-cu",
+      "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-zcash-unveils-hinoki-upgrade",
@@ -96,29 +141,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-crypto-mining-campaign-that",
-      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
+      "id": "st-meta-has-been-selling-a-sunn",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-zcash-jumps-5-as-bitcoin-eth",
-      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-s-quantum-upgrade-ne",
-      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-we-dug-we-pestered-we-publis",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -152,24 +188,6 @@
     {
       "id": "st-ai-will-get-cheaper-to-use-a",
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-31-top-enterprise-human",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-s-gift-to-workers-in-2027",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
@@ -222,6 +240,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-coinbase-confirms-87-5m-loss",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-microsoft-ai-ceo-calls-for-o",
+      "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-solana-lender-save-to-shut-d",
       "title": "Solana lender Save to shut down after exploit, citing AI security risks",
       "category": "Security and privacy",
@@ -231,29 +267,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-argentina-rules-out-crypto-p",
-      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-faces-45k-downside-r",
-      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-stablecoins-are-changing-wal",
-      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-meta-s-ai-chief-called-human",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -288,15 +306,6 @@
       "id": "st-playstation-has-been-trainin",
       "title": "PlayStation has been training AI on your personal data for months",
       "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-artificial-intelligence-in-p",
-      "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
-      "category": "Markets and business",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -406,15 +415,6 @@
       "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-exclusive-emirati-royal-exit",
-      "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
