@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:51:16.817Z",
+  "generated_at": "2026-12-31T16:31:14.913Z",
   "mix": {
     "familiar": 5,
     "discovery": 40
@@ -24,19 +24,19 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-nsa-names-cryptographic-algo",
-      "title": "NSA names cryptographic algorithms at risk from AI advances",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-bitcoin-etfs-draw-53m-in-inf",
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-new-york-overhauls-stablecoi",
-      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
-      "category": "Regulation and policy",
-      "bucket": "crypto",
+      "id": "st-nsa-names-cryptographic-algo",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
       "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
@@ -49,6 +49,42 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-nye-day-massacre-bond-market",
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-for-advisors-crypto-i",
+      "title": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-crypto-s-center-of-gravity-m",
+      "title": "Crypto's center of gravity moves to New York",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-u-s-agencies-led-by-nsa-call",
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-bitcoin-jumps-above-51-000-a",
@@ -87,38 +123,20 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-coinbase-says-solana-deposit",
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-the-next-wave-of-fusion-powe",
+      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-crypto-long-short-10-crypto",
-      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bittensor-founder-pledges-to",
-      "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-crypto-exchanges-warn-europe",
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "id": "st-nearly-190-new-unicorns-were",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -144,24 +162,6 @@
       "id": "st-the-21-top-fintech-proptech",
       "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
       "category": "Startups and companies",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-meta-has-been-selling-a-sunn",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-we-dug-we-pestered-we-publis",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 8,
       "familiar": false,
@@ -213,6 +213,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-a-serial-hacker-bittensor-at",
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-latvia-draws-polish-firms-se",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-active-addresses-fal",
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-bitcoin-dev-stands-by-waysto",
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "category": "Markets and business",
@@ -231,29 +258,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-trump-signs-law-banning-war",
-      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-fed-officials-float-larger-r",
-      "title": "Fed officials float larger rate hikes as inflation progress stalls",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-zcash-nears-1k-heads-for-bac",
-      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "id": "st-us-in-2026-seized-nearly-475",
+      "title": "US in 2026 seized nearly $475M in Iranian cryptocurrency assets: Central Command",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -276,6 +285,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-2026-a-year-in-art-on-the-ve",
+      "title": "2026: a year in art on The Verge",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-google-s-gemini-ai-code-brea",
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "category": "Security and privacy",
@@ -287,15 +305,6 @@
     {
       "id": "st-my-favorite-story-of-the-yea",
       "title": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-google-pulls-yet-another-pix",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -330,17 +339,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-new-elon-journal-issue-explo",
-      "title": "New Elon Journal issue explores political communication and artificial intelligence",
+      "id": "st-mercedes-amg-gt-55-sounds-li",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
       "category": "Products and applications",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-nvidia-funded-an-explosion-o",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "id": "st-new-elon-journal-issue-explo",
+      "title": "New Elon Journal issue explores political communication and artificial intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -368,15 +377,6 @@
     {
       "id": "st-new-nc-law-restricts-cryptoc",
       "title": "New NC law restricts cryptocurrency ATMs to cut down on scams",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-cryptocurrency-wallet-se",
-      "title": "How Cryptocurrency Wallet Security Differs From Banking Security",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
