@@ -1,25 +1,34 @@
 {
-  "generated_at": "2026-12-30T22:13:39.395Z",
+  "generated_at": "2026-12-31T06:51:16.817Z",
   "mix": {
     "familiar": 5,
     "discovery": 40
   },
   "items": [
     {
-      "id": "st-north-korea-stole-virtual-as",
-      "title": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says",
+      "id": "st-cambodia-detains-north-korea",
+      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
       "category": "Regulation and policy",
-      "bucket": "ai",
+      "bucket": "crypto",
       "score": 11,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-south-korea-blocks-naver-s-1",
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+      "id": "st-here-s-what-happened-in-cryp",
+      "title": "Here’s what happened in crypto today",
       "category": "Regulation and policy",
       "bucket": "crypto",
-      "score": 10.5,
+      "score": 9.5,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-nsa-names-cryptographic-algo",
+      "title": "NSA names cryptographic algorithms at risk from AI advances",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -33,15 +42,6 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-researcher-claims-a",
-      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
       "id": "st-congressional-research-servi",
       "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
       "category": "Regulation and policy",
@@ -49,6 +49,15 @@
       "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-bitcoin-jumps-above-51-000-a",
+      "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
     },
     {
       "id": "st-rough-consensus-in-sight-as",
@@ -204,6 +213,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-bitcoin-dev-stands-by-waysto",
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-briefly-tops-51k-as",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-trump-signs-law-banning-war",
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-fed-officials-float-larger-r",
       "title": "Fed officials float larger rate hikes as inflation progress stalls",
       "category": "Products and applications",
@@ -215,42 +251,6 @@
     {
       "id": "st-zcash-nears-1k-heads-for-bac",
       "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bittensor-co-founder-pledges",
-      "title": "Bittensor co-founder pledges to repay users after $39M hack",
-      "category": "Security and privacy",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-why-coinbase-may-need-a-new",
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-price-tests-49k-as-m",
-      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-zcash-co-founder-aims-to-mak",
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7.5,
@@ -285,8 +285,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-google-pulls-yet-another-pix",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "id": "st-my-favorite-story-of-the-yea",
+      "title": "My Favorite Story of the Year: Catholics in the Age of Artificial Intelligence",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -294,9 +294,9 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-jim-cramer-just-called-these",
-      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
-      "category": "Markets and business",
+      "id": "st-google-pulls-yet-another-pix",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -375,10 +375,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-chatgpt-identifies-the-crypt",
-      "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
+      "id": "st-how-cryptocurrency-wallet-se",
+      "title": "How Cryptocurrency Wallet Security Differs From Banking Security",
+      "category": "Markets and business",
+      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -393,8 +393,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-artificial-intelligence-and",
-      "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026",
+      "id": "st-ai-is-everywhere-why-aren-t",
+      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
