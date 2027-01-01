@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T01:27:28.699Z",
+  "generated_at": "2027-01-01T12:57:30.758Z",
   "mix": {
     "familiar": 4,
-    "discovery": 41
+    "discovery": 43
   },
   "items": [
     {
@@ -33,11 +33,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-bitcoin-etfs-draw-53m-in-inf",
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "id": "st-congressional-research-servi",
+      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
       "category": "Regulation and policy",
-      "bucket": "crypto",
-      "score": 9.5,
+      "bucket": "ai",
+      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -213,6 +213,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-bitcoin-starts-2027-below-50",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-relay-halts-services-as-2027",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "category": "Security and privacy",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-crypto-s-new-year-s-resoluti",
       "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
       "category": "Markets and business",
@@ -249,11 +267,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-active-addresses-fal",
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "id": "st-u-s-central-command-seizes-4",
+      "title": "U.S. Central Command Seizes $475 Million In Iranian Cryptocurrency",
       "category": "Markets and business",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -285,9 +303,27 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-is-this-cryptocurrency-a-mil",
+      "title": "Is This Cryptocurrency a Millionaire-Maker?",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-trump-signs-ban-on-predictio",
       "title": "Trump signs ban on prediction market gambling involving war and death",
       "category": "Markets and business",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-public-arts-commission-opens",
+      "title": "Public Arts Commission opens survey on artificial intelligence in public art",
+      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -324,15 +360,6 @@
       "id": "st-jim-cramer-just-called-these",
       "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
       "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-reuse-layer-what-compounds-w",
-      "title": "Reuse Layer: What compounds when AI engineers leave the room | Artificial Intelligence",
-      "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
       "familiar": false,
@@ -379,15 +406,6 @@
       "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-new-nc-law-restricts-cryptoc",
-      "title": "New NC law restricts cryptocurrency ATMs to cut down on scams",
-      "category": "Markets and business",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
