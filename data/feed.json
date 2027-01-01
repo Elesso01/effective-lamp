@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:57:30.758Z",
+  "generated_at": "2027-01-01T22:20:26.087Z",
   "mix": {
     "familiar": 4,
     "discovery": 43
@@ -15,11 +15,11 @@
       "reason": "Matches your feedback and follows"
     },
     {
-      "id": "st-ethereum-researcher-urges-pr",
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "category": "Research and development",
-      "bucket": "ai",
-      "score": 9.5,
+      "id": "st-if-senate-banking-committee",
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "category": "Regulation and policy",
+      "bucket": "crypto",
+      "score": 10.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -96,20 +96,11 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-fomc-minutes-show-fed-going",
-      "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+      "id": "st-spacs-are-back-and-robot-mak",
+      "title": "SPACs are back, and robot makers are lining up to use them",
       "category": "Markets and business",
       "bucket": "ai",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-new-york-says-new-stablecoin",
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
+      "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -154,15 +145,6 @@
       "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
       "category": "Startups and companies",
       "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-worst-hacks-breaches-and",
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "category": "Security and privacy",
-      "bucket": "crypto",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -213,6 +195,33 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-where-crypto-s-biggest-predi",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-mining-difficulty-po",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "category": "Crypto and AI intersections",
+      "bucket": "crossover",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-us-bitcoin-etfs-post-first-a",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-bitcoin-starts-2027-below-50",
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
       "category": "Markets and business",
@@ -249,20 +258,47 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-a-serial-hacker-bittensor-at",
-      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "id": "st-plaud-says-a-hacker-may-have",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "category": "Security and privacy",
       "bucket": "crypto",
-      "score": 7.5,
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-latvia-draws-polish-firms-se",
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
+      "id": "st-google-raises-pixel-11-price",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-point-fearless-predictions-f",
+      "title": "POINT: Fearless Predictions for 2027, From Artificial Intelligence to Actual Stupidity",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-anthropic-says-it-unintentio",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-new-colorado-laws-on-artific",
+      "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
@@ -312,37 +348,10 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-trump-signs-ban-on-predictio",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-public-arts-commission-opens",
-      "title": "Public Arts Commission opens survey on artificial intelligence in public art",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-2026-a-year-in-art-on-the-ve",
       "title": "2026: a year in art on The Verge",
       "category": "Products and applications",
       "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-google-s-gemini-ai-code-brea",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "category": "Security and privacy",
-      "bucket": "crypto",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -384,26 +393,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-mercedes-amg-gt-55-sounds-li",
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "category": "Products and applications",
-      "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-when-artificial-intelligence",
       "title": "When Artificial Intelligence Meets Cancer: What It Means for Survivors",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-meeting-the-moment-building",
-      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -422,6 +413,15 @@
     {
       "id": "st-ai-is-everywhere-why-aren-t",
       "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-meet-the-new-tech-laws-of-20",
+      "title": "Meet the new tech laws of 2027",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
