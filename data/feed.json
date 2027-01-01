@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T16:31:14.913Z",
+  "generated_at": "2027-01-01T01:27:28.699Z",
   "mix": {
-    "familiar": 5,
-    "discovery": 40
+    "familiar": 4,
+    "discovery": 41
   },
   "items": [
     {
@@ -11,6 +11,15 @@
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 11,
+      "familiar": true,
+      "reason": "Matches your feedback and follows"
+    },
+    {
+      "id": "st-ethereum-researcher-urges-pr",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 9.5,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -29,24 +38,6 @@
       "category": "Regulation and policy",
       "bucket": "crypto",
       "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-nsa-names-cryptographic-algo",
-      "title": "NSA names cryptographic algorithms at risk from AI advances",
-      "category": "Crypto and AI intersections",
-      "bucket": "crossover",
-      "score": 9.5,
-      "familiar": true,
-      "reason": "Matches your feedback and follows"
-    },
-    {
-      "id": "st-congressional-research-servi",
-      "title": "Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services",
-      "category": "Regulation and policy",
-      "bucket": "ai",
-      "score": 9,
       "familiar": true,
       "reason": "Matches your feedback and follows"
     },
@@ -123,8 +114,35 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-the-government-squeezes-in-o",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "category": "Startups and companies",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-ai-is-coming-up-with-math-th",
+      "title": "AI is coming up with math that even experts find strange",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-the-ai-graveyard-a-running-l",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "category": "Products and applications",
+      "bucket": "ai",
+      "score": 8,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-the-next-wave-of-fusion-powe",
-      "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
       "category": "Startups and companies",
       "bucket": "ai",
       "score": 8,
@@ -145,24 +163,6 @@
       "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "category": "Security and privacy",
       "bucket": "crypto",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-how-to-get-the-ai-pop-ups-in",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 8,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-the-21-top-fintech-proptech",
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "category": "Startups and companies",
-      "bucket": "ai",
       "score": 8,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -213,6 +213,24 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-crypto-s-new-year-s-resoluti",
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-bitcoin-battles-for-50k-as-u",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-a-serial-hacker-bittensor-at",
       "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
       "category": "Security and privacy",
@@ -240,26 +258,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-bitcoin-dev-stands-by-waysto",
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-bitcoin-briefly-tops-51k-as",
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 7.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-us-in-2026-seized-nearly-475",
-      "title": "US in 2026 seized nearly $475M in Iranian cryptocurrency assets: Central Command",
+      "id": "st-new-north-carolina-law-put-l",
+      "title": "New North Carolina law put limits on crypto ATMs, cryptocurrency kiosks, adds protections to prevent scams",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -267,8 +267,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-over-2-26-million-in-physica",
-      "title": "Over $2.26 Million in Physical Bitcoin and Cryptocurrency sold by Stack's Bowers Galleries in 2026",
+      "id": "st-centcom-announces-nearly-475",
+      "title": "Centcom announces nearly $475M in Iranian cryptocurrency seizures in 2026",
+      "category": "Products and applications",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-centcom-interagency-partners",
+      "title": "CENTCOM, Interagency Partners Seize $475 Million in Iranian Cryptocurrency for Terrorism Victims",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -312,10 +321,19 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-vietnam-opens-crypto-market",
-      "title": "Vietnam Opens Crypto Market After Tough Year for Digital Assets",
+      "id": "st-jim-cramer-just-called-these",
+      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
       "category": "Markets and business",
-      "bucket": "crypto",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
+      "id": "st-reuse-layer-what-compounds-w",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room | Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -343,15 +361,6 @@
       "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
       "category": "Products and applications",
       "bucket": "crypto",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-new-elon-journal-issue-explo",
-      "title": "New Elon Journal issue explores political communication and artificial intelligence",
-      "category": "Products and applications",
-      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
@@ -395,15 +404,6 @@
     {
       "id": "st-ai-is-everywhere-why-aren-t",
       "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-switchbot-s-new-ai-art-frame",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,

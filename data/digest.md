@@ -1,17 +1,17 @@
-# Weekly digest — week of 2026-12-31
+# Weekly digest — week of 2027-01-01
 
-6 stories briefed · feed mix 5 familiar / 40 discovery.
+6 stories briefed · feed mix 4 familiar / 41 discovery.
 
 ## Top stories
-1. **'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes** (Markets and business · CoinDesk) — A top crypto development today
-2. **Crypto for Advisors: Crypto is about to get boring, and that's a good thing** (Markets and business · CoinDesk) — A top crypto development today
-3. **The next wave of fusion power startups promise to do it cheaper and faster** (Startups and companies · TechCrunch) — A top AI development today
-4. **Nearly 190 new unicorns were minted in 2026 — here they are** (Startups and companies · TechCrunch) — A top AI development today
-5. **NSA names cryptographic algorithms at risk from AI advances** (Crypto and AI intersections · Cointelegraph) — A major development affecting both AI and blockchain
-6. **Crypto's center of gravity moves to New York** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
+1. **Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges** (Regulation and policy · Reuters) — A top crypto development today
+2. **'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes** (Markets and business · CoinDesk) — A top crypto development today
+3. **The government squeezes in one more startup stake before 2027** (Startups and companies · TechCrunch) — A top AI development today
+4. **AI is coming up with math that even experts find strange** (Products and applications · TechCrunch) — A top AI development today
+5. **Crypto for Advisors: Crypto is about to get boring, and that's a good thing** (Markets and business · CoinDesk) — Outside your usual reads — worth a skim
+6. **The AI graveyard: a running list of projects and startups that didn’t make it** (Products and applications · TechCrunch) — Outside your usual reads — worth a skim
 
 ## Follow up
 - Revisit developing Regulation and policy threads for updates or corrections.
-- Discovery pick of the week: Crypto's center of gravity moves to New York.
+- Discovery pick of the week: Crypto for Advisors: Crypto is about to get boring, and that's a good thing.
 
 _News, not investment advice._
