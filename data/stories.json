@@ -5,7 +5,7 @@
     "source": "Reuters",
     "sourceId": "rss-reuters",
     "author": "Google News (crypto)",
-    "published_at": "2026-12-31T16:41:14.000Z",
+    "published_at": "2026-12-31T23:56:07.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
     "type": "News",
     "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTH",
@@ -13,7 +13,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.9,
-    "imported_at": "2027-01-01T22:20:25.405Z"
+    "imported_at": "2027-01-02T06:47:07.860Z"
+  },
+  {
+    "id": "st-bitcoin-sinks-to-47-000-as-u",
+    "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+    "source": "CoinDesk",
+    "sourceId": "rss-coindesk",
+    "author": "CoinDesk",
+    "published_at": "2027-01-02T02:25:08.000Z",
+    "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+    "type": "News",
+    "summary": "\"The United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" wrote President Trump on Friday evening.",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.85,
+    "imported_at": "2027-01-02T06:47:07.005Z"
   },
   {
     "id": "st-if-senate-banking-committee",
@@ -29,7 +45,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2027-01-01T22:20:24.735Z"
+    "imported_at": "2027-01-02T06:47:07.006Z"
   },
   {
     "id": "st-nye-day-massacre-bond-market",
@@ -45,7 +61,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2027-01-01T22:20:24.735Z"
+    "imported_at": "2027-01-02T06:47:07.006Z"
   },
   {
     "id": "st-crypto-for-advisors-crypto-i",
@@ -61,7 +77,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2027-01-01T22:20:24.735Z"
+    "imported_at": "2027-01-02T06:47:07.006Z"
   },
   {
     "id": "st-crypto-s-center-of-gravity-m",
@@ -77,7 +93,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2027-01-01T22:20:24.736Z"
+    "imported_at": "2027-01-02T06:47:07.006Z"
   },
   {
     "id": "st-u-s-agencies-led-by-nsa-call",
@@ -93,7 +109,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2027-01-01T22:20:24.736Z"
+    "imported_at": "2027-01-02T06:47:07.006Z"
   },
   {
     "id": "st-bitcoin-jumps-above-51-000-a",
@@ -109,23 +125,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.85,
-    "imported_at": "2027-01-01T22:20:24.736Z"
-  },
-  {
-    "id": "st-rough-consensus-in-sight-as",
-    "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-    "source": "CoinDesk",
-    "sourceId": "rss-coindesk",
-    "author": "CoinDesk",
-    "published_at": "2026-12-30T21:43:03.000Z",
-    "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
-    "type": "News",
-    "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal.",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.85,
-    "imported_at": "2027-01-01T22:20:24.736Z"
+    "imported_at": "2027-01-02T06:47:07.006Z"
   },
   {
     "id": "st-spacs-are-back-and-robot-mak",
@@ -141,7 +141,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.964Z"
+    "imported_at": "2027-01-02T06:47:07.372Z"
   },
   {
     "id": "st-the-government-squeezes-in-o",
@@ -157,7 +157,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.964Z"
+    "imported_at": "2027-01-02T06:47:07.372Z"
   },
   {
     "id": "st-ai-is-coming-up-with-math-th",
@@ -173,7 +173,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.964Z"
+    "imported_at": "2027-01-02T06:47:07.372Z"
   },
   {
     "id": "st-the-ai-graveyard-a-running-l",
@@ -189,7 +189,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.964Z"
+    "imported_at": "2027-01-02T06:47:07.372Z"
   },
   {
     "id": "st-the-next-wave-of-fusion-powe",
@@ -205,7 +205,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.964Z"
+    "imported_at": "2027-01-02T06:47:07.372Z"
   },
   {
     "id": "st-nearly-190-new-unicorns-were",
@@ -221,7 +221,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.964Z"
+    "imported_at": "2027-01-02T06:47:07.372Z"
   },
   {
     "id": "st-the-new-chatgpt-for-financia",
@@ -237,7 +237,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.933Z"
+    "imported_at": "2027-01-02T06:47:07.289Z"
   },
   {
     "id": "st-an-update-on-openai-s-approa",
@@ -253,7 +253,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.933Z"
+    "imported_at": "2027-01-02T06:47:07.289Z"
   },
   {
     "id": "st-opening-an-openai-office-in",
@@ -269,7 +269,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.933Z"
+    "imported_at": "2027-01-02T06:47:07.289Z"
   },
   {
     "id": "st-gpt-ada-helps-physicists-mak",
@@ -285,7 +285,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.933Z"
+    "imported_at": "2027-01-02T06:47:07.289Z"
   },
   {
     "id": "st-the-next-generation-of-game",
@@ -301,7 +301,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.8,
-    "imported_at": "2027-01-01T22:20:24.933Z"
+    "imported_at": "2027-01-02T06:47:07.289Z"
   },
   {
     "id": "st-where-crypto-s-biggest-predi",
@@ -317,7 +317,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.088Z"
   },
   {
     "id": "st-bitcoin-mining-difficulty-po",
@@ -333,7 +333,7 @@
     "bucket": "crossover",
     "crossover": true,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.088Z"
   },
   {
     "id": "st-us-bitcoin-etfs-post-first-a",
@@ -349,7 +349,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.088Z"
   },
   {
     "id": "st-here-s-what-happened-in-cryp",
@@ -365,7 +365,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.088Z"
   },
   {
     "id": "st-bitcoin-starts-2027-below-50",
@@ -381,7 +381,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.088Z"
   },
   {
     "id": "st-relay-halts-services-as-2027",
@@ -397,7 +397,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.088Z"
   },
   {
     "id": "st-crypto-s-new-year-s-resoluti",
@@ -413,7 +413,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.088Z"
   },
   {
     "id": "st-bitcoin-battles-for-50k-as-u",
@@ -429,7 +429,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.75,
-    "imported_at": "2027-01-01T22:20:24.827Z"
+    "imported_at": "2027-01-02T06:47:07.089Z"
   },
   {
     "id": "st-plaud-says-a-hacker-may-have",
@@ -445,7 +445,23 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.999Z"
+    "imported_at": "2027-01-02T06:47:08.516Z"
+  },
+  {
+    "id": "st-us-seizes-475-million-in-ira",
+    "title": "US Seizes $475 Million in Iranian Regime Cryptocurrency Assets to Compensate Terrorism Victims - VOA",
+    "source": "VOA - Voice of America English News",
+    "sourceId": "rss-voa-voice-of-america-english-news",
+    "author": "Google News (crypto)",
+    "published_at": "2027-01-01T19:35:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnR1anB4bkxfVEMyV19WcVlBRWczMlRodTFFVm9od0g4QkdoMGZ0aHY3VXRsMFNLSlBJOWNuTEFQME5mWl9PaEJnRHI5QzZUWk1HdE1fZVk0eXdEeWFyNFJKcHpxMDBOb1liUzVlTWJCS3lPZk9lb0dUUjZ2aDRPcEFPcXBJLUVEcmfSAYwBQVVfeXFMTzBkZGVHTGVjS3U0UjgxeXZUUFJXTUF1a05fWi1tY183US1OWU9oTF9jQWJxS2lKS3F2WWZNMDdaSDlJbHo4Ym9IX1dSTmVZUFAwcl96ck5rYk80YmpPQzYxZ3ZscEpmVUJzcjZ3R2pEN1ZGSjhfSnRWYlk0RVlWalBhZVo3U1p3QW41WWo?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNWnR1anB4bkxfVEMyV19WcVlBRWczMlRodTFFVm9od0g4QkdoMGZ0aHY3VXRsMFNLSlBJOWNuTEFQME5mWl9PaEJnRHI5QzZUWk1HdE1fZVk0eXdEeWFyNFJKcHpxMDBOb1liUzVlTWJCS3lPZk9lb0dUUjZ2aDRPcEFPcXBJLUVEcmfSAYwBQVVfeXFMTzBkZGVHTGVjS3U0UjgxeXZUUFJXTU",
+    "category": "Markets and business",
+    "bucket": "crypto",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2027-01-02T06:47:07.860Z"
   },
   {
     "id": "st-google-raises-pixel-11-price",
@@ -461,7 +477,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.999Z"
+    "imported_at": "2027-01-02T06:47:08.516Z"
   },
   {
     "id": "st-point-fearless-predictions-f",
@@ -477,7 +493,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
+    "imported_at": "2027-01-02T06:47:08.406Z"
   },
   {
     "id": "st-anthropic-says-it-unintentio",
@@ -493,7 +509,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.999Z"
+    "imported_at": "2027-01-02T06:47:08.516Z"
+  },
+  {
+    "id": "st-study-using-artificial-intel",
+    "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
+    "source": "Georgia Public Broadcasting",
+    "sourceId": "rss-georgia-public-broadcasting",
+    "author": "Google News (AI)",
+    "published_at": "2027-01-01T15:44:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE",
+    "category": "Research and development",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2027-01-02T06:47:08.406Z"
   },
   {
     "id": "st-new-colorado-laws-on-artific",
@@ -509,7 +541,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
+    "imported_at": "2027-01-02T06:47:08.406Z"
+  },
+  {
+    "id": "st-data-science-analytics-and-a",
+    "title": "Data Science, Analytics, and Artificial Intelligence",
+    "source": "JPT Homepage",
+    "sourceId": "rss-jpt-homepage",
+    "author": "Google News (AI)",
+    "published_at": "2027-01-01T06:05:06.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5",
+    "type": "News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ09IdjM1Vlc2Z1VLS0JidE54b1pfUjdwZHRsZW1oN0hSQVE1c0p1aEJTSzFjWFM3ZkxrbDBHNVVDSHVCejB2WUo0ZWh4U1hyUFFwOHlLcTRtYlZZWXF0bkR4ZERYZ04wczVJNkxSRjRPNHNIS1h5ZmtUbWhaVVpBVw?oc=5\" target=\"_blank\">Data Science, Analytics, and Arti",
+    "category": "Products and applications",
+    "bucket": "ai",
+    "crossover": false,
+    "quality": 0.7,
+    "imported_at": "2027-01-02T06:47:08.406Z"
   },
   {
     "id": "st-u-s-central-command-seizes-4",
@@ -525,23 +573,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.405Z"
-  },
-  {
-    "id": "st-new-north-carolina-law-put-l",
-    "title": "New North Carolina law put limits on crypto ATMs, cryptocurrency kiosks, adds protections to prevent scams",
-    "source": "ABC11 News",
-    "sourceId": "rss-abc11-news",
-    "author": "Google News (crypto)",
-    "published_at": "2026-12-31T21:43:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZUtnR1NveS1wVDdSVklCZ2s2Z29YZjdIUUVwRlN1dUU4X1B1R3Z2eTdzWkx3ZndheXotcldySjJqVFF1M1huMVU3M3lrWW5qczlMNjYtRWVMY2pWTFR0VzhVMlpVSTNyNDlRWWM1cWF2OUVsYXdvdFZIYVB3V2I1dTloMWNoMERvS2F6M0VvcEo2UlgwTzlmMmlKc1h1TS0tVW1tRGw1ZWt2dkdVR0pmeEV4TXJnSWxFUzhQd1hfdlN2ZVlLVlQtdU9LZ9IB0AFBVV95cUxNR083ajBpVENKT184MnFYT0dMZzN6VVgwY2gtTXJaaUZrZ3o3NkVVSjRiTkllcWJzTFZPaUVXcHhHdmhheWc1enYzUUw5R2ROem43T1ZyX1RJZG1iM3JzLVlWdmNXNi1ySU9sbC01V2JMd2kzYWJOdURhRXFaekhybTNkeWN0bzlUUldSZVlQQTlRckpremF0UGtrc2dHbHFNQkRyelB1bmdJWmtLQ2ZoOC1aYnFaWXZOSHFzamN2ZHZXYTNvaVdwMXQwSFJ3ZkhD?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQZUtnR1NveS1wVDdSVklCZ2s2Z29YZjdIUUVwRlN1dUU4X1B1R3Z2eTdzWkx3ZndheXotcldySjJqVFF1M1huMVU3M3lrWW5qczlMNjYtRWVMY2pWTFR0VzhVMlpVSTNyNDlRWWM1cWF2OUVsYXdvdFZIYVB3V2I1dTloMWNoMERvS2F6M0VvcEo2UlgwTzlmMmlKc1h1TS0tVW1tRGw1ZWt2dk",
-    "category": "Markets and business",
-    "bucket": "crypto",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.405Z"
+    "imported_at": "2027-01-02T06:47:07.860Z"
   },
   {
     "id": "st-centcom-announces-nearly-475",
@@ -557,7 +589,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.405Z"
+    "imported_at": "2027-01-02T06:47:07.860Z"
   },
   {
     "id": "st-centcom-interagency-partners",
@@ -573,7 +605,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.404Z"
+    "imported_at": "2027-01-02T06:47:07.860Z"
   },
   {
     "id": "st-is-this-cryptocurrency-a-mil",
@@ -589,7 +621,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.405Z"
+    "imported_at": "2027-01-02T06:47:07.860Z"
   },
   {
     "id": "st-2026-a-year-in-art-on-the-ve",
@@ -605,7 +637,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.999Z"
+    "imported_at": "2027-01-02T06:47:08.516Z"
   },
   {
     "id": "st-my-favorite-story-of-the-yea",
@@ -621,23 +653,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
-  },
-  {
-    "id": "st-jim-cramer-just-called-these",
-    "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
-    "source": "Yahoo Finance",
-    "sourceId": "rss-yahoo-finance",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-30T10:26:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDVxNXJQUHJMSmZaTnpUaXBOLUUtYWhybVd2UTZnOUJuREJ2bmJ2c1VzOTVqc3E2Q3E1R0ZSYWR5YTk1WC11SzZaV1hsaU01TzhYNlRKSmhFYVlBbnlWZVExckRsUWd2TUczUWluS3Zodk5ncWRsWDdBT0psNi1mTGw0VGFDRVdkM09wbmtDOUR3QQ?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQUDVxNXJQUHJMSmZaTnpUaXBOLUUtYWhybVd2UTZnOUJuREJ2bmJ2c1VzOTVqc3E2Q3E1R0ZSYWR5YTk1WC11SzZaV1hsaU01TzhYNlRKSmhFYVlBbnlWZVExckRsUWd2TUczUWluS3Zodk5ncWRsWDdBT0psNi1mTGw0VGFDRVdkM09wbmtDOUR3QQ?oc=5\" target=\"_blank\">Jim Crame",
-    "category": "Markets and business",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
+    "imported_at": "2027-01-02T06:47:08.406Z"
   },
   {
     "id": "st-opinion-trump-inadvertently",
@@ -653,7 +669,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.405Z"
+    "imported_at": "2027-01-02T06:47:07.860Z"
   },
   {
     "id": "st-irs-highlights-20m-cryptocur",
@@ -669,7 +685,7 @@
     "bucket": "crypto",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.405Z"
+    "imported_at": "2027-01-02T06:47:07.860Z"
   },
   {
     "id": "st-congressional-research-servi",
@@ -685,23 +701,23 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
+    "imported_at": "2027-01-02T06:47:08.406Z"
   },
   {
-    "id": "st-when-artificial-intelligence",
-    "title": "When Artificial Intelligence Meets Cancer: What It Means for Survivors",
-    "source": "Cure Today",
-    "sourceId": "rss-cure-today",
+    "id": "st-meeting-the-moment-building",
+    "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+    "source": "Electronic Frontier Foundation",
+    "sourceId": "rss-electronic-frontier-foundation",
     "author": "Google News (AI)",
-    "published_at": "2026-12-28T18:26:08.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5",
+    "published_at": "2026-12-28T17:31:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWRiaF9PbnhTQ1pxMk9BX0E2d2t6aWRYNWxOWEx6U0tYeDJzbUVTei1TRFkzRmxxVGUwazYxQlU0MEV6bU9XV3NBeE1Zc25HMkUwMHc4WGFOZXNTYzFNTVdDNk9QeUl4UlRjWlptbTg0NndEN3JoYUhCRVlrcWFMOXl6SzRTN2g1ZEpFekExQWVYRHFYWkhlNHJwZnFFMDFfSjNPaTk2cnc1eVYza0ZjOHVB?oc=5",
     "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5\" targ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWRiaF9PbnhTQ1pxMk9BX0E2d2t6aWRYNWxOWEx6U0tYeDJzbUVTei1TRFkzRmxxVGUwazYxQlU0MEV6bU9XV3NBeE1Zc25HMkUwMHc4WGFOZXNTYzFNTVdDNk9QeUl4UlRjWlptbTg0NndEN3JoYUhCRVlrcWFMOXl6SzRTN2g1ZEpFekExQWVYRHFYWkhlNHJwZnFFMDFfSjNPaTk2cnc1eV",
     "category": "Products and applications",
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
+    "imported_at": "2027-01-02T06:47:08.406Z"
   },
   {
     "id": "st-1-artificial-intelligence-ai",
@@ -717,23 +733,7 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
-  },
-  {
-    "id": "st-ai-is-everywhere-why-aren-t",
-    "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
-    "source": "The Guardian",
-    "sourceId": "rss-the-guardian",
-    "author": "Google News (AI)",
-    "published_at": "2026-12-26T13:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
-    "type": "News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5\" target=\"_blank\">AI is everywhere. Wh",
-    "category": "Products and applications",
-    "bucket": "ai",
-    "crossover": false,
-    "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.970Z"
+    "imported_at": "2027-01-02T06:47:08.406Z"
   },
   {
     "id": "st-meet-the-new-tech-laws-of-20",
@@ -749,6 +749,6 @@
     "bucket": "ai",
     "crossover": false,
     "quality": 0.7,
-    "imported_at": "2027-01-01T22:20:25.999Z"
+    "imported_at": "2027-01-02T06:47:08.516Z"
   }
 ]

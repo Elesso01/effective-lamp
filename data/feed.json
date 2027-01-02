@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:20:26.087Z",
+  "generated_at": "2027-01-02T06:47:08.585Z",
   "mix": {
     "familiar": 4,
     "discovery": 43
@@ -42,6 +42,15 @@
       "reason": "Matches your feedback and follows"
     },
     {
+      "id": "st-bitcoin-sinks-to-47-000-as-u",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 8.5,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-nye-day-massacre-bond-market",
       "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
       "category": "Markets and business",
@@ -80,15 +89,6 @@
     {
       "id": "st-bitcoin-jumps-above-51-000-a",
       "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-      "category": "Markets and business",
-      "bucket": "crypto",
-      "score": 8.5,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-rough-consensus-in-sight-as",
-      "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 8.5,
@@ -267,6 +267,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-us-seizes-475-million-in-ira",
+      "title": "US Seizes $475 Million in Iranian Regime Cryptocurrency Assets to Compensate Terrorism Victims - VOA",
+      "category": "Markets and business",
+      "bucket": "crypto",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-google-raises-pixel-11-price",
       "title": "Google raises Pixel 11 prices by up to $350",
       "category": "Startups and companies",
@@ -294,6 +303,15 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
+      "id": "st-study-using-artificial-intel",
+      "title": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
+      "category": "Research and development",
+      "bucket": "ai",
+      "score": 7,
+      "familiar": false,
+      "reason": "Discovery — outside your usual reads"
+    },
+    {
       "id": "st-new-colorado-laws-on-artific",
       "title": "New Colorado laws on artificial intelligence, rideshare companies begin in 2027",
       "category": "Products and applications",
@@ -303,17 +321,17 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-u-s-central-command-seizes-4",
-      "title": "U.S. Central Command Seizes $475 Million In Iranian Cryptocurrency",
-      "category": "Markets and business",
-      "bucket": "crypto",
+      "id": "st-data-science-analytics-and-a",
+      "title": "Data Science, Analytics, and Artificial Intelligence",
+      "category": "Products and applications",
+      "bucket": "ai",
       "score": 7,
       "familiar": false,
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-new-north-carolina-law-put-l",
-      "title": "New North Carolina law put limits on crypto ATMs, cryptocurrency kiosks, adds protections to prevent scams",
+      "id": "st-u-s-central-command-seizes-4",
+      "title": "U.S. Central Command Seizes $475 Million In Iranian Cryptocurrency",
       "category": "Markets and business",
       "bucket": "crypto",
       "score": 7,
@@ -366,15 +384,6 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-jim-cramer-just-called-these",
-      "title": "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
-      "category": "Markets and business",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
       "id": "st-opinion-trump-inadvertently",
       "title": "Opinion | Trump inadvertently makes a case against crypto",
       "category": "Markets and business",
@@ -393,8 +402,8 @@
       "reason": "Discovery — outside your usual reads"
     },
     {
-      "id": "st-when-artificial-intelligence",
-      "title": "When Artificial Intelligence Meets Cancer: What It Means for Survivors",
+      "id": "st-meeting-the-moment-building",
+      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
@@ -404,15 +413,6 @@
     {
       "id": "st-1-artificial-intelligence-ai",
       "title": "1 Artificial Intelligence (AI) Stock That Could Be Worth More Than Nvidia 5 Years From Now",
-      "category": "Products and applications",
-      "bucket": "ai",
-      "score": 7,
-      "familiar": false,
-      "reason": "Discovery — outside your usual reads"
-    },
-    {
-      "id": "st-ai-is-everywhere-why-aren-t",
-      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
       "category": "Products and applications",
       "bucket": "ai",
       "score": 7,
